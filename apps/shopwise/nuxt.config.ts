@@ -97,6 +97,5 @@ const nuxtConfig = {
 
 }
 
-export default nuxtConfig;
-
 module.exports = nuxtConfig;
+export default nuxtConfig;

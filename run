@@ -6,13 +6,9 @@ then
   app=shopwise
 fi
 
-
 run() {
-  # "npm" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.ts" "-p" "3001"
-  # "npm" "run" "$1" "--" "-c" "/apps/$2/nuxt.config.ts" "-p" "3001"
-  # node "cross-env"
-  npm "run" "$1" "--" "-p" "3001" "--DEPLOY_APP=shopwise"
-  # "cross-env" "DEPLOY_APP=$2"
+  echo "DEPLOY_APP=$2" > ".env"
+  npm "run" "$1" "--" "-p" "3001" "--DEPLOY_APP" "$2"
 }
 
 copy() {
