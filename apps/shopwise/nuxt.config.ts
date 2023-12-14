@@ -35,6 +35,7 @@ const nuxtConfig = {
   ],
   app: {
     head: {
+      title: "shopwise",
       link: [
         // Animation CSS 
         { rel: 'stylesheet', href: "assets/css/animate.css" },

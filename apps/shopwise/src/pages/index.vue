@@ -5,7 +5,7 @@
     <!-- END SECTION BANNER -->
 
     <!-- START SECTION SHOP -->
-    <!-- <cont-shop /> -->
+    <cont-shop />
     <!-- END SECTION SHOP -->
 
     <!-- START SECTION SINGLE BANNER -->
