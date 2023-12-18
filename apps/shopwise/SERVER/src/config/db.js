@@ -17,5 +17,5 @@ module.exports = {
 
   dbConnectString: true === dbLocal
     ? `mongodb://127.0.0.1/${databaseName}`
-    : `mongodb+srv://tranvandungmelinh:thiendung1994@trandung.arnrv5l.mongodb.net/mediaStream?retryWrites=true&w=majority`,
+    : `mongodb+srv://tranvandungmelinh:thiendung1994@trandung.arnrv5l.mongodb.net/${databaseName}?retryWrites=true&w=majority`,
 };

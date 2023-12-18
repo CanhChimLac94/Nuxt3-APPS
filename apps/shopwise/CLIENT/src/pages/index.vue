@@ -1,7 +1,7 @@
 <template>
   <div>
     <!-- START SECTION BANNER -->
-    <!-- <cont-banner /> -->
+    <cont-banner />
     <!-- END SECTION BANNER -->
 
     <!-- START SECTION SHOP -->
@@ -9,15 +9,15 @@
     <!-- END SECTION SHOP -->
 
     <!-- START SECTION SINGLE BANNER -->
-    <!-- <cont-single-banner /> -->
+    <cont-single-banner />
     <!-- END SECTION SINGLE BANNER -->
 
     <!-- START SECTION SHOP -->
-    <!-- <cont-shop-second /> -->
+    <cont-shop-second />
     <!-- END SECTION SHOP -->
 
     <!-- START SECTION TESTIMONIAL -->
-    <!-- <cont-test-imonial /> -->
+    <cont-test-imonial />
     <!-- END SECTION TESTIMONIAL -->
 
     <!-- START SECTION SHOP INFO -->

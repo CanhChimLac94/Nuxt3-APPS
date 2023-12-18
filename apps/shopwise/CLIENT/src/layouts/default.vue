@@ -6,7 +6,7 @@
     </slot>
     <!-- END LOADER -->
     <!-- Home Popup Section -->
-      <PopupSubscribe />
+    <PopupSubscribe />
     <!-- End Screen Load Popup Section -->
 
     <!-- START HEADER -->
@@ -30,10 +30,13 @@
     <!-- END FOOTER -->
   </div>
 </template>
-<script  setup >
+<script lang="js" setup >
 import { ref } from "vue";
+import { SHOP_WISE_HEAD } from "~/const/config";
 
 const showLoader = ref(true);
+
+useHead(SHOP_WISE_HEAD);
 
 onMounted(() => {
   setTimeout(() => {
@@ -42,4 +45,5 @@ onMounted(() => {
 
   // init();
 });
+
 </script>
