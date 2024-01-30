@@ -3,12 +3,13 @@
 if (global.mongoDb) {
     return module.exports = global.mongoDb;
 } else {
-    // const mongoDB = "mongodb+srv://tranvandungmelinh:thiendung1994@trandung.arnrv5l.mongodb.net/mediaStream?retryWrites=true&w=majority";
-    // const mongoDB = 'mongodb://127.0.0.1/newsdb';
-    // const mongoDB = 'mongodb://frr9wp-27017.csb.app:80/mewsdb?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.0.1'
-    const { dbConnectString } = require('../config/db');
-    const mongoose = require('mongoose');
+    const config = require('dotenv').config();
+    const { LOCAL, DB_LOCAL_HOST, DB_SERVER_HOST, DB_MONGO_SRV, DB_NAME, DB_USER_NAME, DB_PASS } = config.parsed;
+    const dbConnectString = true === LOCAL
+        ? `mongodb://${DB_LOCAL_HOST}/${DB_NAME}`
+        : `mongodb+srv://${DB_MONGO_SRV}/${DB_NAME}?retryWrites=true&w=majority`;
 
+    const mongoose = require('mongoose');
     mongoose.connect(dbConnectString, { useUrlParser: true, useUnifiedTopology: true, useNewUrlParser: true });
     mongoose.Promise = global.Promise;
     const db = mongoose.connection;
