@@ -5,6 +5,7 @@ if (global.mongoDb) {
 } else {
     const config = require('dotenv').config();
     const { LOCAL, DB_LOCAL_HOST, DB_SERVER_HOST, DB_MONGO_SRV, DB_NAME, DB_USER_NAME, DB_PASS } = config.parsed;
+    
     const dbConnectString = true === LOCAL
         ? `mongodb://${DB_LOCAL_HOST}/${DB_NAME}`
         : `mongodb+srv://${DB_MONGO_SRV}/${DB_NAME}?retryWrites=true&w=majority`;
