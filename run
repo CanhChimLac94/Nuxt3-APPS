@@ -1,20 +1,23 @@
 #!/usr/bin/env bash
-hot="//192.168.1.22/DATA/05.www"
-app=$2
-if [ -z "$2"]
-then 
-  app=shopwise
+if [ -f .env ]; then
+  export $(grep -v '^#' .env | xargs)
 fi
+host=$HOST
+app=$DEPLOY_APP
+if [ ! -z "$2" ]
+then 
+  app=$2
+fi
+# echo "host: $host; app: $app" && exit
 
 run() {
-  echo "DEPLOY_APP=$2" > ".env"
-  npm "run" "$1" "--" "-p" "3001" "--DEPLOY_APP" "$2"
-}
+  "npm" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
+}  
 
 copy() {
-  HOST_PATH="$hot/html_post"
-  HOST_CLIENT_PATH="$hot/html_post/CLIENT"
-  HOST_SERVER_PATH="$hot/html_post/SERVER"
+  HOST_PATH="$host/html_post"
+  HOST_CLIENT_PATH="$host/html_post/CLIENT"
+  HOST_SERVER_PATH="$host/html_post/SERVER"
   APP_PATH="apps/$1"
   APP_CLIENT_PATH="apps/$1/CLIENT"
   APP_SERVER_PATH="apps/$1/SERVER"
@@ -57,7 +60,7 @@ case $1 in
     #  docker compose down
   ;;
   "dev")
-    run dev "$app"
+    echo "app: $app"
     exit
   ;;
   "build")
@@ -102,16 +105,16 @@ case $1 in
     docker $1
     exit
   ;;
-  "shopwise")
-    # cd ./apps/news/SERVER && npm "run" "dev" &
-    run dev $1
+  "devs"|*)
+    cd ./apps/$app/SERVER && npm "run" "dev" &
+    run dev $app
+ 
     # run generate $1
     # run build $1 && 
-    # run start $1
-    
+    # run start $1    
     exit
   ;;
-  *)
-    "./run" $app
-  ;;
+  # *)
+  #   "./run" 'devs'
+  # ;;
 esac
