@@ -1,36 +1,15 @@
 <template>
-  <div>
-    <!-- LOADER -->
-    <slot name="loader">
-      <b-loader :show="showLoader" />
-    </slot>
-    <!-- END LOADER -->
-    <!-- Home Popup Section -->
-    <PopupSubscribe />
-    <!-- End Screen Load Popup Section -->
-
-    <!-- START HEADER -->
-    <shop-header />
-    <!-- END HEADER -->
-
-    <!-- START SECTION BANNER -->
-    <!-- <shop-banner /> -->
-    <!-- END SECTION BANNER -->
-
-    <!-- END MAIN CONTENT -->
+  <v-app>
     <div class="main_content">
       <slot>
         <slot name="content"></slot>
       </slot>
     </div>
-    <!-- END MAIN CONTENT -->
-
-    <!-- START FOOTER -->
-    <shop-footer />
-    <!-- END FOOTER -->
-  </div>
+  </v-app>
 </template>
-<script lang="js" setup >
+
+<script lang="js" setup>
+
 import { ref } from "vue";
 import { SHOP_WISE_HEAD } from "~/const/config";
 
@@ -39,6 +18,7 @@ const showLoader = ref(true);
 useHead(SHOP_WISE_HEAD);
 
 onMounted(() => {
+  // window.test = 123;
   setTimeout(() => {
     showLoader.value = false;
   }, 700);

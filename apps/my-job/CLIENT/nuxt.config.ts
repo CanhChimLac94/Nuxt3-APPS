@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 // import { SHOP_WISE_HEAD } from './src/const/config'
+import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 
 const rootDir = `${__dirname}/src`;
 
@@ -23,8 +24,16 @@ const nuxtConfig = {
     { path: 'components/dropdown', prefix: 'dd' },
     { path: 'components/contents', prefix: 'cont' },
   ],
+  build: {
+    transpile: ['vuetify'],
+  },
   modules: [
     '@kevinmarrec/nuxt-pwa',
+    (_options, nuxt) => {
+      nuxt.hooks.hook('vite:extendConfig', (config) => {
+        config.plugins.push(vuetify({ autoImport: true }))
+      })
+    },
     // async (options, nuxt) => {
     //   nuxt.hooks.hook("vite:extendConfig", (config) =>
     //     // @ts-ignore
@@ -38,7 +47,13 @@ const nuxtConfig = {
   // app: {
   //   head: SHOP_WISE_HEAD
   // }
-
+  vite: {
+    vue: {
+      template: {
+        transformAssetUrls,
+      },
+    },
+  },
 }
 
 module.exports = nuxtConfig;
