@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 if [ -f .env ]; then
-  export $(grep -v '^#' .env | xargs)
+  export $(grep -v '^#' .env | xargs | sed -e "s/\r//g")
 fi
 host=$HOST
 app=$DEPLOY_APP
