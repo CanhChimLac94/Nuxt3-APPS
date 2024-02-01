@@ -1,37 +1,4 @@
-const db = require("../database/mongo")
-
-const _common = {
-  // id: { type: String, default: '' },
-  created: { type: Date, default: Date.now() },
-  updated: { type: Date, default: Date.now() },
-  createdBy: { type: String, default: null },
-  updatedBy: { type: String, default: null },
-}
-
-const stringType = { type: String, default: null };
-const numberType = { type: Number, default: 0 };
-const booleanType = (dval) => ({ type: Boolean, default: dval || true });
-
-const enable = booleanType();
-const description = stringType;
-
-// module.exports = (_connection, _entity) => db.mongoose.model(`tbl${_connection}s`, new db.Schema({
-//   ..._common,
-//   ..._entity,
-// }));
-
-const Entity = (_connection, _entity) => {
-  return db.mongoose.model(`tbl${_connection}s`, new db.Schema({
-    ..._common,
-    ..._entity,
-  }));
-};
-
-const commonRolePermission = {
-  name: stringType,
-  value: stringType,
-  description,
-}
+require('./common-load')(filePath = './common-variable');
 
 const User = Entity("User", {
   userName: stringType,
@@ -40,7 +7,7 @@ const User = Entity("User", {
   password: stringType,
   active: booleanType(),
   codeAuthentication: stringType,
-  info: { type: Object, default: {} },
+  info: objectType,
 });
 
 const Role = Entity("Role", {
@@ -95,25 +62,22 @@ const Topic = Entity("Topic", {
 });
 
 const Post = Entity("Post", {
-  uid: stringType,
-  topicId: stringType,
-  title: stringType,
-  type: stringType,
-  thumbnail: stringType,
   description,
-  content: stringType,
+  uid: stringType,
   keys: stringType,
+  type: stringType,
+  title: stringType,
   viewed: numberType,
+  content: stringType,
+  topicId: stringType,
+  channel: stringType,
+  thumbnail: stringType,
   curentViewer: numberType,
   integrationId: stringType,
-  channel: stringType,
   isPin: booleanType(false),
   isHot: booleanType(false),
+  metaData: objectType,
 });
-
-// const Permission = Entity("Permission", {
-
-// });
 
 const setDefault = () => {
 

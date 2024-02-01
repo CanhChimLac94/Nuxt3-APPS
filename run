@@ -107,7 +107,7 @@ case $1 in
   ;;
   "devs"|*)
     cd ./apps/$app/SERVER && npm "run" "dev" &
-    run dev $app
+    # run dev $app
  
     # run generate $1
     # run build $1 && 

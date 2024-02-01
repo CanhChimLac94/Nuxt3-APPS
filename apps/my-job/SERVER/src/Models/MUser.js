@@ -1,5 +1,5 @@
 const { MCommon } = require("./MCommon")
-const { User } = require("./Entities")
+const { User } = require("../entities")
 
 class MUser extends MCommon {
 

@@ -1,5 +1,5 @@
 const { MCommon } = require("./MCommon");
-const { Role, Permission, RolePermission, Menu, RoleMenu, Topic, Post } = require("./Entities");
+const { Role, Permission, RolePermission, Menu, RoleMenu, Topic, Post } = require("../entities");
 const MUser = require("./MUser");
 const { debug, removeUnicode, successJson } = require('../Consts')
 
