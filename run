@@ -23,7 +23,7 @@ init_server() {
   rm -r "$APP_SERVER_PATH/node_modules"
   cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
   cd "$tempServerPath" && npm "install" &
-  "./mklink.bat" "$SCRIPT_DIR\\apps\\$app\\SERVER\\node_modules" "$SCRIPT_DIR\\$tempServerPath\\node_modules" &
+  cmd <<< "mklink /D \"$SCRIPT_DIR\\apps\\$app\\SERVER\\node_modules\" \"$SCRIPT_DIR\\$tempServerPath\\node_modules\"" > /dev/null &
 }
 
 run_server() {

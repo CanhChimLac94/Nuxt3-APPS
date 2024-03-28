@@ -8,11 +8,11 @@
         </v-col>
         <v-col md="4" sm="12">
           <div class="actions">
-            <v-btn density="compact" variant="plain" icon="mdi-shuffle"></v-btn>
-            <v-btn density="compact" variant="plain" icon="mdi-skip-previous"></v-btn>
-            <v-btn density="compact" size="large" variant="plain" icon="mdi-play-circle-outline"></v-btn>
-            <v-btn density="compact" variant="plain" icon="mdi-skip-next"></v-btn>
-            <v-btn density="compact" variant="plain" icon="mdi-repeat"></v-btn>
+            <v-btn size="default" variant="plain" icon="mdi-shuffle"></v-btn>
+            <v-btn size="default" variant="plain" icon="mdi-skip-previous"></v-btn>
+            <v-btn size="large" class="btn-player" variant="plain" icon="mdi-play-circle-outline"></v-btn>
+            <v-btn size="default" variant="plain" icon="mdi-skip-next"></v-btn>
+            <v-btn size="default" variant="plain" icon="mdi-repeat"></v-btn>
           </div>
           <div class="progress-bar">
             <span class="time curent-time">00:00</span>
@@ -39,6 +39,9 @@
     align-items: center;
     .v-btn{
       margin: 0 0.125rem;
+      // &.btn-player .v-icon{
+      //   // font-size: 2rem;
+      // }
     }
     padding: 0.5rem;
   }
