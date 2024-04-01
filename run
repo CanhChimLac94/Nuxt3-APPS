@@ -9,7 +9,6 @@ then
   app=$2
 fi
 
-
 APP_CLIENT_PATH="apps/$app/CLIENT"
 APP_SERVER_PATH="apps/$app/SERVER"
 tempServerPath=".server"
@@ -21,21 +20,22 @@ SCRIPT_DIR="$(pwd)"
 init_server() {
   mkdir -p -- "$tempServerPath"
   rm -r "$APP_SERVER_PATH/node_modules"
+  rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
   cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
-  cd "$tempServerPath" && npm "install" &
-  cmd <<< "mklink /D \"$SCRIPT_DIR\\apps\\$app\\SERVER\\node_modules\" \"$SCRIPT_DIR\\$tempServerPath\\node_modules\"" > /dev/null &
+  cd "$tempServerPath" && yarn "install" &
+  cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
 }
 
 run_server() {
-  if [ ! -d "$APP_CLIENT_PATH/node_modules"  ]
+  if [ ! -d "$APP_SERVER_PATH/node_modules"  ]
   then
     init_server
   fi
-  cd "$APP_SERVER_PATH" && npm "run" "dev"
+  cd "$APP_SERVER_PATH" && yarn "run" "dev"
 }
 
 run() {
-  "npm" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
+  "yarn" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
 }  
 
 copy() {
@@ -129,8 +129,13 @@ case $1 in
     docker $1
     exit
   ;;
+  "init")
+    init_server
+    exit
+  ;;
   "devs"|*)
     # cd ./apps/$app/SERVER && npm "run" "dev" &
+    # run_server
     run_server &
     run dev $app
 
