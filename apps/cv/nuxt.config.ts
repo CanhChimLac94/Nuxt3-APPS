@@ -41,6 +41,8 @@ const nuxtConfig = {
   ],
   css: [
     // '~/assets/css/style.css',
+    '~/assets/scss/main.scss',
+    '~/assets/scss/style.scss',
   ],
   app: {
     head: {
@@ -52,7 +54,7 @@ const nuxtConfig = {
         { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css' },
 
         // CSS 
-        { rel: 'stylesheet', href: "assets/css/style.css" },
+        // { rel: 'stylesheet', href: "assets/css/style.css" },
         
       ],
       script: [
