@@ -3,11 +3,11 @@ hot="//192.168.1.22/DATA/05.www"
 app=$2
 if [ -z "$2"]
 then 
-  app=shopwise
+  app=cv
 fi
 
 run() {
-  echo "DEPLOY_APP=$2" > ".env"
+  echo "DEPLOY_APP=$app" > ".env"
   npm "run" "$1" "--" "-p" "3001" "--DEPLOY_APP" "$2"
 }
 
@@ -102,7 +102,7 @@ case $1 in
     docker $1
     exit
   ;;
-  "shopwise")
+  "$app"|*)
     # cd ./apps/news/SERVER && npm "run" "dev" &
     run dev $1
     # run generate $1
@@ -111,7 +111,7 @@ case $1 in
     
     exit
   ;;
-  *)
-    "./run" $app
-  ;;
+  # *)
+  #   "./run" $app
+  # ;;
 esac

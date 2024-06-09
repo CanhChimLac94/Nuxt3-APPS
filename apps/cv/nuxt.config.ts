@@ -1,0 +1,67 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+
+const appName = process.env.DEPLOY_APP;
+const rootDir = `${__dirname}/src`;
+
+const nuxtConfig = {
+  devtools: { enabled: true },
+  target: "server",
+  srcDir: rootDir,
+  alias: {
+    "~": ``,
+    "@": `${rootDir}`,
+    "assets": `${rootDir}/assets`,
+    "~assets": `${rootDir}/assets`,
+    "@assets": `${rootDir}/assets`,
+    "@scss": `${rootDir}/assets/scss`,
+    'images': `${rootDir}/assets/images`,
+    '~images': `${rootDir}/assets/images`,
+    '@images': `${rootDir}/assets/images`,
+    '@plugins': `~/plugins`,
+
+  },
+  components: [
+    { path: 'components', prefix: false },
+    { path: 'components/base', prefix: 'b' },
+    { path: 'components/base/dropdown', prefix: 'bdd' },
+    { path: 'components/dropdown', prefix: 'dd' },
+    { path: 'components/contents', prefix: 'cont' },
+  ],
+  modules: [
+    '@kevinmarrec/nuxt-pwa',
+    // async (options, nuxt) => {
+    //   nuxt.hooks.hook("vite:extendConfig", (config) =>
+    //     // @ts-ignore
+    //     config.plugins.push(vuetify())
+    //   );
+    // },
+  ],
+  link: [
+
+  ],
+  css: [
+    // '~/assets/css/style.css',
+  ],
+  app: {
+    head: {
+      title: appName || "Nuxt 3",
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'stylesheet', href: 'https://fonts.gstatic.com' },
+        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto&display=swap' },
+        { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css' },
+
+        // CSS 
+        { rel: 'stylesheet', href: "assets/css/style.css" },
+        
+      ],
+      script: [
+        
+      ]
+    }
+  }
+
+}
+
+module.exports = nuxtConfig;
+export default nuxtConfig;
