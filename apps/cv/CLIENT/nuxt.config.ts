@@ -22,10 +22,10 @@ const nuxtConfig = {
   },
   components: [
     { path: 'components', prefix: false },
-    { path: 'components/base', prefix: 'b' },
-    { path: 'components/base/dropdown', prefix: 'bdd' },
-    { path: 'components/dropdown', prefix: 'dd' },
-    { path: 'components/contents', prefix: 'cont' },
+    // { path: 'components/base', prefix: 'b' },
+    // { path: 'components/base/dropdown', prefix: 'bdd' },
+    // { path: 'components/dropdown', prefix: 'dd' },
+    // { path: 'components/contents', prefix: 'cont' },
   ],
   modules: [
     '@kevinmarrec/nuxt-pwa',
