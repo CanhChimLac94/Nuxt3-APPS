@@ -28,8 +28,8 @@ const infor = reactive({
   study: [
     {
       "batch": "09/2013 - 08/2019",
-      "title": 'Engineer',
       "school": 'Hanoi University of Mining and Geology/2013',
+      // "title": 'Engineer',
       "rank": 'Good',
       "program": 'Information Technology',
       "major": 'Economic informatics',
