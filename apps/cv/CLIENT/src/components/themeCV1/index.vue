@@ -46,15 +46,16 @@ const prop = defineProps({
           <div class="cvp-mid position-relative">
             <span class="line change-bg-color"></span>
 
+            <themeCV1BoxParent icon="fa-shapes" title="Professionnal summary" :content="infor.summary" />
             <themeCV1BoxParent icon="fa-shapes" title="CAREER TAGETS" :content="infor.careerGoals" />
-            <themeCV1BoxParent icon="fa-briefcase" title="Work Experience" :content="infor.experience" content-obj />
             <themeCV1BoxParent icon="fa-graduation-cap" title="Academi" :content="infor.study" content-obj />
+            <themeCV1BoxParent icon="fa-briefcase" title="Work Experience" :content="infor.experience" content-obj />
 
             <themeCV1BoxParent icon="fa-university">
               <div class="box-content" style="white-space:initial;">
                 <div class="cv-skills">
                   <h3><span class="box-title change-color">Language level</span></h3>
-                  
+
                   <div class="partitions" v-for="l in infor.language">
                     <span class="txt-par" v-text="l.title"></span>
                     <span class="start-par rating-parent">

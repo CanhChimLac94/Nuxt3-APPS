@@ -15,6 +15,8 @@
         </template>
         <template v-else>
           <div class="box-content" v-for="(c, i) in content" :key="i">
+            <div class="line-bottom" v-if="i > 0"></div>
+
             <template v-for="(p, k) in c">
               <div v-if="typeof p === 'object'">
                 <h4>{{ k }}:</h4>
@@ -22,6 +24,7 @@
               </div>
               <p v-else><b>{{ k }}:</b> <i v-html="p"></i></p>
             </template>
+
           </div>
         </template>
       </template>
@@ -46,3 +49,11 @@ const prop = defineProps({
 
 });
 </script>
+
+<style lang="scss" scoped>
+.box-content {
+  p b, p i {
+    text-transform: capitalize;
+  }
+}
+</style>
