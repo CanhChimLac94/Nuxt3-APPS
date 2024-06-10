@@ -54,6 +54,7 @@ const prop = defineProps({
               <div class="box-content" style="white-space:initial;">
                 <div class="cv-skills">
                   <h3><span class="box-title change-color">Language level</span></h3>
+                  
                   <div class="partitions" v-for="l in infor.language">
                     <span class="txt-par" v-text="l.title"></span>
                     <span class="start-par rating-parent">
