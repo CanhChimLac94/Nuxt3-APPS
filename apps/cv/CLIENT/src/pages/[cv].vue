@@ -5,72 +5,66 @@
 <script setup lang="ts">
 const route = useRoute();
 const profileName = ref('cv')
-if(route.params.cv){
+if (route.params.cv) {
   profileName.value = route.params.cv;
 }
 
 const infor = reactive({
   fullName: 'Trần Văn Dũng',
+  engName: 'Tran Van Dung',
   birthday: '07/05/1994',
   sex: 'Nam',
-  email: 'Tranvandung.humg@gmail.com',
+  email: 'Tranvandung.melinh@gmail.com',
   phoneNumber: '0944830994',
-  address: 'Mê Linh/Mê Linh/Hà Nội',
-  jobTitle: 'Kỹ sư CNTT',
-  careerGoals: 'Become a CTO', // mục tiêu
-  experience: [
-    {
-      fromTime: '12/2020',
-      toTime: '12/2020',
-      company: 'Công ty TNHH truyền thông Tầm Nhìn Cộng (Eyeplus Media)',
-      position: 'Nhân viên Marketing',
-      description: `Social Marketing:
-                  Cùng các thành viên trong team quản trị và xây dựng các fanpage: Hệ thống fanpage của blogtamsu,
-                  Feedy,... Đây là những fanpage có hàng triệu lượt user follow hàng ngày
-                  Định hướng viết bài seeding để phát triển các group về ẩm thực (Vì yêu mà nấu, Cộng đồng nấu ăn Feedy,
-                  Hội những người thích ăn cả thế giới)
-                  PR nội bộ: Là thành viên công đoàn công ty, tham gia và hỗ trợ triển khai các kế hoạch truyền thông
-                  nội bộ, hỗ trợ tổ chức các event như Year end party, sinh nhật công ty, tổ chức sinh nhật cho các
-                  thành viên trong tháng...`,
-
-    },
-    {
-      fromTime: '12/2020',
-      toTime: '12/2020',
-      company: 'Công ty TNHH truyền thông Tầm Nhìn Cộng (Eyeplus Media)',
-      position: 'Nhân viên Marketing',
-      description: `Social Marketing:
-                  Cùng các thành viên trong team quản trị và xây dựng các fanpage: Hệ thống fanpage của blogtamsu,
-                  Feedy,... Đây là những fanpage có hàng triệu lượt user follow hàng ngày
-                  Định hướng viết bài seeding để phát triển các group về ẩm thực (Vì yêu mà nấu, Cộng đồng nấu ăn Feedy,
-                  Hội những người thích ăn cả thế giới)
-                  PR nội bộ: Là thành viên công đoàn công ty, tham gia và hỗ trợ triển khai các kế hoạch truyền thông
-                  nội bộ, hỗ trợ tổ chức các event như Year end party, sinh nhật công ty, tổ chức sinh nhật cho các
-                  thành viên trong tháng...`,
-
-    },
-  ],
+  address: 'Mê Linh, Mê Linh, Hà Nội',
+  jobTitle: 'Information technology engineer',
+  careerGoals: [
+    `To work hard with learned skills and experiences.`,
+    `Participate in projects to develop products and services with the aim of serving the community.`,
+    `Participate in projects to develop products and services with the aim of serving the community.`,
+    `Improve my professional skills and communication skills to serve the work, thereby enhencing the reputation and contributing to the company's success`,
+    `To become a <b> Manager </b> and <b> CTO </b> in 5 years`
+  ], // mục tiêu
   study: [
     {
-      fromTime: '09/2013',
-      toTime: '09/2018',
-      title: 'Kỹ sư',
-      school: 'Đại Học mỏ địa chất',
-      rank: 'Khá',
-      department: 'CNTT',
-      description: `Được đào tạo các nghiệp vụ chuyên ngành kế toán
-                  Đạt nhiều thành tích trong học tập, học bổng hàng năm`
+      "batch": "09/2013 - 08/2019",
+      "title": 'Engineer',
+      "school": 'Hanoi University of Mining and Geology/2013',
+      "rank": 'Good',
+      "program": 'Information Technology',
+      "major": 'Economic informatics',
+      "description": [
+        `Studying algorithms applied in economic fields such as Microeconomics, Macroeconomics, Econometrics...`,
+        `Studying principles of operating systems, computer networks, data structures, and algorithms`,
+        `Studying database fundamentals, MS-SQL database management system, and database analysis and design`,
+        `Studying object-oriented programming techniques, C++ application programming, and .NET framework.`,
+        `Studying, developing, and designing management websites using PHP and .NET`,
+        `Studying and applying Microsoft Office (Word, Excel, PowerPoint) in both academic and professional settings.`,
+        `Read, understand and analyze project requirements specification.`,
+      ]
     },
   ],
+  experience: [
+    {
+      "time": "04/2022 - Present",
+      "company": 'CMC-Global',
+      "position": 'Software Engineer',
+      "description": [
+        `Tham gia xây dựng và phát triển dự án MSP thuộc siêu dự án S2K`,
+        `Giữ vai trò Techleader, đảm bảo chất lượng công việc và tiến độ công việc`,
+        `Luôn sẵn sàng hướng dẫn và hỗ trợ kịp thời cho các thành viên trong nhóm và các nhóm khác trong dự án `,
+        `Sử dụng thư viện VueJS xây dựng khuân mẫu dự án cho các thành viên tiếp tục phát triển`,
+        ` Nghiên cứu và ứng dụng thư viện vẽ biểu đồ Visjs vào sản phẩm đáp ứng ueey cầu của khách hàng `,
+        `Miantain các tính năng của hệ thống và đề xuất cải tiến, thực hiện cập nhật tính năng theo yêu cầu của khách hàng`,
+        ` Tiếp nhận các modules mới liên quan tới BE (NestJS, Java) theo mong muốn của khách hàng`,
+        ` Theo dõi và phát hiện, kịp thời vá lỗi của hệ thống`
+      ],
+    },
+  ],
+
   language: [
-    {
-      title: 'Tiếng Anh',
-      rate: 4
-    },
-    {
-      title: 'Tiếng Hàn',
-      rate: 4
-    },
+    { title: 'English', rate: 4 },
+    { title: 'Korean', rate: 4 },
   ],
   office: [
     { title: "Ms Word", rate: 4 },

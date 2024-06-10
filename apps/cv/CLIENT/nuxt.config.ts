@@ -42,7 +42,7 @@ const nuxtConfig = {
   css: [
     // '~/assets/css/style.css',
     '~/assets/scss/main.scss',
-    '~/assets/scss/style.scss',
+    // '~/assets/scss/style.scss',
   ],
   app: {
     head: {
