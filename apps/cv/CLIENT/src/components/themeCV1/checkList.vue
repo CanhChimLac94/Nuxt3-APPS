@@ -4,7 +4,7 @@
       <i class="fas fa-check-circle change-color"></i><span v-html="item"></span>
     </li> -->
     <li v-for="(item, i) in list" :key="i">
-      <span class="fa-li"><i class="fa-solid fa-check-circle change-color"></i></span>{{ item }}
+      <span class="fa-li"><i class="fa-solid fa-check-circle change-color"></i></span><span v-html="item"></span>
     </li>
   </ul>
 </template>

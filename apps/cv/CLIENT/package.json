@@ -6,13 +6,18 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "test": ""
   },
   "devDependencies": {
-    "@kevinmarrec/nuxt-pwa": "^0.17.0",
+    "@kevinmarrec/nuxt-pwa": "^0.0.2",
     "@nuxt/devtools": "latest",
     "@types/node": "^18.17.3",
+    "cross-env": "^7.0.3",
     "nuxt": "^3.6.5",
     "sass": "^1.65.1"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.11"
   }
 }
