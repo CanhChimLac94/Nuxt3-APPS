@@ -99,12 +99,12 @@ case $1 in
     exit
   ;;
   "up")
-    docker $1
+    docker $app
     exit
   ;;
   "$app"|*)
     # cd ./apps/news/SERVER && npm "run" "dev" &
-    run dev $1
+    run dev $app
     # run generate $1
     # run build $1 && 
     # run start $1

@@ -16,5 +16,8 @@
     "cross-env": "^7.0.3",
     "nuxt": "^3.6.5",
     "sass": "^1.65.1"
+  },
+  "dependencies": {
+    "html2pdf.js": "^0.10.1"
   }
 }
