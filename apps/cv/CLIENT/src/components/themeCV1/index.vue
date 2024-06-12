@@ -34,6 +34,27 @@
             <themeCV1BoxParent icon="fa-graduation-cap" title="Academi" :content="infor.study" content-obj />
             <themeCV1BoxParent icon="fa-briefcase" title="Work Experience" :content="infor.experience" content-obj />
 
+            <themeCV1BoxParent icon="fa-briefcase" title="TECHNOLOGY AND SOFTWARE DEVELOPMENT SKILLS">
+              <div class="box-content">
+                <div class="cv-skills cv-tech-skills" v-for="(s, si) in infor.techSkills" :key="si">
+                  <h3>
+                    <span class="box-title change-color" v-html="si"></span>
+                  </h3>
+                  <div class="partitions" v-for="(item, i) in s" :key="i">
+                    <span class="txt-par">
+                      <h4 v-text="item.name"></h4>
+                    </span>
+                    <span class="start-par rating-parent" :title="getTechRate(item.rate)">
+                      <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in item.rate"
+                        :key="r"></i>
+                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (10 - item.rate)" :key="r"></i>
+                    </span>
+                  </div>
+                </div>
+
+              </div>
+            </themeCV1BoxParent>
+
             <themeCV1BoxParent icon="fa-university">
               <div class="box-content" style="white-space: initial">
                 <div class="cv-skills">
@@ -43,9 +64,10 @@
 
                   <div class="partitions" v-for="l in infor.language">
                     <span class="txt-par" v-text="l.title"></span>
-                    <span class="start-par rating-parent">
+                    <span class="start-par rating-parent" :title="rates[l.rate]">
                       <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in l.rate"
-                        :title="rates[r]"></i>
+                        :key="r"></i>
+                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - l.rate)" :key="r"></i>
                     </span>
                   </div>
                 </div>
@@ -56,9 +78,10 @@
                   <h3><span class="box-title change-color">Office</span></h3>
                   <div class="partitions" v-for="o in infor.office">
                     <span class="txt-par" v-text="o.title"> </span>
-                    <span class="start-par rating-parent">
+                    <span class="start-par rating-parent" :title="rates[o.rate]">
                       <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in o.rate"
-                        :title="rates[r]"></i>
+                        :key="r"></i>
+                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - o.rate)" :key="r"></i>
                     </span>
                   </div>
                 </div>
@@ -87,7 +110,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import { RATE, CONTENT_TYPE } from "@/mixins/CONST";
+import { RATE, TECH_RATE } from "@/mixins/CONST";
 
 const rates = ref(RATE);
 
@@ -99,6 +122,10 @@ const prop = defineProps({
     },
   },
 });
+
+const getTechRate = (val) => {
+  return TECH_RATE(val);
+}
 
 const styleAvatar = {
   "background-image": `url('${prop.infor.avatar}')`

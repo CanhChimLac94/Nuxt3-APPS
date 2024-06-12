@@ -61,7 +61,6 @@ const downloadPdf = async () => {
         pdf.save('profile.pdf')
       }
     });
-
   });
 }
 

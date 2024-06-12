@@ -1,6 +1,7 @@
 :root {
 	--change-color: #D06936;
 	--main-color: #D06936;
+	--start-color: #f4b190;
 }
 
 body {
@@ -220,6 +221,23 @@ body {
 			display: inline-block;
 			float: left;
 			position: relative;
+
+			&.cv-tech-skills {
+				width: 100%;
+				padding-top: 2rem;
+
+				&:nth-child(even) {
+					padding-left: 0;
+				}
+
+				.partitions {
+					display: flex;
+
+					span {
+						flex-grow: 1;
+					}
+				}
+			}
 		}
 
 		.cv-skills:nth-child(even) {
@@ -245,7 +263,7 @@ body {
 .partitions .start-par {
 	width: 135px;
 	font-size: 15px;
-	color: #26a69a;
+	color: var(--start-color);
 }
 
 .partitions .start-par i.fa.fa-star-o {
