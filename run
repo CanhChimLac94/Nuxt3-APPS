@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-hot="//192.168.1.22/DATA/05.www"
+hot="//192.168.1.22/DATA/WWW/htmls/html_cv"
 app=$2
 if [ -z "$2"]
 then 
@@ -12,33 +12,34 @@ run() {
 }
 
 copy() {
-  HOST_PATH="$hot/html_post"
-  HOST_CLIENT_PATH="$hot/html_post/CLIENT"
-  HOST_SERVER_PATH="$hot/html_post/SERVER"
-  APP_PATH="apps/$1"
-  APP_CLIENT_PATH="apps/$1/CLIENT"
-  APP_SERVER_PATH="apps/$1/SERVER"
+  HOST_PATH="$hot"
+  APP_PATH="apps/$app"
+  HOST_CLIENT_PATH="$hot/CLIENT"
+  APP_CLIENT_PATH="$APP_PATH/CLIENT"
+  # HOST_SERVER_PATH="$hot/$app/SERVER"
+  # APP_SERVER_PATH="apps/$app/SERVER"
 
   # ----------------DEPLOY CLIENT-------------------------
-  CLIENT_SOURCE=".nuxt"
+  CLIENT_SOURCE=".output"
   rm -r "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  rm -r "$HOST_CLIENT_PATH/src/static"
+  rm -r "$HOST_CLIENT_PATH/src/public"
   mkdir -p -- "$HOST_CLIENT_PATH"
   mkdir -p -- "$HOST_CLIENT_PATH/src"
   cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
-  cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
+  # cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
+  cp -r  "$APP_CLIENT_PATH/src/public" "$HOST_CLIENT_PATH/src/public"
+  cp -v  "$APP_CLIENT_PATH/nuxt.config.ts" "$HOST_CLIENT_PATH/nuxt.config.ts"
   cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
 
   # ----------------DEPLOY SERVER-----------------------
-  rm -r "$HOST_SERVER_PATH/src"
-  mkdir -p -- "$HOST_SERVER_PATH"
-  cp -r   "$APP_SERVER_PATH/src" "$HOST_SERVER_PATH/src"
-  cp -v   "$APP_SERVER_PATH/.env" "$HOST_SERVER_PATH/.env"
-  cp -v   "$APP_SERVER_PATH/package.json" "$HOST_SERVER_PATH/package.json"
+  # rm -r "$HOST_SERVER_PATH/src"
+  # mkdir -p -- "$HOST_SERVER_PATH"
+  # cp -r   "$APP_SERVER_PATH/src" "$HOST_SERVER_PATH/src"
+  # cp -v   "$APP_SERVER_PATH/.env" "$HOST_SERVER_PATH/.env"
+  # cp -v   "$APP_SERVER_PATH/package.json" "$HOST_SERVER_PATH/package.json"
 
   # --------------------------------------------------
-  cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
+  cp -v "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
 
 }
 

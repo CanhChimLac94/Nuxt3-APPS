@@ -6,6 +6,7 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "start": "set PORT=3002 && node .output/server/index.mjs",
     "postinstall": "nuxt prepare",
     "test": ""
   },
@@ -18,6 +19,7 @@
     "sass": "^1.65.1"
   },
   "dependencies": {
-    "html-to-image": "^1.11.11"
+    "html-to-image": "^1.11.11",
+    "jspdf": "^2.5.1"
   }
 }
