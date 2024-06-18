@@ -12,41 +12,43 @@
   </div>
 </template>
 <script setup>
-import { reactive, computed } from 'vue'
+import { reactive, computed } from "vue";
 // import * as htmlToImage from 'html-to-image';
 // import { toPng, toJpeg, toBlob, toPixelData, toSvg } from 'html-to-image';
-import { toSvg, toBlob } from 'html-to-image';
+import { toSvg, toBlob } from "html-to-image";
 import { jsPDF } from "jspdf";
 
 const contentProfile = ref(); // computed(() => document.getElementById('containerCV'))
 
 onMounted(() => {
-  contentProfile.value = document.getElementById('containerCV');
-})
+  contentProfile.value = document.getElementById("containerCV");
+});
 
 const download = (dataUrl, fileName) => {
-  const link = document.createElement('a');
+  const link = document.createElement("a");
   link.download = fileName;
   link.href = dataUrl;
   link.click();
-}
+};
 
 const getPrintContent = async () => {
   const img = new Image();
-  img.src = await toSvg(document.getElementById('containerCV'))
-    .then(dataUrl => dataUrl);
+  img.src = await toSvg(document.getElementById("containerCV")).then(
+    (dataUrl) => dataUrl
+  );
   return img;
-}
+};
 
 function PrintElem(image) {
-  const mywindow = window.open('', 'PRINT', 'height=400,width=600');
+  const mywindow = window.open("", "PRINT", "height=600,width=800");
   mywindow.document.body.append(image);
   mywindow.document.close(); // necessary for IE >= 10
   mywindow.focus(); // necessary for IE >= 10*/
-
-  image.addEventListener('load', () => {
-    mywindow.print();
+  mywindow.onafterprint = () => {
     mywindow.close();
+  };
+  image.addEventListener("load", async () => {
+    await mywindow.print();
   });
   return true;
 }
@@ -54,15 +56,16 @@ function PrintElem(image) {
 const downloadPdf = async () => {
   const doc = new jsPDF();
   const image = await getPrintContent();
-  image.addEventListener('load', () => {
+  image.addEventListener("load", () => {
     // console.log('images: ', image);
-    doc.html(`<image src="${image.src}" />`, {
+    // `<image src="${image.src}" />`
+    doc.html(document.getElementById("containerCV"), {
       callback: (pdf) => {
-        pdf.save('profile.pdf')
-      }
+        doc.save("profile.pdf");
+      },
     });
   });
-}
+};
 
 const print = async () => {
   const img = await getPrintContent();

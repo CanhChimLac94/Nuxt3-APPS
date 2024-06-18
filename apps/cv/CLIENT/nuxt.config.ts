@@ -49,7 +49,7 @@ const nuxtConfig = {
       title: appName || "Nuxt 3",
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-        { rel: 'stylesheet', href: 'https://fonts.gstatic.com', crossorigin: "anonymous" },
+        // { rel: 'stylesheet', href: 'https://fonts.gstatic.com', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto&display=swap', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css', crossorigin: "anonymous" },
 
