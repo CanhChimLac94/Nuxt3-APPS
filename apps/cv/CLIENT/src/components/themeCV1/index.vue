@@ -103,6 +103,15 @@
                 </div>
               </div>
             </themeCV1BoxParent>
+
+            <themeCV1BoxParent icon="fa-certificate" title="Certificates">
+              <div class="box-content">
+                <div class="cerificate-content" v-for="(cer, ic) in infor.certificates"
+                  :style="styleCertificateContent(cer)" :key="ic">
+
+                </div>
+              </div>
+            </themeCV1BoxParent>
           </div>
         </div>
       </div>
@@ -129,6 +138,12 @@ const getTechRate = (val) => {
 
 const styleAvatar = {
   "background-image": `url('${prop.infor.avatar}')`
+}
+
+const styleCertificateContent = (cer) => {
+  return {
+    "background-image": `url('${cer}')`,
+  }
 }
 
 </script>
