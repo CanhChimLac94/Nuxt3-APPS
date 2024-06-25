@@ -22,12 +22,12 @@ copy() {
   # ----------------DEPLOY CLIENT-------------------------
   CLIENT_SOURCE=".output"
   rm -r "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  rm -r "$HOST_CLIENT_PATH/src/public"
+  # rm -r "$HOST_CLIENT_PATH/src/public"
   mkdir -p -- "$HOST_CLIENT_PATH"
-  mkdir -p -- "$HOST_CLIENT_PATH/src"
+  # mkdir -p -- "$HOST_CLIENT_PATH/src"
   cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
   # cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
-  cp -r  "$APP_CLIENT_PATH/src/public" "$HOST_CLIENT_PATH/src/public"
+  # cp -r  "$APP_CLIENT_PATH/src/public" "$HOST_CLIENT_PATH/src/public"
   cp -v  "$APP_CLIENT_PATH/nuxt.config.ts" "$HOST_CLIENT_PATH/nuxt.config.ts"
   cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
 

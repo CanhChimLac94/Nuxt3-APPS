@@ -2,7 +2,7 @@
   <div class="container">
     <div class="row">
       <button class="btn btn-print pointer" @click="print()">Print</button>
-      <button class="btn btn-print pointer" @click="downloadPdf()">Download PDF</button>
+      <!-- <button class="btn btn-print pointer" @click="downloadPdf()">Download PDF</button> -->
     </div>
     <div id="containerCV" class="row">
       <slot>
