@@ -244,12 +244,22 @@ body {
 			padding-left: 15px;
 		}
 
-		.cerificate-content {
-			width: 100%;
-			padding-top: 60%;
-			background-size: contain;
-			background-repeat: no-repeat;
-			background-position: center;
+		.certificate-contain {
+
+			.cerificate-content {
+				width: 100%;
+				padding-top: 60%;
+				background-size: contain;
+				background-repeat: no-repeat;
+				background-position: center;
+				position: relative;
+			}
+
+			.line-start {
+				text-align: center;
+				color: var(--start-color);
+			}
+
 		}
 
 	}

@@ -106,9 +106,12 @@
 
             <themeCV1BoxParent icon="fa-certificate" title="Certificates">
               <div class="box-content">
-                <div class="cerificate-content" v-for="(cer, ic) in infor.certificates"
-                  :style="styleCertificateContent(cer)" :key="ic">
-
+                <div class="certificate-contain" v-for="(cer, ic) in infor.certificates" :key="ic">
+                  <div class="line1 line-start">
+                    <i class="fa fa-star fa-sm" v-for="i in 3"></i>
+                  </div>
+                  <div class="cerificate-content" :style="styleCertificateContent(cer)">
+                  </div>
                 </div>
               </div>
             </themeCV1BoxParent>
