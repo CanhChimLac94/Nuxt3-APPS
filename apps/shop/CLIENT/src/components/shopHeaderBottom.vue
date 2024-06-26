@@ -5,10 +5,10 @@
         <a class="navbar-brand" href="index.html">
           <img
             class="logo_light"
-            src="assets/images/logo_light.png"
+            src="/assets/images/logo_light.png"
             alt="logo"
           />
-          <img class="logo_dark" src="assets/images/logo_dark.png" alt="logo" />
+          <img class="logo_dark" src="/assets/images/logo_dark.png" alt="logo" />
         </a>
         <button
           class="navbar-toggler"
@@ -305,7 +305,7 @@
                   <div class="col-sm-4">
                     <div class="header-banner">
                       <img
-                        src="assets/images/menu_banner1.jpg"
+                        src="/assets/images/menu_banner1.jpg"
                         alt="menu_banner1"
                       />
                       <div class="banne_info">
@@ -318,7 +318,7 @@
                   <div class="col-sm-4">
                     <div class="header-banner">
                       <img
-                        src="assets/images/menu_banner2.jpg"
+                        src="/assets/images/menu_banner2.jpg"
                         alt="menu_banner2"
                       />
                       <div class="banne_info">
@@ -331,7 +331,7 @@
                   <div class="col-sm-4">
                     <div class="header-banner">
                       <img
-                        src="assets/images/menu_banner3.jpg"
+                        src="/assets/images/menu_banner3.jpg"
                         alt="menu_banner3"
                       />
                       <div class="banne_info">
@@ -665,7 +665,7 @@
                         <div class="shop_banner">
                           <div class="banner_img overlay_bg_40">
                             <img
-                              src="assets/images/shop_banner.jpg"
+                              src="/assets/images/shop_banner.jpg"
                               alt="shop_banner"
                             />
                           </div>
@@ -729,7 +729,7 @@
                   <a href="#" class="item_remove"><i class="ion-close"></i></a>
                   <a href="#">
                     <img
-                      src="assets/images/cart_thamb1.jpg"
+                      src="/assets/images/cart_thamb1.jpg"
                       alt="cart_thumb1"
                     />
                     Variable product 001
@@ -746,7 +746,7 @@
                   <a href="#" class="item_remove"><i class="ion-close"></i></a>
                   <a href="#">
                     <img
-                      src="assets/images/cart_thamb2.jpg"
+                      src="/assets/images/cart_thamb2.jpg"
                       alt="cart_thumb2"
                     />
                     Ornare sed consequat

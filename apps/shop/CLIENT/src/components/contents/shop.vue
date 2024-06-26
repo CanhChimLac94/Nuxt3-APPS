@@ -75,7 +75,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img1.jpg"
+                          src="/assets/images/product_img1.jpg"
                           alt="product_img1"
                         />
                       </a>
@@ -143,7 +143,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img2.jpg"
+                          src="/assets/images/product_img2.jpg"
                           alt="product_img2"
                         />
                       </a>
@@ -212,7 +212,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img3.jpg"
+                          src="/assets/images/product_img3.jpg"
                           alt="product_img3"
                         />
                       </a>
@@ -278,7 +278,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img4.jpg"
+                          src="/assets/images/product_img4.jpg"
                           alt="product_img4"
                         />
                       </a>
@@ -344,7 +344,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img5.jpg"
+                          src="/assets/images/product_img5.jpg"
                           alt="product_img5"
                         />
                       </a>
@@ -413,7 +413,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img6.jpg"
+                          src="/assets/images/product_img6.jpg"
                           alt="product_img6"
                         />
                       </a>
@@ -481,7 +481,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img7.jpg"
+                          src="/assets/images/product_img7.jpg"
                           alt="product_img7"
                         />
                       </a>
@@ -549,7 +549,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img8.jpg"
+                          src="/assets/images/product_img8.jpg"
                           alt="product_img8"
                         />
                       </a>
@@ -626,7 +626,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img9.jpg"
+                          src="/assets/images/product_img9.jpg"
                           alt="product_img9"
                         />
                       </a>
@@ -695,7 +695,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img6.jpg"
+                          src="/assets/images/product_img6.jpg"
                           alt="product_img6"
                         />
                       </a>
@@ -762,7 +762,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img11.jpg"
+                          src="/assets/images/product_img11.jpg"
                           alt="product_img11"
                         />
                       </a>
@@ -830,7 +830,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img7.jpg"
+                          src="/assets/images/product_img7.jpg"
                           alt="product_img7"
                         />
                       </a>
@@ -898,7 +898,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img8.jpg"
+                          src="/assets/images/product_img8.jpg"
                           alt="product_img8"
                         />
                       </a>
@@ -966,7 +966,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img5.jpg"
+                          src="/assets/images/product_img5.jpg"
                           alt="product_img5"
                         />
                       </a>
@@ -1034,7 +1034,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img12.jpg"
+                          src="/assets/images/product_img12.jpg"
                           alt="product_img12"
                         />
                       </a>
@@ -1103,7 +1103,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img10.jpg"
+                          src="/assets/images/product_img10.jpg"
                           alt="product_img10"
                         />
                       </a>
@@ -1180,7 +1180,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img5.jpg"
+                          src="/assets/images/product_img5.jpg"
                           alt="product_img5"
                         />
                       </a>
@@ -1248,7 +1248,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img12.jpg"
+                          src="/assets/images/product_img12.jpg"
                           alt="product_img12"
                         />
                       </a>
@@ -1316,7 +1316,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img9.jpg"
+                          src="/assets/images/product_img9.jpg"
                           alt="product_img9"
                         />
                       </a>
@@ -1385,7 +1385,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img10.jpg"
+                          src="/assets/images/product_img10.jpg"
                           alt="product_img10"
                         />
                       </a>
@@ -1454,7 +1454,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img7.jpg"
+                          src="/assets/images/product_img7.jpg"
                           alt="product_img7"
                         />
                       </a>
@@ -1522,7 +1522,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img11.jpg"
+                          src="/assets/images/product_img11.jpg"
                           alt="product_img11"
                         />
                       </a>
@@ -1589,7 +1589,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img8.jpg"
+                          src="/assets/images/product_img8.jpg"
                           alt="product_img8"
                         />
                       </a>
@@ -1658,7 +1658,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img6.jpg"
+                          src="/assets/images/product_img6.jpg"
                           alt="product_img6"
                         />
                       </a>
@@ -1734,7 +1734,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img4.jpg"
+                          src="/assets/images/product_img4.jpg"
                           alt="product_img4"
                         />
                       </a>
@@ -1800,7 +1800,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img9.jpg"
+                          src="/assets/images/product_img9.jpg"
                           alt="product_img9"
                         />
                       </a>
@@ -1868,7 +1868,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img8.jpg"
+                          src="/assets/images/product_img8.jpg"
                           alt="product_img8"
                         />
                       </a>
@@ -1937,7 +1937,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img1.jpg"
+                          src="/assets/images/product_img1.jpg"
                           alt="product_img1"
                         />
                       </a>
@@ -2005,7 +2005,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img12.jpg"
+                          src="/assets/images/product_img12.jpg"
                           alt="product_img12"
                         />
                       </a>
@@ -2073,7 +2073,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img6.jpg"
+                          src="/assets/images/product_img6.jpg"
                           alt="product_img6"
                         />
                       </a>
@@ -2141,7 +2141,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img7.jpg"
+                          src="/assets/images/product_img7.jpg"
                           alt="product_img7"
                         />
                       </a>
@@ -2209,7 +2209,7 @@
                     <div class="product_img">
                       <a href="shop-product-detail.html">
                         <img
-                          src="assets/images/product_img11.jpg"
+                          src="/assets/images/product_img11.jpg"
                           alt="product_img11"
                         />
                       </a>

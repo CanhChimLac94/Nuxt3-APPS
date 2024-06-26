@@ -34,7 +34,7 @@ const props = withDefaults(defineProps<Prop>(), {
     {
       title: "New Collection",
       subTitle: "Super Sale",
-      img: "assets/images/shop_banner_img1.jpg",
+      img: "/assets/images/shop_banner_img1.jpg",
       target: {
         href: "shop-left-sidebar.html",
         text: "Shop Now",
@@ -43,7 +43,7 @@ const props = withDefaults(defineProps<Prop>(), {
     {
       title: "New Season",
       subTitle: "Sale 40% Off",
-      img: "assets/images/shop_banner_img2.jpg",
+      img: "/assets/images/shop_banner_img2.jpg",
       target: {
         href: "shop-left-sidebar.html",
         text: "Shop Now",

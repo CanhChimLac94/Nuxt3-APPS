@@ -10,7 +10,7 @@
       <div class="carousel-inner">
         <div
           class="carousel-item active background_bg"
-          data-img-src="assets/images/banner1.jpg"
+          data-img-src="/assets/images/banner1.jpg"
         >
           <div class="banner_slide_content">
             <div class="container">
@@ -48,7 +48,7 @@
         </div>
         <div
           class="carousel-item background_bg"
-          data-img-src="assets/images/banner2.jpg"
+          data-img-src="/assets/images/banner2.jpg"
         >
           <div class="banner_slide_content">
             <div class="container">
@@ -86,7 +86,7 @@
         </div>
         <div
           class="carousel-item background_bg"
-          data-img-src="assets/images/banner3.jpg"
+          data-img-src="/assets/images/banner3.jpg"
         >
           <div class="banner_slide_content">
             <div class="container">

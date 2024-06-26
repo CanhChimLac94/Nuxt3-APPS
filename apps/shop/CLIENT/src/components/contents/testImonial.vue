@@ -30,7 +30,7 @@
               </div>
               <div class="author_wrap">
                 <div class="author_img">
-                  <img src="assets/images/user_img1.jpg" alt="user_img1" />
+                  <img src="/assets/images/user_img1.jpg" alt="user_img1" />
                 </div>
                 <div class="author_name">
                   <h6>Lissa Castro</h6>
@@ -49,7 +49,7 @@
               </div>
               <div class="author_wrap">
                 <div class="author_img">
-                  <img src="assets/images/user_img2.jpg" alt="user_img2" />
+                  <img src="/assets/images/user_img2.jpg" alt="user_img2" />
                 </div>
                 <div class="author_name">
                   <h6>Alden Smith</h6>
@@ -68,7 +68,7 @@
               </div>
               <div class="author_wrap">
                 <div class="author_img">
-                  <img src="assets/images/user_img3.jpg" alt="user_img3" />
+                  <img src="/assets/images/user_img3.jpg" alt="user_img3" />
                 </div>
                 <div class="author_name">
                   <h6>Daisy Lana</h6>
@@ -87,7 +87,7 @@
               </div>
               <div class="author_wrap">
                 <div class="author_img">
-                  <img src="assets/images/user_img4.jpg" alt="user_img4" />
+                  <img src="/assets/images/user_img4.jpg" alt="user_img4" />
                 </div>
                 <div class="author_name">
                   <h6>John Becker</h6>

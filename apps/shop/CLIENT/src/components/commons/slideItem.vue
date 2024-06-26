@@ -14,7 +14,7 @@
 const props = defineProps({
   title: {type: String, default: 'New Collection'},
   subTitle: { type: String, default: "Sale off" },
-  img: { type: String, default: `assets/images/shop_banner_img1.jpg` },
+  img: { type: String, default: `/assets/images/shop_banner_img1.jpg` },
   target: {
     type: Object,
     default() {

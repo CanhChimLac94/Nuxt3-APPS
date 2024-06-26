@@ -18,7 +18,7 @@
         </div>
         <div class="col-md-5">
           <div class="text-center trading_img">
-            <img src="assets//images/tranding_img.png" alt="tranding_img" />
+            <img src="/assets/images/tranding_img.png" alt="tranding_img" />
           </div>
         </div>
       </div>

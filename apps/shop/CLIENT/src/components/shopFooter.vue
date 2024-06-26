@@ -1,5 +1,5 @@
 <script setup>
-const logo = ref("assets/images/logo_light.png");
+const logo = ref("/assets/images/logo_light.png");
 const slogan = ref(
   "If you are going to use of Lorem Ipsum need to be sure there isn't hidden of text"
 );
@@ -37,13 +37,13 @@ const myAccount = ref([
 ]);
 
 const payment = ref([
-  { to: "#", icon: "assets/images/visa.png", text: "visa" },
-  { to: "#", icon: "assets/images/discover.png", text: "discover" },
-  { to: "#", icon: "assets/images/master_card.png", text: "master_card" },
-  { to: "#", icon: "assets/images/paypal.png", text: "paypal" },
+  { to: "#", icon: "/assets/images/visa.png", text: "visa" },
+  { to: "#", icon: "/assets/images/discover.png", text: "discover" },
+  { to: "#", icon: "/assets/images/master_card.png", text: "master_card" },
+  { to: "#", icon: "/assets/images/paypal.png", text: "paypal" },
   {
     to: "#",
-    icon: "assets/images/amarican_express.png",
+    icon: "/assets/images/amarican_express.png",
     text: "amarican_express",
   },
 ]);

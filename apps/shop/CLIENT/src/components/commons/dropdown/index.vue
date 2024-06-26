@@ -9,7 +9,7 @@ defineProps({
     default: () => [
       {
         title: "English",
-        icon: "assets/images/eng.png",
+        icon: "/assets/images/eng.png",
       },
     ],
   },

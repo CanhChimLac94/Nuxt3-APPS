@@ -21,7 +21,7 @@
             <div class="col-sm-5">
               <div
                 class="background_bg h-100"
-                data-img-src="assets/images/popup_img.jpg"
+                data-img-src="/assets/images/popup_img.jpg"
               ></div>
             </div>
             <div class="col-sm-7">
