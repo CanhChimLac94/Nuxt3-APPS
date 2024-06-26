@@ -17,20 +17,57 @@ tempServerPath=".server"
 cd "$(dirname "$0")"
 SCRIPT_DIR="$(pwd)"
 
+windows() { [[ -n "$WINDIR" ]]; }
+
+init() {
+  if [ ! -d "$2/node_modules" ]; then
+    echo "not exesit: $2"
+    cp -v "$1\\package.json" "$2\\package.json"
+    cd "$2" && yarn "install" &&
+    cd "$(dirname "$0")"
+  fi
+}
+
+mklink() {
+  #  init "$1" "$2"
+   echo "mklink path: $1 : $2"
+   if windows; then
+      cmdExcute="mklink /D \"$1\" \"$2\""
+      # echo "cmdExcute: $cmdExcute"
+      cmd <<< "$cmdExcute" > /dev/null
+   else
+      ln -s "$2" "$1"
+   fi
+   echo 'End.'
+}
+
 init_server() {
-  mkdir -p -- "$tempServerPath"
-  rm -r "$APP_SERVER_PATH/node_modules"
-  rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
-  cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
-  cd "$tempServerPath" && yarn "install" &
-  cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
+  if [ ! -d "$tempServerPath/node_modules"  ]
+  then
+    echo "begin init server..."
+    mkdir -p -- "$tempServerPath"
+    rm -r "$APP_SERVER_PATH/node_modules"
+    rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
+    cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
+    cd "$tempServerPath" && yarn "install" &
+    cd "$(dirname "$0")"
+    # cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
+  fi
 }
 
 run_server() {
-  if [ ! -d "$APP_SERVER_PATH/node_modules"  ]
-  then
-    init_server
+  init_server
+  rootNode="apps/$app/SERVER/node_modules"
+  targetNode="$tempServerPath/node_modules"
+  if windows; then
+    rootNode=$(echo "%cd%/$rootNode" | sed -e "s/\//\\\\/g")
+    targetNode=$(echo "%cd%/$targetNode" | sed -e "s/\//\\\\/g")
+  else
+    rootNode="$SCRSCRIPT_DIR/$rootNode"
+    targetNode="$SCRSCRIPT_DIR/$targetNode"
   fi
+  echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
+  mklink "$rootNode" "$targetNode"
   cd "$APP_SERVER_PATH" && yarn "run" "dev"
 }
 
