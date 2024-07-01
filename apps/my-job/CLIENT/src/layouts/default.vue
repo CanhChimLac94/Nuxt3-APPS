@@ -11,19 +11,17 @@
 <script lang="js" setup>
 
 import { ref } from "vue";
-import { SHOP_WISE_HEAD } from "~/const/config";
+// import { SHOP_WISE_HEAD } from "~/const/config";
 
 const showLoader = ref(true);
 
-useHead(SHOP_WISE_HEAD);
+useHead({});
 
 onMounted(() => {
-  // window.test = 123;
-  setTimeout(() => {
-    showLoader.value = false;
-  }, 700);
-
-  // init();
+  // // window.test = 123;
+  // setTimeout(() => {
+  //   showLoader.value = false;
+  // }, 700);
 });
 
 </script>

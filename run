@@ -8,10 +8,60 @@ if [ ! -z "$2" ]
 then 
   app=$2
 fi
+
+APP_CLIENT_PATH="apps/$app/CLIENT"
+APP_SERVER_PATH="apps/$app/SERVER"
+tempServerPath=".server"
+
 # echo "host: $host; app: $app" && exit
+cd "$(dirname "$0")"
+SCRIPT_DIR="$(pwd)"
+
+windows() { [[ -n "$WINDIR" ]]; }
+
+mklink() {
+   echo "mklink path: $1 : $2"
+   if windows; then
+      cmdExcute="mklink /D \"$1\" \"$2\""
+      cmd <<< "$cmdExcute" > /dev/null
+   else
+      ln -s "$2" "$1"
+   fi
+   echo 'End.'
+}
+
+init_server() {
+  if [ ! -d "$tempServerPath/node_modules"  ]
+  then
+    echo "begin init server..."
+    mkdir -p -- "$tempServerPath"
+    rm -r "$APP_SERVER_PATH/node_modules"
+    rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
+    cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
+    cd "$tempServerPath" && yarn "install" &
+    cd "$(dirname "$0")"
+    # cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
+  fi
+}
+
+run_server() {
+  init_server
+  rootNode="apps/$app/SERVER/node_modules"
+  targetNode="$tempServerPath/node_modules"
+  if windows; then
+    rootNode=$(echo "%cd%/$rootNode" | sed -e "s/\//\\\\/g")
+    targetNode=$(echo "%cd%/$targetNode" | sed -e "s/\//\\\\/g")
+  else
+    rootNode="$SCRSCRIPT_DIR/$rootNode"
+    targetNode="$SCRSCRIPT_DIR/$targetNode"
+  fi
+  echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
+  mklink "$rootNode" "$targetNode"
+  cd "$APP_SERVER_PATH" && yarn "run" "dev"
+}
 
 run() {
-  "npm" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
+  "yarn" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
 }  
 
 copy() {
@@ -105,13 +155,15 @@ case $1 in
     docker $1
     exit
   ;;
+  "init")
+    init_server
+    exit
+  ;;
   "devs"|*)
-    cd ./apps/$app/SERVER && npm "run" "dev" &
-    # run dev $app
- 
-    # run generate $1
-    # run build $1 && 
-    # run start $1    
+    # cd ./apps/$app/SERVER && npm "run" "dev" &
+    # run_server
+    run_server &
+    run dev $app    
     exit
   ;;
   # *)
