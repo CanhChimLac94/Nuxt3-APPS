@@ -6,5 +6,4 @@ import { MediaService } from "./abook.service";
     controllers: [MediaController],
     providers: [MediaService]
 })
-
 export class MediaModule { }

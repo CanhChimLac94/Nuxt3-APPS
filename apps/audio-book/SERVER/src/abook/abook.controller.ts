@@ -6,6 +6,11 @@ export class MediaController {
 
   constructor(private mediaService: MediaService) { }
 
+  @Get()
+  async index(){
+    return 'Wellcome to Book';
+  }
+
   @Get("getLinkVideo")
   async getVideoInfo(@Body() body: any) {
     const data = this.mediaService.ssVideo(
