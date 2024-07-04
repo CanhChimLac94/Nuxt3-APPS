@@ -52,13 +52,14 @@ const nuxtConfig = {
         // { rel: 'stylesheet', href: 'https://fonts.gstatic.com', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto&display=swap', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css', crossorigin: "anonymous" },
+        { rel: 'stylesheet', href: 'https://trandung.ddnsfree.com/cdn/css/bootstrap.min.css', crossorigin: "anonymous" },
 
         // CSS 
         // { rel: 'stylesheet', href: "assets/css/style.css" },
 
       ],
       script: [
-        // "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+        { src: "https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" },
       ]
     }
   }
