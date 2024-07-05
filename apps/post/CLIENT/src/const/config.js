@@ -2,7 +2,7 @@ export const SHOP_WISE_HEAD = {
   title: "Test-website",
   link: [
     // Animation CSS 
-    { rel: 'stylesheet', href: "assets/css/animate.css" },
+    // { rel: 'stylesheet', href: "assets/css/animate.css" },
     // // Latest Bootstrap min CSS 
     // { rel: 'stylesheet', href: "assets/bootstrap/css/bootstrap.min.css" },
     // // Google Font 
@@ -29,7 +29,7 @@ export const SHOP_WISE_HEAD = {
     // { rel: 'stylesheet', href: "assets/css/responsive.css" },
   ],
   script: [
-    { src: "assets/js/jquery-3.6.0.min.js" },
+    // { src: "assets/js/jquery-3.6.0.min.js" },
     //  popper min js // 
     // { src: "assets/js/popper.min.js" },
     // //  Latest compiled and minified Bootstrap //  

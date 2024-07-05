@@ -1,2 +1,6 @@
-export * from '@/abook/abook.module';
-export * from '@/abook2/abook.module';
+import { log, LoadModules } from '@/helper'
+
+const ext = '.module.js';
+const allModules = LoadModules(`${__dirname}`, file => file.endsWith(ext));
+
+export default allModules;
