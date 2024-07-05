@@ -9,21 +9,17 @@ export const getDirectories = source =>
     .filter(dirent => dirent.isDirectory())
     .map(dirent => dirent.name);
 
-export const LoadModules = (source, filter) => getDirectories(source)
-  .reduce((loadedModules, module) => {
-    let files = readdirSync(`${source}/${module}`);
-    if (!filter || 'function' !== typeof filter) {
-      const ext = '.module.js';
-      filter = f => f.endsWith(ext);
-    }
-    files = files.filter(filter);
-    // if (filter && 'function' === typeof filter) {
-    // }
-    files.forEach(file => {
-      const DModule = require(`${source}/${module}/${file}`);
+export const LoadModules = (source, filter?) => {
+  if (!filter || 'function' !== typeof filter) {
+    filter = f => f.endsWith('.module.js');
+  }
+  return readdirSync(source)
+    .filter(filter)
+    .reduce((loadedModules, file) => {
+      const DModule = require(`${source}/${file}`);
       for (let moduleName in DModule) {
         loadedModules.push(DModule[moduleName]);
       }
-    });
-    return loadedModules;
-  }, []);
+      return loadedModules;
+    }, []);
+}

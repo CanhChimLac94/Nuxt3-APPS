@@ -1,6 +1,11 @@
-import { log, LoadModules } from '@/helper'
+import { log, LoadModules, getDirectories } from '@/helper'
 
-const ext = '.module.js';
-const allModules = LoadModules(`${__dirname}`, file => file.endsWith(ext));
+const allModules = getDirectories(`${__dirname}`)
+  .reduce((loadedModules, module) => {
+    return [
+      ...loadedModules,
+      ...LoadModules(`${__dirname}/${module}`, file => file.endsWith('.module.js')),
+    ];
+  }, []);
 
 export default allModules;
