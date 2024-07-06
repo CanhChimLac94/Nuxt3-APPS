@@ -4,9 +4,6 @@
       <button class="btn btn-print pointer" @click="downloadPdf()">
         Download PDF
       </button>
-      <v-btn>
-        Download PDF
-      </v-btn>
     </div>
     <div id="containerCV" class="row">
       <slot>
