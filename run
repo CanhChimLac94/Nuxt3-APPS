@@ -30,15 +30,17 @@ init() {
 
 mklink() {
   #  init "$1" "$2"
-   echo "mklink path: $1 : $2"
+   echo "mklink path: $1 ; $2"
    if windows; then
-      cmdExcute="mklink /D \"$1\" \"$2\""
-      # echo "cmdExcute: $cmdExcute"
-      cmd <<< "$cmdExcute" > /dev/null
+      cmdExcute="mklink /D /J \"$1\" \"$2\""
+      echo "cmdExcute: $cmdExcute"
+      cmd <<< $cmdExcute > /dev/null
+      # cmd <<< "" > /dev/null
    else
+      echo "ls $2 $1"
       ln -s "$2" "$1"
    fi
-   echo 'End.'
+   echo 'End make link node_modules.'
 }
 
 init_server() {
@@ -172,7 +174,6 @@ case $1 in
   ;;
   "devs"|*)
     # cd ./apps/$app/SERVER && npm "run" "dev" &
-    # run_server
     run_server &
     run dev $app
 
