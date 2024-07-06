@@ -3,7 +3,7 @@ export const profile = {
   engName: 'Tran Van Dung',
   birthday: '07/05/1994',
   sex: 'Nam',
-  email: 'Tranvandung.melinh@gmail.com',
+  email: 'Trandung.dev@gmail.com',
   phoneNumber: '0944830994',
   address: 'Mê Linh, Mê Linh, Hà Nội',
   jobTitle: 'Information technology engineer',
