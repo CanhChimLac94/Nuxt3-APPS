@@ -1,0 +1,3 @@
+export const DB_PROVIDE = {
+  MONGODB: 'MONGODB_CONNECTION'
+}

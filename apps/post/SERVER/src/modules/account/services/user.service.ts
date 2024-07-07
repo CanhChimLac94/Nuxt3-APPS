@@ -1,0 +1,45 @@
+import { Injectable, Inject } from "@nestjs/common";
+import { Model } from 'mongoose';
+import { UserProvider } from "../connectors/user.connector";
+import { MongoService } from "@/sercives/mongodb.service";
+
+const bcrypt = require('bcrypt');
+const salt = bcrypt.genSaltSync(11);
+const user = (userName, fullName, pass) => ({
+  userName, fullName,
+  email: "canhchimlac.94@gmail.com",
+  password: bcrypt.hashSync(pass, salt),
+})
+
+@Injectable()
+export class UserService extends MongoService {
+
+  constructor(
+    @Inject(UserProvider.name) private readonly userModel: Model<any>,
+  ) {
+    super(userModel);
+  }
+
+  async checkExist(item) {
+    let existU: any = await super.checkExist(item);
+    if (true === existU) return existU;
+    const { userName, email } = item;
+    existU = await this.model.find({
+      $or: [{ userName }, { email }]
+    }).exec();
+    if (existU.length > 0) return true;
+    return false;
+  }
+
+  async setDefault() {
+    const result = [];
+    ([
+      user('administrator', 'Trần Văn Dũng-administrator', "canhchimlac@94"),
+      user('admin', 'Trần Văn Dũng-admin', "canhchimlac@94"),
+    ]).forEach(u => {
+      result.push(this.push(u));
+    });
+    return Promise.all(result);
+  }
+
+}

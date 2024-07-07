@@ -6,7 +6,7 @@ import AllModules from '@/modules'
 
 @Module({
   imports: [
-    ...AllDatabaseConnector,
+    // ...AllDatabaseConnector,
     ...AllModules
   ],
   controllers: [AppController],

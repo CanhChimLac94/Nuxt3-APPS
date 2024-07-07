@@ -1,11 +1,26 @@
+import * as mongoose from 'mongoose';
 import { Module } from "@nestjs/common";
-import { MongooseModule } from '@nestjs/mongoose';
-import mongodbConfig from '@/config/database/mongodb.config';
+// import { MongooseModule } from '@nestjs/mongoose';
+
+import { connectString as mongodbConnector } from '@/config/database/mongodb.config';
+
+const databaseProviders = [
+  {
+    provide: 'MONGODB_CONNECTION',
+    useFactory: (): Promise<typeof mongoose> =>
+      mongoose.connect(mongodbConnector)
+  },
+
+];
 
 @Module({
-  imports: [MongooseModule.forRoot(`mongodb://${mongodbConfig.hot}/${mongodbConfig.database}`,
-    {
-      // connectionName: 'mongodb',
-    })],
+  // imports: [
+  //   MongooseModule.forRoot(mongodbConnector, {
+  //     // connectionName: 'mongodb',
+  //   }),
+  // ],
+  providers: [...databaseProviders],
+  exports: [...databaseProviders],
 })
-export class MongodbDatabaseProviderModule { }
+export class MongodbDatabaseModule { }
+
