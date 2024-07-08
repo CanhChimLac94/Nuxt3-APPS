@@ -1,6 +1,6 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
-import { UserProvider } from "../connectors/user.connector";
+import { User, UserProvider } from "../connectors/user.connector";
 import { MongoService } from "@/sercives/mongodb.service";
 
 const bcrypt = require('bcrypt');
@@ -29,6 +29,15 @@ export class UserService extends MongoService {
     }).exec();
     if (existU.length > 0) return true;
     return false;
+  }
+
+  async getUserByName(userName): Promise<User> {
+    return this.userModel.findOne({
+      $or: [
+        { userName: userName },
+        { email: userName }
+      ]
+    }, "", null).lean();
   }
 
   async setDefault() {
