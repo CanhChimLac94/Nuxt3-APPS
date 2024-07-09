@@ -1,5 +1,5 @@
 <template>
-  <themeCV1 :infor="{}" />
+  <themeCV1 :infor="infor" />
 </template>
 
 <script setup lang="ts">

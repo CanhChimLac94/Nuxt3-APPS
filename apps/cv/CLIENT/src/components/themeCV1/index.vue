@@ -1,9 +1,9 @@
 <template>
-  <div class="container cv">
-    <div class="row">
+  <div class="container-cv">
+    <div class="row-1">
       <div class="cv-profile-title_cv" v-text="infor.engName || infor.fullName"></div>
     </div>
-    <div class="row">
+    <div class="row-2">
       <div class="cv-content">
         <div class="cv-wrap">
           <div class="cvp-top">
@@ -104,6 +104,14 @@
               </div>
             </themeCV1BoxParent>
 
+            <themeCV1BoxParent icon="fa-tasks" title="Personal Projects">
+              <div class="box-content">
+                <div class="personal-project">
+                  <themeCV1CheckList :list="infor.personalProjects" link />
+                </div>
+              </div>
+            </themeCV1BoxParent>
+
             <themeCV1BoxParent icon="fa-certificate" title="Certificates">
               <div class="box-content">
                 <div class="certificate-contain" v-for="(cer, ic) in infor.certificates" :key="ic">
@@ -115,6 +123,8 @@
                 </div>
               </div>
             </themeCV1BoxParent>
+
+
           </div>
         </div>
       </div>

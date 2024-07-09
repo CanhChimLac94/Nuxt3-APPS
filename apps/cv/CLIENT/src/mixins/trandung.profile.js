@@ -5,6 +5,7 @@ export const profile = {
   sex: 'Nam',
   email: 'Trandung.dev@gmail.com',
   phoneNumber: '0944830994',
+  zalo: '0944830994',
   address: 'Mê Linh, Mê Linh, Hà Nội',
   jobTitle: 'Information technology engineer',
 
@@ -142,7 +143,8 @@ operation, upgrading system`,
     "Teamwork",
     "Planning",
     "Problem-solving",
-    "Research and application of new technologies"
+    "Research",
+    "Application of new technologies",
   ],
   interest: [
     "Read Books",
@@ -155,5 +157,9 @@ operation, upgrading system`,
     `/assets/images/TranVanDungPMPcertificate.JPG`,
     `/assets/images/Bang-tot-nghiep-tran-dung.jpg`
   ],
+  personalProjects: {
+    "Tin tức (Expressjs, Nuxjs)": 'http://nhipsong.ddnsfree.com',
+    // "Tin tức 2 (Expressjs, Nuxjs)": 'http://nhipsong.ddnsfree.com',
+  },
   avatar: `/assets/images/tranVanDung-avarta.jpg`
 }
