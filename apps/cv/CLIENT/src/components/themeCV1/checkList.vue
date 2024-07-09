@@ -1,5 +1,5 @@
 <template>
-  <ul class="check-list lh-28 mb-5" style="margin-bottom: 0;">
+  <ul class="check-list lh-28 mb-3" style="margin-bottom: 0;">
     <li v-for="(item, keyName) in list" :key="keyName">
       <span class="fa-li">
         <i class="fa-solid fa-check-circle change-color"></i>

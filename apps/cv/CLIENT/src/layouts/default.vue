@@ -1,9 +1,9 @@
 <template>
   <div class="container">
-    <div class="row justify-content-end pt-2">
-      <button class="btn btn-print pointer mr-1" @click="print()">
+    <div class="row justify-content-end p-3">
+      <!-- <button class="btn btn-print pointer mr-1" @click="print()">
         Print
-      </button>
+      </button> -->
       <button class="btn btn-print pointer" @click="downloadPdf()">
         Download PDF
       </button>
@@ -31,8 +31,16 @@ function downloadPdf() {
   const element = document.getElementById("containerCV");
   const date = new Date();
   html2pdf().set({
-    filename: `profile-${'TranDung'}-${date.toISOString().split('T')[0]}.pdf`
-  }).from(element).toPdf().save();
+    margin: [10, 10, 0, 10],
+    filename: `profile-${'TranDung'}-${date.toISOString().split('T')[0]}.pdf`,
+    jsPDF: {unit: 'pt', format: 'a4', orientation: 'portrait'},
+    pagebreak: {mode: 'avoid-all'},
+    html2canvas: {dpi: 192, scale: 2, letterRendering: true},
+    image: {type: 'jpeg',quality: 1},
+  }).from(element)
+    .toPdf()
+    .get('pdf')
+    .save();
 }
 
 // print page as window.print()

@@ -23,7 +23,9 @@ init() {
 mklink() {
    init "$1" "$2"
    if windows; then
-      cmd <<< "mklink /D \"$1\node_modules\" \"$2\node_modules\"" > /dev/null
+      targetNode=$(echo "$1" | sed -e "s/\//\\\\/g")
+      rootNode=$(echo "$2" | sed -e "s/\//\\\\/g")
+      cmd <<< "mklink /D \"$targetNode\node_modules\" \"$rootNode\node_modules\"" > /dev/null
    else
       ln -s "$2/node_modules" "$1/node_modules"
    fi

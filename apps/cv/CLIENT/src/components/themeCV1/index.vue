@@ -6,6 +6,7 @@
     <div class="row-2">
       <div class="cv-content">
         <div class="cv-wrap">
+
           <div class="cvp-top">
             <div class="avatar-user position-relative" :style="styleAvatar"></div>
             <div class="infor-user">
@@ -34,8 +35,63 @@
             <themeCV1BoxParent icon="fa-graduation-cap" title="Academi" :content="infor.study" content-obj />
             <themeCV1BoxParent icon="fa-briefcase" title="Work Experience" :content="infor.experience" content-obj />
 
+            <themeCV1BoxParent icon="fa-university" class="languases-and-office">
+              <div class="box-content" style="white-space: initial">
+                <div class="cv-skills">
+                  <h3>
+                    <span class="box-title change-color">Language level</span>
+                  </h3>
+                  <div class="partitions" v-for="l in infor.language">
+                    <span class="txt-par" v-text="l.title"></span>
+                    <span class="start-par rating-parent" :title="rates[l.rate]">
+                      <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in l.rate"
+                        :key="r"></i>
+                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - l.rate)" :key="r"></i>
+                    </span>
+                  </div>
+                </div>
+                <div class="line-2 change-bg-color"></div>
+                <div class="cv-skills">
+                  <h3><span class="box-title change-color">Office</span></h3>
+                  <div class="partitions" v-for="o in infor.office">
+                    <span class="txt-par" v-text="o.title"> </span>
+                    <span class="start-par rating-parent" :title="rates[o.rate]">
+                      <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in o.rate"
+                        :key="r"></i>
+                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - o.rate)" :key="r"></i>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </themeCV1BoxParent>
+            <themeCV1BoxParent icon="fa-star" class="skills-and-hobby">
+              <div class="box-content" style="white-space: initial">
+                <div class="cv-skills">
+                  <h3><span class="box-title change-color">Skills</span></h3>
+                  <themeCV1CheckList :list="infor.skills" />
+                </div>
+                <div class="line-2 change-bg-color"></div>
+                <div class="cv-skills">
+                  <h3><span class="box-title change-color">Hobby</span></h3>
+                  <themeCV1CheckList :list="infor.interest" />
+                </div>
+              </div>
+            </themeCV1BoxParent>
+            <themeCV1BoxParent icon="fa-tasks" title="Personal Projects">
+              <div class="box-content">
+                <div class="personal-project">
+                  <themeCV1CheckList :list="infor.personalProjects" link />
+                </div>
+              </div>
+            </themeCV1BoxParent>
+
             <themeCV1BoxParent icon="fa-briefcase" title="TECHNOLOGY AND SOFTWARE DEVELOPMENT SKILLS">
               <div class="box-content">
+                <div class="partitions no-border">
+                  <div class="start-par rating-parent d-flex justify-content-center w-100">
+                    <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in 3" :key="r"></i>
+                  </div>
+                </div>
                 <div class="cv-skills cv-tech-skills" v-for="(s, si) in infor.techSkills" :key="si">
                   <h3>
                     <span class="box-title change-color" v-html="si"></span>
@@ -51,67 +107,8 @@
                     </span>
                   </div>
                 </div>
-
               </div>
             </themeCV1BoxParent>
-
-            <themeCV1BoxParent icon="fa-university">
-              <div class="box-content" style="white-space: initial">
-                <div class="cv-skills">
-                  <h3>
-                    <span class="box-title change-color">Language level</span>
-                  </h3>
-
-                  <div class="partitions" v-for="l in infor.language">
-                    <span class="txt-par" v-text="l.title"></span>
-                    <span class="start-par rating-parent" :title="rates[l.rate]">
-                      <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in l.rate"
-                        :key="r"></i>
-                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - l.rate)" :key="r"></i>
-                    </span>
-                  </div>
-                </div>
-
-                <div class="line-2 change-bg-color"></div>
-
-                <div class="cv-skills">
-                  <h3><span class="box-title change-color">Office</span></h3>
-                  <div class="partitions" v-for="o in infor.office">
-                    <span class="txt-par" v-text="o.title"> </span>
-                    <span class="start-par rating-parent" :title="rates[o.rate]">
-                      <i class="fa fa-star-o star-fcv change-color rating-child active" v-for="r in o.rate"
-                        :key="r"></i>
-                      <i class="fa fa-star-o star-fcv rating-child active" v-for="r in (5 - o.rate)" :key="r"></i>
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </themeCV1BoxParent>
-
-            <themeCV1BoxParent icon="fa-star">
-              <div class="box-content" style="white-space: initial">
-                <div class="cv-skills">
-                  <h3><span class="box-title change-color">Skills</span></h3>
-                  <themeCV1CheckList :list="infor.skills" />
-                </div>
-
-                <div class="line-2 change-bg-color"></div>
-
-                <div class="cv-skills">
-                  <h3><span class="box-title change-color">Hobby</span></h3>
-                  <themeCV1CheckList :list="infor.interest" />
-                </div>
-              </div>
-            </themeCV1BoxParent>
-
-            <themeCV1BoxParent icon="fa-tasks" title="Personal Projects">
-              <div class="box-content">
-                <div class="personal-project">
-                  <themeCV1CheckList :list="infor.personalProjects" link />
-                </div>
-              </div>
-            </themeCV1BoxParent>
-
             <themeCV1BoxParent icon="fa-certificate" title="Certificates">
               <div class="box-content">
                 <div class="certificate-contain" v-for="(cer, ic) in infor.certificates" :key="ic">
@@ -123,7 +120,6 @@
                 </div>
               </div>
             </themeCV1BoxParent>
-
 
           </div>
         </div>
