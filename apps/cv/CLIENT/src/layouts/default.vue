@@ -33,10 +33,10 @@ function downloadPdf() {
   html2pdf().set({
     margin: [10, 10, 0, 10],
     filename: `profile-${'TranDung'}-${date.toISOString().split('T')[0]}.pdf`,
-    jsPDF: {unit: 'pt', format: 'a4', orientation: 'portrait'},
-    pagebreak: {mode: 'avoid-all'},
-    html2canvas: {dpi: 192, scale: 2, letterRendering: true},
-    image: {type: 'jpeg',quality: 1},
+    jsPDF: { unit: 'pt', format: 'a4', orientation: 'portrait' },
+    pagebreak: { mode: 'avoid-all' },
+    image: { type: 'jpeg', quality: 0.89 },
+    html2canvas: { dpi: 192, scale: 2, letterRendering: true },
   }).from(element)
     .toPdf()
     .get('pdf')
