@@ -40,10 +40,10 @@ const nuxtConfig = {
     isEnabled: true,
     disableServerSideAuth: false,
     baseURL: 'http://localhost:8001/api/auth',
+    globalAppMiddleware: true,
     sessionRefresh: {
       enablePeriodically: true,
       enableOnWindowFocus: true,
-      globalAppMiddleware: true,
     },
     provider: {
       type: 'local',
@@ -52,10 +52,12 @@ const nuxtConfig = {
       },
       endpoints: {
         signIn: { path: '/login', method: 'post' },
-        signOut: { path: '/logout', method: 'post' },
-        signUp: { path: '/register', method: 'post' },
         getSession: { path: '/session', method: 'get' },
-        refresh: { path: '/refresh', method: 'post' }
+        refresh: { path: '/refresh', method: 'post' },
+        signOut: false,
+        signUp: false,
+        // signOut: { path: '/logout', method: 'post' },
+        // signUp: { path: '/register', method: 'post' },
       },
       token: {
         signInResponseTokenPointer: '/token',
@@ -73,6 +75,10 @@ const nuxtConfig = {
         maxAgeInSeconds: 1800,
         cookieDomain: 'sidebase.io'
       },
+      sessionDataType: {
+        id: 'string | number',
+        userName: 'string',
+      }
     },
   },
   css: [

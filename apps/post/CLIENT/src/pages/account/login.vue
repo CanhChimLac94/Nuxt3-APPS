@@ -16,6 +16,22 @@ definePageMeta({
   layout: false
 })
 
+const {
+  status,
+  data,
+  lastRefreshedAt,
+  token,
+  getSession,
+  signUp,
+  signIn,
+  signOut
+} = useAuth();
+
+onMounted(() => {
+  console.log('data: ', {data, signIn});
+  
+});
+
 </script>
 
 <style scoped lang="scss">
