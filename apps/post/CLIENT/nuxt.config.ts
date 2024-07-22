@@ -34,6 +34,7 @@ const nuxtConfig = {
         config.plugins.push(vuetify({ autoImport: true }))
       })
     },
+    '@sidebase/nuxt-auth',
     // async (options, nuxt) => {
     //   nuxt.hooks.hook("vite:extendConfig", (config) =>
     //     // @ts-ignore
