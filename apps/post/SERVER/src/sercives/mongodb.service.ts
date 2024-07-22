@@ -106,13 +106,12 @@ export class MongoService {
     return this.model.findByIdAndDelete(id).exec();
   };
 
-  async removeAll() {
-    return this.model.deleteMany().exec();
+  async removes(_filter = null): Promise<any> {
+    return this.model.deleteMany(_filter).exec();
   };
 
-  async removes(_filter) {
-    const filter = _filter || {};
-    return this.model.deleteMany(filter).exec();
-  }
+  async removeAll(): Promise<any> {
+    return this.removes();
+  };
 
 }

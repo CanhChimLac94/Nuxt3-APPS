@@ -57,6 +57,10 @@ init_server() {
   fi
 }
 
+run() {
+  "npm" "run" "$1" "--" "--config-file" "apps/$app/nuxt.config.js" "-p" "3001"
+}
+
 run_server() {
   init_server
   rootNode="apps/$app/SERVER/node_modules"
@@ -73,17 +77,22 @@ run_server() {
   cd "$APP_SERVER_PATH" && npm "run" "dev"
 }
 
-run() {
-  "npm" "run" "$1" "--" "--config-file" "apps/$2/nuxt.config.js" "-p" "3001"
-}  
+run_dev() {
+  # run_server &
+  run dev
+}
+
+docker() {
+  "docker" "compose" "up" "-d"
+}
 
 copy() {
   HOST_PATH="$host/html_post"
   HOST_CLIENT_PATH="$host/html_post/CLIENT"
   HOST_SERVER_PATH="$host/html_post/SERVER"
-  APP_PATH="apps/$1"
-  APP_CLIENT_PATH="apps/$1/CLIENT"
-  APP_SERVER_PATH="apps/$1/SERVER"
+  APP_PATH="apps/$app"
+  APP_CLIENT_PATH="apps/$app/CLIENT"
+  APP_SERVER_PATH="apps/$app/SERVER"
 
   # ----------------DEPLOY CLIENT-------------------------
   CLIENT_SOURCE=".nuxt"
@@ -109,80 +118,41 @@ copy() {
 }
 
 copy_app() {
-  "./copy.bat" "html_mydev\\apps\\$1"
-}
-
-docker() {
-  "docker" "compose" "up" "-d"
+  "./copy.bat" "html_mydev\\apps\\$app"
 }
 
 case $1 in
   "down")
     #  "docker" "compose" "down"
-    echo "abc abc"
     #  docker compose down
-  ;;
-  "dev")
-    echo "app: $app"
-    exit
-  ;;
-  "build")
-    run build $app
-    exit
-  ;;
-  "start")
-    run start $app
-    exit
-  ;;
-  "generate")
-    run generate $app
-    exit
-  ;;
-  "export")
-    run "export" $app
-    exit
-  ;;
-  "serve")
-     run serve $app
-     exit
-  ;;
-  "copy")
-    copy $app
-    exit
-  ;;
-  "copy_app")
-    copy_app $app
-    exit
-  ;;
-  "publish")
-    run "build" $app
-    copy "$app"
-    exit
-  ;;
-  "publish_app")
-    run "generate" "$app"
-    copy_app "$app"
-    exit
+    echo "abc abc"
   ;;
   "up")
-    docker $1
-    exit
+    docker up
   ;;
   "init")
     init_server
-    exit
+  ;;
+  "build")
+    run build
+  ;;
+  "generate")
+    run generate
+  ;;
+  "publish")
+    run "build" && copy
+  ;;
+  "publish_app")
+    run "generate" && copy_app
+  ;;
+  "copy")
+    copy
+  ;;
+  "copy_app")
+    copy_app
   ;;
   "devs"|*)
-    # cd ./apps/$app/SERVER && npm "run" "dev" &
-    run_server &
-    run dev $app
-
-    # run generate $1
-    # run build $1 && 
-    # run start $1    
-    exit
+    run_dev 
   ;;
-  # *)
-  #   "./run" 'devs'
-  # ;;
 esac
+exit;

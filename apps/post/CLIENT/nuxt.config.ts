@@ -19,10 +19,10 @@ const nuxtConfig = {
   components: [
     'components',
     // { path: 'components/base', prefix: 'b' },
-    { path: 'components/commons', prefix: 'b' },
-    { path: 'components/base/dropdown', prefix: 'bdd' },
-    { path: 'components/dropdown', prefix: 'dd' },
-    { path: 'components/contents', prefix: 'cont' },
+    // { path: 'components/commons', prefix: 'b' },
+    // { path: 'components/base/dropdown', prefix: 'bdd' },
+    // { path: 'components/dropdown', prefix: 'dd' },
+    // { path: 'components/contents', prefix: 'cont' },
   ],
   build: {
     transpile: ['vuetify'],
@@ -35,13 +35,46 @@ const nuxtConfig = {
       })
     },
     '@sidebase/nuxt-auth',
-    // async (options, nuxt) => {
-    //   nuxt.hooks.hook("vite:extendConfig", (config) =>
-    //     // @ts-ignore
-    //     config.plugins.push(vuetify())
-    //   );
-    // },
   ],
+  auth: {
+    isEnabled: true,
+    disableServerSideAuth: false,
+    baseURL: 'http://localhost:8001/api/auth',
+    sessionRefresh: {
+      enablePeriodically: true,
+      enableOnWindowFocus: true,
+      globalAppMiddleware: true,
+    },
+    provider: {
+      type: 'local',
+      pages: {
+        login: '/account/login'
+      },
+      endpoints: {
+        signIn: { path: '/login', method: 'post' },
+        signOut: { path: '/logout', method: 'post' },
+        signUp: { path: '/register', method: 'post' },
+        getSession: { path: '/session', method: 'get' },
+        refresh: { path: '/refresh', method: 'post' }
+      },
+      token: {
+        signInResponseTokenPointer: '/token',
+        type: 'Bearer',
+        cookieName: 'auth.token',
+        headerName: 'Authorization',
+        maxAgeInSeconds: 1800,
+        sameSiteAttribute: 'lax',
+        cookieDomain: 'sidebase.io'
+      },
+      refreshToken: {
+        signInResponseRefreshTokenPointer: '/refresh-token',
+        refreshRequestTokenPointer: 'Bearer',
+        cookieName: 'auth.token',
+        maxAgeInSeconds: 1800,
+        cookieDomain: 'sidebase.io'
+      },
+    },
+  },
   css: [
 
   ],
