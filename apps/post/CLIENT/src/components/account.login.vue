@@ -1,5 +1,5 @@
 <template>
-  <div class="login-form-container" @keyup.enter="submitLogin" >
+  <div class="login-form-container" @keyup.enter="submitLogin">
     <h3 class="login-title">Login</h3>
     <div class="account-contain contents">
       <input type="text" v-model="acc" placeholder="User name/Email">
@@ -19,12 +19,28 @@ import { ref } from 'vue'
 const acc = ref('');
 const pass = ref('');
 
-const submitLogin = () => {
- const payload = {
-  acc, pass
- }
+const {
+  status,
+  data,
+  lastRefreshedAt,
+  token,
+  getSession,
+  signUp,
+  signIn,
+  signOut
+} = useAuth();
 
+const submitLogin = () => {
+  signIn({
+    account: acc.value,
+    password: pass.value
+  });
 }
+
+onMounted(() => {
+  console.log('data: ', {data, signIn});
+  
+});
 
 </script>
 

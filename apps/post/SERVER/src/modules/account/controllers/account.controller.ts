@@ -1,15 +1,15 @@
-import { Body, Controller, Get, Post } from "@nestjs/common";
+import { Body, Controller, Get, Post, Headers } from "@nestjs/common";
 import { UserService } from "../services/user.service";
 import { User } from "../connectors/user.connector";
+import { SECRET_PRIVATE_KEY } from "@/helper";
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
-const SECRET_PRIVATE_KEY = 'post-app-nestjs'
 
-function getTokens(email: String, uid: any) {
-  const token = jwt.sign({ email, uid }, SECRET_PRIVATE_KEY, {
+function getTokens(account: String, uid: any) {
+  const token = jwt.sign({ account, uid }, SECRET_PRIVATE_KEY, {
     expiresIn: "60m",
   });
-  const refreshToken = jwt.sign({ email, uid }, SECRET_PRIVATE_KEY, {
+  const refreshToken = jwt.sign({ account, uid }, SECRET_PRIVATE_KEY, {
     expiresIn: "160m", // "6s"
   });
   return {
@@ -25,21 +25,31 @@ export class AccountCtrl {
 
   @Post('/login')
   async login(@Body() body: any) {
-    const user: User = await this.userService.getUserByName(body.userName);
+    const user: User = await this.userService.getUserByName(body.account);
     if (user) {
       if (bcrypt.compareSync(body.password, user.password)) {
         const tokens = getTokens(user.userName, user._id);
+        // console.log('login tokens: ', { tokens });
         return tokens;
+
       }
     }
     return { msg: 'login fail', code: 401 };
   }
 
   @Post(`/refresh`)
-  async refresh(@Body() refreshToken: String) {
+  async refreshToken(@Body() refreshToken: String) {
     let decodedToken = jwt.verify(refreshToken, SECRET_PRIVATE_KEY);
-    const tokens = getTokens(decodedToken.email, decodedToken.uid);
+    console.log('account-refresh-token', decodedToken);
+
+    const tokens = getTokens(decodedToken.account, decodedToken.uid);
     return tokens;
+  }
+
+  @Post(`/user`)
+  async user(@Body() body: any, @Headers() headers) {
+    const { user } = body;
+    return user;
   }
 
 }

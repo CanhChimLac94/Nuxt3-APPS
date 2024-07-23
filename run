@@ -74,12 +74,12 @@ run_server() {
   fi
   echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
   mklink "$rootNode" "$targetNode"
-  cd "$APP_SERVER_PATH" && npm "run" "dev"
+  cd "$APP_SERVER_PATH" && npm "run" "dev" &
 }
 
 run_dev() {
-  # run_server &
-  run dev
+  run_server &
+  cd "$(dirname "$0")" && run dev
 }
 
 docker() {

@@ -36,48 +36,76 @@ const nuxtConfig = {
     },
     '@sidebase/nuxt-auth',
   ],
+  nitro: {
+    devProxy: {
+      '/auth/': 'http://localhost:8001/account/'
+    }
+  },
+  vite: {
+    vue: {
+      template: {
+        transformAssetUrls,
+      },
+    },
+  },
+  // axios: {
+  //   proxy: true
+  // },
+  // proxy: {
+  //   "/account/": {
+  //     target: "http://localhost:8001/account/",
+  //     pathRewrite: { "^/api/": "" }
+  //   },
+  //   "/api/": {
+  //     target: "http://localhost:8001/api/",
+  //     pathRewrite: { "^/api/": "" }
+  //   },
+  //   "/file/": {
+  //     target: "http://localhost:8001/file/",
+  //     pathRewrite: { "^/file/": "" }
+  //   }
+  // },
   auth: {
     isEnabled: true,
     disableServerSideAuth: false,
-    baseURL: 'http://localhost:8001/api/auth',
-    globalAppMiddleware: true,
+    baseURL: '/auth/',
+    globalAppMiddleware: false,
     sessionRefresh: {
-      enablePeriodically: true,
+      // enablePeriodically: 50000,
+      enablePeriodically: false,
       enableOnWindowFocus: true,
     },
     provider: {
-      type: 'local',
+      type: 'refresh',
       pages: {
         login: '/account/login'
       },
       endpoints: {
-        signIn: { path: '/login', method: 'post' },
-        getSession: { path: '/session', method: 'get' },
-        refresh: { path: '/refresh', method: 'post' },
-        signOut: false,
-        signUp: false,
-        // signOut: { path: '/logout', method: 'post' },
-        // signUp: { path: '/register', method: 'post' },
+        signIn: { path: 'login', method: 'post' },
+        getSession: { path: 'user', method: 'post' },
+        refresh: { path: 'refresh', method: 'post' },
+        signUp: { path: 'register', method: 'post' },
+        signOut: { path: 'logout', method: 'post' },
       },
       token: {
         signInResponseTokenPointer: '/token',
         type: 'Bearer',
         cookieName: 'auth.token',
         headerName: 'Authorization',
-        maxAgeInSeconds: 1800,
         sameSiteAttribute: 'lax',
-        cookieDomain: 'sidebase.io'
+        maxAgeInSeconds: 50,
+        // cookieDomain: 'sidebase.io'
       },
       refreshToken: {
-        signInResponseRefreshTokenPointer: '/refresh-token',
+        signInResponseRefreshTokenPointer: '/refreshToken',
         refreshRequestTokenPointer: 'Bearer',
-        cookieName: 'auth.token',
-        maxAgeInSeconds: 1800,
-        cookieDomain: 'sidebase.io'
+        cookieName: 'auth.refreshToken',
+        maxAgeInSeconds: 50,
+        // cookieDomain: 'sidebase.io'
       },
       sessionDataType: {
-        id: 'string | number',
-        userName: 'string',
+        uid: 'string | number',
+        account: 'string',
       }
     },
   },
@@ -87,14 +115,8 @@ const nuxtConfig = {
   // app: {
   //   head: SHOP_WISE_HEAD
   // }
-  vite: {
-    vue: {
-      template: {
-        transformAssetUrls,
-      },
-    },
-  },
+  
 }
 
-module.exports = nuxtConfig;
+// module.exports = nuxtConfig;
 export default nuxtConfig;
