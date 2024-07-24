@@ -1,7 +1,7 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
 import { User, UserProvider } from "../connectors/user.connector";
-import { MongoService } from "@/sercives/mongodb.service";
+import { MongoService } from "@/common/sercives/mongodb.service";
 
 const bcrypt = require('bcrypt');
 const salt = bcrypt.genSaltSync(11);

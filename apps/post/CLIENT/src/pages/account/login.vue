@@ -16,10 +16,8 @@ definePageMeta({
   layout: false
 })
 
-
 onMounted(() => {
   // console.log('data: ', {data, signIn});
-  
 });
 
 </script>

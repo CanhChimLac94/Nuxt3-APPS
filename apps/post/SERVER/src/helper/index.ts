@@ -1,5 +1,4 @@
 import { readdirSync } from 'fs'
-
 export * from '@/helper/const';
 
 export const log = (...args) => {
@@ -11,21 +10,23 @@ export const getDirectories = source =>
     .filter(dirent => dirent.isDirectory())
     .map(dirent => dirent.name);
 
-export const LoadModules = (source, filter?, _moduleName?) => {
-  if (!filter || 'function' !== typeof filter) {
-    filter = f => f.endsWith('.module.js');
+export const LoadModules = (source, fileFilter?, _moduleNameFilter?) => {
+  if (!fileFilter || 'function' !== typeof fileFilter) {
+    fileFilter = f => f.endsWith('.module.js');
   }
   return readdirSync(source)
-    .filter(filter)
+    .filter(fileFilter)
     .reduce((loadedModules, file) => {
       const DModule = require(`${source}/${file}`);
-      if (_moduleName) {
-        loadedModules.push(DModule[_moduleName]);
-      } else {
-        for (let moduleName in DModule) {
-          loadedModules.push(DModule[moduleName]);
-        }
+      if (_moduleNameFilter) {
+        return [
+          ...loadedModules,
+          DModule[_moduleNameFilter]
+        ];
       }
-      return loadedModules;
+      return [
+        ...loadedModules,
+        ...Object.keys(DModule).map(key => DModule[key])
+      ];
     }, []);
 }

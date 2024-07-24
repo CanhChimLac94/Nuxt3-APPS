@@ -1,21 +1,12 @@
-import { useNuxtApp } from '#imports'
+import { useNuxtApp, useRuntimeConfig } from '#imports'
 import { callWithNuxt } from '#app/nuxt'
 
 export default defineNuxtRouteMiddleware(async (to, from) => {
-  // console.log('From auth middleware')
-  const nuxtApp = useNuxtApp()
-  const auth = useAuth()
-  const { status, signIn } = auth;
-  console.log('auth: ', auth);
-  
+  const { data, status } = useAuth();
   if ('authenticated' === status.value) {
-    return
+    console.log('data user:', data.value);
+    return;
   }
-  try {
-    const result = await callWithNuxt(nuxtApp, signIn, [null, { callbackUrl: to.path }])
-    console.log('middleware admin: ', result);
-  } catch (error) {
-    console.log('error: ', error);
-  }
-  return '/account/login';
+  const runtimeConfig = await callWithNuxt(useNuxtApp(), useRuntimeConfig);
+  return runtimeConfig.public?.auth?.provider?.pages?.login || '/account/login';
 })

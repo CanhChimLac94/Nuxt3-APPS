@@ -1,6 +1,6 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
-import { MongoService } from "@/sercives/mongodb.service";
+import { MongoService } from "@/common/sercives/mongodb.service";
 import { RoleProvider, PermissionProvider, RolePermissionProvider } from "../connectors/roleAndPermission.connector";
 
 @Injectable()

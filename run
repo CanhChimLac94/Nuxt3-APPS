@@ -80,7 +80,7 @@ run_server() {
 
 run_dev() {
   run_server &
-  cd "$(dirname "$0")" && run dev
+  # cd "$(dirname "$0")" && run dev
 }
 
 docker() {

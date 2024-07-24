@@ -16,12 +16,6 @@ export const Types = {
 export const enable = Types.boolean();
 export const description = Types.string;
 
-export const commonRolePermission = {
-  name: Types.string,
-  value: Types.string,
-  description,
-}
-
 export interface MongoProvide {
   readonly name: String;
   readonly inject: Array<String>;

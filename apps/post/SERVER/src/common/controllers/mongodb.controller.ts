@@ -1,5 +1,5 @@
 import { Body, Controller, Get, Post } from "@nestjs/common";
-import { MongoService } from "@/sercives/mongodb.service";
+import { MongoService } from "@/common/sercives/mongodb.service";
 
 export class MongodbController<CreateDto = any, Dto = any> {
   service: MongoService;

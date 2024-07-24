@@ -1,6 +1,6 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
-import { MongoProvide } from "@/providers";
+// import { MongoProvide } from "@/providers/mongodb.provide";
 
 @Injectable()
 export class MongoService {

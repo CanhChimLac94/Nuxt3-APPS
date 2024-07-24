@@ -1,5 +1,13 @@
 import { Document } from 'mongoose';
-import { CreateMongoProvide, Types, commonRolePermission, enable } from '@/providers';
+import { CreateMongoProvide, Types, description } from '@/common/providers/mongodb.provide';
+
+const commonRolePermission = {
+  name: Types.string,
+  value: Types.string,
+  description,
+}
+
+const RoleStructure = commonRolePermission;
 
 class RoleAndPermissionDto {
   readonly name: string;
@@ -7,17 +15,12 @@ class RoleAndPermissionDto {
   readonly description: string;
 }
 
-export const RoleStructure = {
-  ...commonRolePermission
-}
 export class CreateRoleDto extends RoleAndPermissionDto { }
 export interface Role extends Document, CreateRoleDto { }
 export const RoleProvider = CreateMongoProvide('tbRole', RoleStructure);
 
 // create permission 
-export const PermissionStructure = {
-  ...commonRolePermission
-}
+export const PermissionStructure = commonRolePermission;
 export class CreatePermissionDto extends RoleAndPermissionDto { }
 export interface Permisson extends Document, CreatePermissionDto { }
 export const PermissionProvider = CreateMongoProvide('tbPermission', PermissionStructure);

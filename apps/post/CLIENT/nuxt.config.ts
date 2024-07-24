@@ -5,9 +5,6 @@ import hooks from './hooks.config'
 
 const rootDir = `${__dirname}/src`;
 
-console.log('hooks: ', hooks);
-
-
 export const nuxtConfig = {
   hooks,
   devtools: { enabled: true },
@@ -94,10 +91,10 @@ export const nuxtConfig = {
         maxAgeInSeconds: 50,
         // cookieDomain: 'sidebase.io'
       },
-      sessionDataType: {
-        uid: 'string | number',
-        account: 'string',
-      }
+      // sessionDataType: {
+      //   uid: 'string',
+      //   account: 'string',
+      // }
     },
   },
   css: [

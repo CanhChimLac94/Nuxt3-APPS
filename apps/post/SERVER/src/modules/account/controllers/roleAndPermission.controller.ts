@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Post } from "@nestjs/common";
 import { RoleService, PermissionService, RolePermissionService } from "../services/roleAndPermission.service";
-import { MongodbController } from "@/controllers/mongodb.controller";
+import { MongodbController } from "@/common/controllers/mongodb.controller";
 
 @Controller('role')
 export class RoleCtrl extends MongodbController {

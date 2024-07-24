@@ -1,5 +1,5 @@
 import { Body, Controller, Get, Post } from "@nestjs/common";
-import { MongodbController } from "@/controllers/mongodb.controller";
+import { MongodbController } from "@/common/controllers/mongodb.controller";
 import { UserService } from "../services/user.service";
 import { User, CreateUserDto } from "../connectors/user.connector";
 

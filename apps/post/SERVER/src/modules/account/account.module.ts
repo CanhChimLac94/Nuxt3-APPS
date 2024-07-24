@@ -1,26 +1,19 @@
 import { MiddlewareConsumer, Module, NestModule, RequestMethod } from "@nestjs/common";
-import { UserController } from "./controllers/user.controller";
-import { UserService } from "./services/user.service";
-import { MongodbDatabaseModule } from "@/providers/database/mongodb.module";
+import { MongodbDatabaseModule } from "@/modules/database/mongodb.module";
 import { LoggerMiddleware } from "@/middleware/logger.middleware";
-
 import { LoadModules } from '@/helper'
 
-const allProvides = LoadModules(
-  `${__dirname}/connectors`,
-  file => file.endsWith('.connector.js'),
-  'Provides'
-).reduce((provides, items) => ([...provides, ...items]), []);
+const defineModuleFilter = (source: string, filter: string, moduleName: string = null) => ({ s: source, f: filter, m: moduleName })
 
-const allServices = LoadModules(
-  `${__dirname}/services`,
-  file => file.endsWith('.service.js')
-);
-
-const allControllers = LoadModules(
-  `${__dirname}/controllers`,
-  file => file.endsWith('.controller.js')
-);
+const [
+  allProvides,
+  allServices,
+  allControllers
+] = [
+  defineModuleFilter(`connectors`, '.connector.js', 'Provides'),
+  defineModuleFilter(`services`, '.service.js'),
+  defineModuleFilter(`controllers`, '.controller.js'),
+].map(({ s, f, m }) => LoadModules(`${__dirname}/${s}`, file => file.endsWith(f), m).flat())
 
 @Module({
   imports: [

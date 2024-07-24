@@ -1,7 +1,7 @@
 import { Document } from 'mongoose';
-import { CreateMongoProvide, Types } from '@/providers';
+import { CreateMongoProvide, Types } from '@/common/providers/mongodb.provide';
 
-export const UserStructure = {
+const UserStructure = {
   userName: Types.string,
   fullName: Types.string,
   email: Types.string,
@@ -22,6 +22,5 @@ export class CreateUserDto {
 }
 
 export interface User extends Document, CreateUserDto { }
-
 export const UserProvider = CreateMongoProvide('tbUser', UserStructure);
 export const Provides = [UserProvider];

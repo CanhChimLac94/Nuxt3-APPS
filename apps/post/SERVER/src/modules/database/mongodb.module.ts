@@ -10,7 +10,6 @@ const databaseProviders = [
     useFactory: (): Promise<typeof mongoose> =>
       mongoose.connect(mongodbConnector)
   },
-
 ];
 
 @Module({

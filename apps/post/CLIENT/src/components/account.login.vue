@@ -35,8 +35,7 @@ const submitLogin = async () => {
     account: acc.value,
     password: pass.value
   });
-
-  console.log('login result: ', result);
+  // console.log('login result: ', result);
 }
 
 onMounted(() => {
