@@ -30,16 +30,17 @@ const {
   signOut
 } = useAuth();
 
-const submitLogin = () => {
-  signIn({
+const submitLogin = async () => {
+  const result = await signIn({
     account: acc.value,
     password: pass.value
   });
+
+  console.log('login result: ', result);
 }
 
 onMounted(() => {
-  console.log('data: ', {data, signIn});
-  
+  // console.log('data: ', {data, signIn});  
 });
 
 </script>

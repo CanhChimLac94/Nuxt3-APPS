@@ -26,9 +26,16 @@
 
     <v-app-bar>
       <!-- <v-app-bar-nav-icon @click="rail = !rail"></v-app-bar-nav-icon> -->
-      <NuxtLink to="/">Home</NuxtLink>
+      <v-btn>
+        <NuxtLink to="/">Home</NuxtLink>
+      </v-btn>
+      <v-btn>
+        <NuxtLink to="/admin">Admin</NuxtLink>
+      </v-btn>
+      <v-btn>
+        <NuxtLink to="/admin/test">Admin Test</NuxtLink>
+      </v-btn>
       <v-app-bar-title>Application</v-app-bar-title>
-      <NuxtLink to="/admin">Admin</NuxtLink>
     </v-app-bar>
     <v-main>
       <div class="main-container pa-4">

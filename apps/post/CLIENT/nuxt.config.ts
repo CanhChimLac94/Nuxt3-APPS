@@ -1,10 +1,15 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 // import { SHOP_WISE_HEAD } from './src/const/config'
 import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
+import hooks from './hooks.config'
 
 const rootDir = `${__dirname}/src`;
 
-const nuxtConfig = {
+console.log('hooks: ', hooks);
+
+
+export const nuxtConfig = {
+  hooks,
   devtools: { enabled: true },
   target: "server",
   srcDir: rootDir,
@@ -38,7 +43,10 @@ const nuxtConfig = {
   ],
   nitro: {
     devProxy: {
-      '/auth/': 'http://localhost:8001/account/'
+      '/auth/': {
+        target: 'http://localhost:8001/account/',
+        changeOrigin: true
+      }
     }
   },
   vite: {
@@ -48,23 +56,6 @@ const nuxtConfig = {
       },
     },
   },
-  // axios: {
-  //   proxy: true
-  // },
-  // proxy: {
-  //   "/account/": {
-  //     target: "http://localhost:8001/account/",
-  //     pathRewrite: { "^/api/": "" }
-  //   },
-  //   "/api/": {
-  //     target: "http://localhost:8001/api/",
-  //     pathRewrite: { "^/api/": "" }
-  //   },
-  //   "/file/": {
-  //     target: "http://localhost:8001/file/",
-  //     pathRewrite: { "^/file/": "" }
-  //   }
-  // },
   auth: {
     isEnabled: true,
     disableServerSideAuth: false,
@@ -115,7 +106,6 @@ const nuxtConfig = {
   // app: {
   //   head: SHOP_WISE_HEAD
   // }
-  
 }
 
 // module.exports = nuxtConfig;

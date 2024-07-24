@@ -5,8 +5,8 @@
 </template>
 
 <script setup lang="ts">
-definePageMeta({
-  middleware: 'auth',
-  // auth: true
-})
+// definePageMeta({
+//   // middleware: 'auth',
+//   // auth: true
+// })
 </script>

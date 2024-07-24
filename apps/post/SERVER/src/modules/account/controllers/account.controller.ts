@@ -1,6 +1,7 @@
-import { Body, Controller, Get, Post, Headers } from "@nestjs/common";
+import { Body, Controller, Get, Post, Headers, Res, HttpStatus } from "@nestjs/common";
 import { UserService } from "../services/user.service";
 import { User } from "../connectors/user.connector";
+import { Response } from "express";
 import { SECRET_PRIVATE_KEY } from "@/helper";
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
@@ -24,17 +25,18 @@ export class AccountCtrl {
   ) { }
 
   @Post('/login')
-  async login(@Body() body: any) {
+  async login(@Body() body: any, @Res({ passthrough: true }) res: Response) {
     const user: User = await this.userService.getUserByName(body.account);
     if (user) {
       if (bcrypt.compareSync(body.password, user.password)) {
         const tokens = getTokens(user.userName, user._id);
         // console.log('login tokens: ', { tokens });
         return tokens;
-
       }
     }
-    return { msg: 'login fail', code: 401 };
+    
+    res.status(HttpStatus.UNAUTHORIZED);
+    return { msg: 'login fail', code: HttpStatus.UNAUTHORIZED };
   }
 
   @Post(`/refresh`)
