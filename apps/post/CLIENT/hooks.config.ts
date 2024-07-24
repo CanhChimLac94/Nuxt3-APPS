@@ -6,9 +6,12 @@ import type { NuxtPage } from 'nuxt/schema'
  */
 const setAdminPageMeta = (page: NuxtPage) => {
   if (page.path.startsWith('/admin')) {
-    page.meta ||= {}
-    page.meta.middleware = ['admin']
-    page.meta.layout = 'admin'
+    page.meta = {
+      ...page.meta || {},
+      middleware: ['admin'],
+      layout: 'admin',
+    }
+
     if (page.children && page.children.length > 0) {
       page.children.forEach(cpage => setAdminPageMeta(cpage));
     }
