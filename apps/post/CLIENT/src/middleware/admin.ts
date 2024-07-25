@@ -4,7 +4,7 @@ import { callWithNuxt } from '#app/nuxt'
 export default defineNuxtRouteMiddleware(async (to, from) => {
   const { data, status } = useAuth();
   if ('authenticated' === status.value) {
-    console.log('data user:', data.value);
+    // console.log('data user:', data.value);
     return;
   }
   const runtimeConfig = await callWithNuxt(useNuxtApp(), useRuntimeConfig);

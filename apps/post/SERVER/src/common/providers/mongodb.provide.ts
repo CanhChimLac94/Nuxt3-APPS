@@ -1,4 +1,4 @@
-import { Mongoose } from "mongoose";
+import { Mongoose, Document } from "mongoose";
 import { DB_PROVIDE } from "@/helper";
 
 export const stringType = { type: String, default: null };
@@ -16,10 +16,18 @@ export const Types = {
 export const enable = Types.boolean();
 export const description = Types.string;
 
-export interface MongoProvide {
+export class MongoProvide {
   readonly name: String;
   readonly inject: Array<String>;
   readonly provide: String;
+}
+
+export class MongoCreateDto {
+
+}
+
+export class MongoDto extends Document {
+  public id: String
 }
 
 export const CreateMongoProvide = (connectName, schemaStructure) => {

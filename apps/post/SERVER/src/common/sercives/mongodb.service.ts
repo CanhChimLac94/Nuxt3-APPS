@@ -1,17 +1,19 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
-// import { MongoProvide } from "@/providers/mongodb.provide";
+import { MongoDto, MongoCreateDto, MongoProvide } from "../providers/mongodb.provide";
 
 @Injectable()
-export class MongoService {
+export class MongoService<
+  CreateDto extends MongoCreateDto = any,
+  Dto extends MongoDto = any> {
 
-  model: Model<any>;
-  find: any;
-  findOne: any;
+  model: Model<Dto>;
+  find: Function;
+  findOne: Function;
   add: Function;
   addNew: Function;
 
-  constructor(_model) {
+  constructor(_model: Model<Dto>) {
     this.model = _model;
     this.find = _model.find;
     this.findOne = _model.findOne;
@@ -19,25 +21,19 @@ export class MongoService {
     this.addNew = this.push;
   }
 
-  async getById(id) {
-    return this.model.findById(id).lean();
+  async getById(id: string): Promise<Dto> {
+    return this.model.findById(id).exec();
   }
 
-  async findAll() {
+  async findAll(): Promise<Dto[]> {
     return this.model.find().exec();
   }
 
-  async getAll(filter = {}, select = null) {
-    const datas = await this.model.find(filter)
+  async getAll(filter = {}, select = null): Promise<Dto[]> {
+    return this.model.find(filter)
       .sort({ updated: -1 })
       .select(select)
-      .lean();
-    return datas.map(item => {
-      return {
-        ...item,
-        id: item._id.toString()
-      }
-    })
+      .exec();
   }
 
   async getPage(page, size, filter = {}) {
@@ -61,17 +57,16 @@ export class MongoService {
     }
   }
 
-  async checkExist(item) {
+  async checkExist(item): Promise<Boolean> {
     if (!item) return true;
-    const { _id } = item;
-    const existM = await this.model.findById(_id).lean();
+    const existM = await this.model.findById(item._id).lean();
     if (existM) {
       return true;
     }
     return false;
   }
 
-  async push(item) {
+  async push(item: CreateDto) {
     if (true === await this.checkExist(item)) {
       return {
         ...item,
@@ -83,26 +78,25 @@ export class MongoService {
     const m = new this.model(item);
     const data = await m.save();
     return {
-      ...data._doc,
+      ...data['_doc'],
       msg: "data saved",
       status: "pass",
       fail: false,
     };
   };
 
-  async update(item) {
-    const { id } = item;
+  async update(item: CreateDto): Promise<Dto> {
+    const id = item['_id'] || null;
     if (!id) return;
     return this.model.findByIdAndUpdate(id, item).exec();
-
   };
 
-  async remove(item) {
+  async remove(item): Promise<Dto> {
     return this.model.findOneAndDelete(item).exec();
     // return this.model.findOneAndRemove(item).exec();
   };
 
-  async removeById(id) {
+  async removeById(id: string): Promise<Dto> {
     return this.model.findByIdAndDelete(id).exec();
   };
 

@@ -1,7 +1,7 @@
 import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
-import { User, UserProvider } from "../connectors/user.connector";
 import { MongoService } from "@/common/sercives/mongodb.service";
+import { User, UserProvider } from "../connectors/user.connector";
 
 const bcrypt = require('bcrypt');
 const salt = bcrypt.genSaltSync(11);
@@ -12,10 +12,10 @@ const user = (userName, fullName, pass) => ({
 })
 
 @Injectable()
-export class UserService extends MongoService {
+export class UserService extends MongoService <any, User>{
 
   constructor(
-    @Inject(UserProvider.name) private readonly userModel: Model<any>,
+    @Inject(UserProvider.name) private readonly userModel: Model<User>,
   ) {
     super(userModel);
   }

@@ -4,7 +4,7 @@ import { UserService } from "../services/user.service";
 import { User, CreateUserDto } from "../connectors/user.connector";
 
 @Controller('user')
-export class UserController extends MongodbController<CreateUserDto, User> {
+export class UserController extends MongodbController {
 
   constructor(private userService: UserService) {
     super(userService);

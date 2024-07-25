@@ -1,7 +1,8 @@
 import { Body, Controller, Get, Post } from "@nestjs/common";
 import { MongoService } from "@/common/sercives/mongodb.service";
+import { MongoDto } from "@/common/providers/mongodb.provide";
 
-export class MongodbController<CreateDto = any, Dto = any> {
+export class MongodbController {
   service: MongoService;
 
   constructor(_service: MongoService) {
@@ -9,12 +10,12 @@ export class MongodbController<CreateDto = any, Dto = any> {
   }
 
   @Get()
-  async index(): Promise<Dto[]> {
+  async index(): Promise<any[]> {
     return this.service.findAll();
   }
 
   @Get('/all_datas')
-  async allDatas(): Promise<Dto[]> {
+  async allDatas(): Promise<any[]> {
     return this.service.findAll();
   }
 
@@ -24,12 +25,12 @@ export class MongodbController<CreateDto = any, Dto = any> {
   }
 
   @Post('/update')
-  async update(@Body() dto: CreateDto) {
+  async update(@Body() dto: any) {
     return this.service.update(dto);
   }
 
   @Post('/create')
-  async create(@Body() dto: CreateDto) {
+  async create(@Body() dto: any) {
     return this.service.add(dto);
   }
 
