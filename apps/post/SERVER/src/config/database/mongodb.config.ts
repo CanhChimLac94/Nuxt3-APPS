@@ -13,7 +13,7 @@ export const config = {
   database,
   username,
   password,
-  connectString: `mongodb://${hot}/${database}`,
+  connectString: `mongodb://${hot}:${post}/${database}`,
 }
 
 export const connectString = config.connectString;
