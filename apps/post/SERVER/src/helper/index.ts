@@ -1,4 +1,7 @@
 import { readdirSync } from 'fs'
+const bcrypt = require('bcrypt');
+const salt = bcrypt.genSaltSync(11);
+
 export * from '@/helper/const';
 
 export const log = (...args) => {
@@ -29,4 +32,8 @@ export const LoadModules = (source, fileFilter?, _moduleNameFilter?) => {
         ...Object.keys(DModule).map(key => DModule[key])
       ];
     }, []);
+}
+
+export const getEncodePassword = (password) => {
+  return bcrypt.hashSync(password, salt);
 }

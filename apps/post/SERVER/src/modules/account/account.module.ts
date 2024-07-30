@@ -31,9 +31,12 @@ export class UserModule implements NestModule {
   configure(consumer: MiddlewareConsumer) {
     consumer
       .apply(LoggerMiddleware)
+      .exclude(
+        { path: '/account/login', method: RequestMethod.POST },
+        { path: '/account/refresh', method: RequestMethod.POST },
+      )
       .forRoutes(
-        { path: '/account/user', method: RequestMethod.POST },
-        { path: '/account/user', method: RequestMethod.GET },
+        ...allControllers,
       );
   }
 }

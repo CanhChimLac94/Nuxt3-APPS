@@ -1,26 +1,34 @@
-import { Injectable, NestMiddleware } from '@nestjs/common';
+import { Injectable, NestMiddleware, HttpStatus } from '@nestjs/common';
 import { Request, Response, NextFunction } from 'express';
 import { SECRET_PRIVATE_KEY } from "@/helper";
+import { Permisson } from '@/modules/account/connectors/roleAndPermission.connector';
+import { PermissionService } from '@/modules/account/services/roleAndPermission.service';
 const jwt = require("jsonwebtoken");
 
 @Injectable()
 export class LoggerMiddleware implements NestMiddleware {
-  use(req: Request, res: Response, next: NextFunction) {
-    const { authorization: authHeader } = req.headers || {};
+  constructor(
+    private readonly permissionService: PermissionService,
+  ) { }
+
+  async use(req: Request, res: Response, next: NextFunction) {
+    const authHeader = req.headers?.authorization || null;
     try {
       const token = authHeader.split(" ")[1];
-      const decodedToken = jwt.verify(token, SECRET_PRIVATE_KEY);
-      // console.log('middelware decodedToken: ', decodedToken);
-      if (!decodedToken) {
-        res.status(401)
-        return { msg: "Not authenticated.", code: 401 };
+      const accountLogined = jwt.verify(token, SECRET_PRIVATE_KEY);
+      if (!accountLogined) {
+        throw new Error('Not authenticated');
       }
-      req.body.user = decodedToken;
-      req.body.userId = decodedToken.uid;
+      const { uid, roleId } = accountLogined;
+      const permissions: Permisson[] = await this.permissionService.getPermissionByRole(roleId);
+      req.body = {
+        ...(req.body || {}),
+        ...accountLogined,
+        permissions
+      };
     } catch (err) {
-      res.status(401)
-      console.log('Error authentication: ', { error: err });
-      return { msg: `Error authenticated: {message: ${err.message}}`, code: 401 };
+      res.status(HttpStatus.FORBIDDEN)
+      return { msg: `Error authenticated: {message: ${err.message}}`, code: HttpStatus.FORBIDDEN };
     }
     next();
   }

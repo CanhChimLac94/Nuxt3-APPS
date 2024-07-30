@@ -14,11 +14,13 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref } from 'vue';
+import { storeToRefs } from 'pinia';
+const appStore = useAppStore();
+const appStoreState = storeToRefs(appStore);
 
 const acc = ref('');
 const pass = ref('');
-
 const {
   status,
   data,
@@ -29,6 +31,7 @@ const {
   signIn,
   signOut
 } = useAuth();
+const callbackUrl = appStoreState;
 
 const submitLogin = async () => {
   const result = await signIn({
@@ -39,7 +42,7 @@ const submitLogin = async () => {
 }
 
 onMounted(() => {
-  // console.log('data: ', {data, signIn});  
+  console.log('appStoreState: ', appStoreState);
 });
 
 </script>

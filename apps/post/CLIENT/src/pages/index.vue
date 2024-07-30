@@ -13,7 +13,10 @@
   </v-sheet>
 </template>
 <script setup>
+// const store = useAppStore();
+
 onMounted(() => {
+  // console.log('store: ', store.app);
   // init();
 });
 </script>

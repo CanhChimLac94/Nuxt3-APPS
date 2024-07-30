@@ -9,7 +9,7 @@ const setAdminPageMeta = (page: NuxtPage) => {
     page.meta = {
       ...page.meta || {},
       middleware: ['admin'],
-      layout: 'admin',
+      layout: 'admin-layout',
     }
 
     if (page.children && page.children.length > 0) {

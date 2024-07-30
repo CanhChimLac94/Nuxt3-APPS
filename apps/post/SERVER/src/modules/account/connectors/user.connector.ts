@@ -18,6 +18,7 @@ export class CreateUserDto {
   readonly password: string;
   readonly active: boolean;
   readonly codeAuthentication: string;
+  readonly roleId: string;
   readonly info: object;
 }
 

@@ -16,7 +16,6 @@ export const nuxtConfig = {
     "assets": `${rootDir}/assets`,
     'images': `${rootDir}/assets/images`,
     '@plugins': `~/plugins`,
-
   },
   components: [
     'components',
@@ -37,7 +36,13 @@ export const nuxtConfig = {
       })
     },
     '@sidebase/nuxt-auth',
+    '@pinia/nuxt',
   ],
+  pinia: {
+    storesDirs: [
+      `${rootDir}/stores/**`,
+    ],
+  },
   nitro: {
     devProxy: {
       '/auth/': {

@@ -2,13 +2,12 @@ import { Injectable, Inject } from "@nestjs/common";
 import { Model } from 'mongoose';
 import { MongoService } from "@/common/sercives/mongodb.service";
 import { User, UserProvider } from "../connectors/user.connector";
+import { getEncodePassword } from "@/helper";
 
-const bcrypt = require('bcrypt');
-const salt = bcrypt.genSaltSync(11);
 const user = (userName, fullName, pass) => ({
   userName, fullName,
   email: "canhchimlac.94@gmail.com",
-  password: bcrypt.hashSync(pass, salt),
+  password: getEncodePassword(pass),
 })
 
 @Injectable()
