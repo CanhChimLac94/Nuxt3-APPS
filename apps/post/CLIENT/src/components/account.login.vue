@@ -15,34 +15,31 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
-import { storeToRefs } from 'pinia';
-const appStore = useAppStore();
-const appStoreState = storeToRefs(appStore);
 
-const acc = ref('');
-const pass = ref('');
+const store = useStore();
+const storeState = storeToRefs(store);
 const {
   status,
   data,
-  lastRefreshedAt,
-  token,
   getSession,
   signUp,
   signIn,
   signOut
 } = useAuth();
-const callbackUrl = appStoreState;
+const acc = ref('');
+const pass = ref('');
+
+const { callbackUrl } = storeState;
 
 const submitLogin = async () => {
   const result = await signIn({
     account: acc.value,
     password: pass.value
-  });
-  // console.log('login result: ', result);
+  }, { callbackUrl: callbackUrl.value });
 }
 
 onMounted(() => {
-  console.log('appStoreState: ', appStoreState);
+  // console.log('appStoreState: ', appStoreState);
 });
 
 </script>

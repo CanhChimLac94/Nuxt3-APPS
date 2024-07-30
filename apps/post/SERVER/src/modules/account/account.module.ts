@@ -34,6 +34,8 @@ export class UserModule implements NestModule {
       .exclude(
         { path: '/account/login', method: RequestMethod.POST },
         { path: '/account/refresh', method: RequestMethod.POST },
+        { path: '/user', method: RequestMethod.GET },
+        { path: '/user/default', method: RequestMethod.GET },
       )
       .forRoutes(
         ...allControllers,

@@ -1,20 +1,23 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-// import { SHOP_WISE_HEAD } from './src/const/config'
 import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 import hooks from './hooks.config'
+// import { HEAD } from './src/const/config'
 
 const rootDir = `${__dirname}/src`;
 
 export const nuxtConfig = {
   hooks,
+  app: {
+    // head: HEAD
+  },
   devtools: { enabled: true },
   target: "server",
   srcDir: rootDir,
   alias: {
-    "~": "",
-    "@": "",
-    "assets": `${rootDir}/assets`,
-    'images': `${rootDir}/assets/images`,
+    "~": ``,
+    "@": ``,
+    "assets": `~/assets`,
+    'images': `~/assets/images`,
     '@plugins': `~/plugins`,
   },
   components: [
@@ -103,12 +106,9 @@ export const nuxtConfig = {
     },
   },
   css: [
-
+    `assets/scss/app.scss`
   ],
-  // app: {
-  //   head: SHOP_WISE_HEAD
-  // }
+
 }
 
-// module.exports = nuxtConfig;
 export default nuxtConfig;

@@ -13,10 +13,24 @@
   </v-sheet>
 </template>
 <script setup>
-// const store = useAppStore();
+// import { storeToRefs } from 'pinia';
+
+// const store = useStore();
+// const storeState = storeToRefs(store);
+// const { callbackUrl, app, menu } = storeState;
 
 onMounted(() => {
-  // console.log('store: ', store.app);
+  // store.update({
+  //   callbackUrl: '/admin',
+  //   app: {
+  //     menu: 'menu ahihi'
+  //   }
+  // });
+  // console.log('menu: ', {
+  //   app: app.value,
+  //   menu: app.value.menu,
+  //   callbackUrl: callbackUrl.value
+  // });
   // init();
 });
 </script>

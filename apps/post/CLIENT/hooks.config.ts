@@ -8,7 +8,7 @@ const setAdminPageMeta = (page: NuxtPage) => {
   if (page.path.startsWith('/admin')) {
     page.meta = {
       ...page.meta || {},
-      middleware: ['admin'],
+      middleware: ['admin-middleware'],
       layout: 'admin-layout',
     }
 

@@ -58,8 +58,8 @@ init_server() {
 }
 
 run() {
-  # "npm" "run" "$1" "--" "--config-file" "apps/$app/nuxt.config.js" "-p" "3001"
   "npm" "run" "$1" "--" "-p" "3001"
+  # "npm" "run" "$1" "--" "--config-file" "apps/$app/nuxt.config.js" "-p" "3001"
 }
 
 run_server() {
