@@ -1,8 +1,5 @@
 <template>
-  <div>
-    <NuxtLayout>
-      <NuxtPage />
-      <!-- dmm -->
-    </NuxtLayout>
-  </div>
+  <NuxtLayout>
+    <NuxtPage />
+  </NuxtLayout>
 </template>

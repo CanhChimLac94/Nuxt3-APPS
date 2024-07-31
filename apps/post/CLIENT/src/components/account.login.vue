@@ -31,7 +31,7 @@ const {
   signIn,
   signOut
 } = useAuth();
-const callbackUrl = appStoreState;
+const { callbackUrl } = appStoreState;
 
 const submitLogin = async () => {
   const result = await signIn({

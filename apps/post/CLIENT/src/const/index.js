@@ -1,5 +1,9 @@
+export * from '~/const/config';
+
 export const cloneVariable = (cloneObject, targetObject) => {
-  console.log('cloneVariable: ', {cloneObject, targetObject});
+  if (!cloneObject || !targetObject) {
+    return;
+  }
   for (const p in cloneObject) {
     const typeofC = typeof cloneObject[p], typeofT = typeof targetObject[p];
     const typeObj = 'object';
