@@ -13,10 +13,31 @@
   </v-sheet>
 </template>
 <script setup>
-// const store = useAppStore();
+// import { storeToRefs } from 'pinia';
+
+// const store = useStore();
+// const storeState = storeToRefs(store);
+// const { callbackUrl, app, menu } = storeState;
+
+const auth = useAuthStore();
 
 onMounted(() => {
-  // console.log('store: ', store.app);
+  console.log('auth store: ', auth);
+  auth.singIn({
+    account: 'admin',
+    password: 'canhchimlac@94'
+  }, { callbackUrl: '/' })
+  // store.update({
+  //   callbackUrl: '/admin',
+  //   app: {
+  //     menu: 'menu ahihi'
+  //   }
+  // });
+  // console.log('menu: ', {
+  //   app: app.value,
+  //   menu: app.value.menu,
+  //   callbackUrl: callbackUrl.value
+  // });
   // init();
 });
 </script>
