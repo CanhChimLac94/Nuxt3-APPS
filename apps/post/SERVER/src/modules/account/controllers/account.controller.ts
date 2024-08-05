@@ -11,7 +11,7 @@ const jwt = require('jsonwebtoken');
 
 function getTokens(account: any) {
   const token = jwt.sign(account, SECRET_PRIVATE_KEY, {
-    expiresIn: "60m",
+    expiresIn: "1m",
   });
   const refreshToken = jwt.sign(account, SECRET_PRIVATE_KEY, {
     expiresIn: "160m", // "6s"
@@ -35,7 +35,10 @@ export class AccountCtrl {
     if (user) {
       if (bcrypt.compareSync(body.password, user.password)) {
         const tokens = getTokens({ uid: user._id, roleId: user.roleId });
-        return tokens;
+        return {
+          ...tokens,
+
+        };
       }
     }
     res.status(HttpStatus.UNAUTHORIZED);
@@ -43,15 +46,25 @@ export class AccountCtrl {
   }
 
   @Post(`/refresh`)
-  async refreshToken(@Body() refreshToken: String) {
-    let decodedToken = jwt.verify(refreshToken, SECRET_PRIVATE_KEY);
-    const tokens = getTokens(decodedToken);
-    return tokens;
+  async refreshToken(@Body() body: any, @Res({ passthrough: true }) res: Response) {
+    const { refreshToken } = body;
+    console.log('refreshToken: ', {refreshToken});
+    try {
+      let decodedToken = jwt.verify(refreshToken, SECRET_PRIVATE_KEY);
+      if(!decodedToken){
+        throw Error('refresh token expired')
+      }
+      const tokens = getTokens(decodedToken);
+      return tokens;
+    } catch (error) {
+      res.status(HttpStatus.UNAUTHORIZED);
+      return res.send(error);
+    }
   }
 
   @Post(`/user`)
   async user(@Body() body: any, @Headers() headers) {
-    const { uid, roleId, permissions } = body;
+    const { uid, roleId, permissions, exp, iat } = body;
     const user = await this.userService.getById(uid);
     const { email, fullName, info } = user;
     return {
@@ -59,6 +72,7 @@ export class AccountCtrl {
       roleId,
       permissions,
       email, fullName, info,
+      exp, iat,
     };
   }
 

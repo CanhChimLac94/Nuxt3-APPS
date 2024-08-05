@@ -19,14 +19,17 @@
 // const storeState = storeToRefs(store);
 // const { callbackUrl, app, menu } = storeState;
 
-const auth = useAuthStore();
+// const auth = useAuthStore();
+
+// const { data: response } = await post('/auth/user');
+// $log('response:', response);
 
 onMounted(() => {
-  console.log('auth store: ', auth);
-  auth.singIn({
-    account: 'admin',
-    password: 'canhchimlac@94'
-  }, { callbackUrl: '/' })
+  // console.log('auth store: ', auth);
+  // auth.singIn({
+  //   account: 'admin',
+  //   password: 'canhchimlac@94'
+  // }, { callbackUrl: '/' })
   // store.update({
   //   callbackUrl: '/admin',
   //   app: {

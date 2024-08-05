@@ -28,7 +28,9 @@ export class LoggerMiddleware implements NestMiddleware {
       };
     } catch (err) {
       res.status(HttpStatus.FORBIDDEN)
-      return { msg: `Error authenticated: {message: ${err.message}}`, code: HttpStatus.FORBIDDEN };
+      const result = { msg: `${err.message || err.TokenExpiredError}`, code: HttpStatus.FORBIDDEN };
+      console.log('Error authenticated: ');
+      return res.send(result);
     }
     next();
   }

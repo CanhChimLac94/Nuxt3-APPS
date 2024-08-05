@@ -15,31 +15,29 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
+// import { useAuthStore } from '~/stores/auth.store';
 
-const store = useStore();
-const storeState = storeToRefs(store);
-const {
-  status,
-  data,
-  getSession,
-  signUp,
-  signIn,
-  signOut
-} = useAuth();
 const acc = ref('');
 const pass = ref('');
 
+const store = useStore();
+const storeState = storeToRefs(store);
 const { callbackUrl } = storeState;
 
+const authStore = useAuthStore();
+
 const submitLogin = async () => {
-  const result = await signIn({
+  const result = authStore.signIn({
     account: acc.value,
     password: pass.value
   }, { callbackUrl: callbackUrl.value });
 }
 
-onMounted(() => {
-  // console.log('appStoreState: ', appStoreState);
+onMounted(async () => {
+  const { isAuthenticated } = await authStore.getStatus();
+  if (true === isAuthenticated) {
+    navigateTo(callbackUrl.value);
+  }
 });
 
 </script>
