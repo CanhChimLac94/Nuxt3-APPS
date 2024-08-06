@@ -7,6 +7,7 @@ const endpoints = {
   refresh: { path: '/auth/refresh', method: 'post' },
   signUp: { path: '/auth/register', method: 'post' },
   signOut: { path: '/auth/logout', method: 'post' },
+  login: { path: '/account/login', method: 'get' },
 };
 
 const TOKEN_KEY = 'token';
@@ -35,7 +36,7 @@ export const useAuthStore = createStore({
         this.token.set(token);
         this.refreshToken.set(refreshToken);
         await nextTick(this.getSession())
-        if (callbackUrl) {
+        if (this.auth && callbackUrl) {
           return navigateTo(callbackUrl);
         }
       } catch (error) {
@@ -47,31 +48,38 @@ export const useAuthStore = createStore({
       if (!this.token.get() || this.auth) {
         return;
       }
-      // return;
-      const response: any = await post(endpoints.getSession.path);
-      console.log('response /user/', response);
-
-      this.data = response;
+      try {
+        this.data = await post(endpoints.getSession.path);
+      } catch (error) {
+        console.log('get auth fail: ', error);
+      }
       return this.auth;
     },
     async singOut() { },
     async refresh() {
-      // return navigateTo('/account/login');
       if (!this.token.expired()) {
         return;
       }
       if (!this.refreshToken.get()) {
-        this.token.clear();
-        this.refreshToken.clear();
-        return navigateTo('/account/login');
+        this.clearToken();
+        return this.toLogin();
       };
 
       const response = await post(endpoints.refresh.path, {
         refreshToken: this.refreshToken.get()
       });
-      console.log('refreshToken: ', response);
 
-      return;
+      try {
+        const { token, refreshToken } = response;
+        this.token.set(token);
+        this.refreshToken.set(refreshToken);
+        await nextTick(this.getSession());
+      } catch (error) {
+
+      }
+
+      // console.log('refreshToken: ', response);
+      return response;
     },
     async signUp() { },
     async getStatus() {
@@ -81,6 +89,13 @@ export const useAuthStore = createStore({
       return {
         isAuthenticated: this.auth ? true : false,
       }
+    },
+    clearToken() {
+      this.token.clear();
+      this.refreshToken.clear();
+    },
+    toLogin() {
+      return navigateTo(endpoints.login.path);
     }
   },
   getters: {
@@ -103,9 +118,6 @@ export const useAuthStore = createStore({
         expired: () => {
           const tnow = Math.round(Date.now() / 1000);
           const exp = this.auth?.exp || 0;
-
-          console.log({ tnow, exp });
-
           return tnow >= exp;
         }
       }

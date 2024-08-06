@@ -47,15 +47,13 @@ export class AccountCtrl {
 
   @Post(`/refresh`)
   async refreshToken(@Body() body: any, @Res({ passthrough: true }) res: Response) {
-    const { refreshToken } = body;
-    console.log('refreshToken: ', {refreshToken});
     try {
-      let decodedToken = jwt.verify(refreshToken, SECRET_PRIVATE_KEY);
-      if(!decodedToken){
+      const decodedToken = jwt.verify(body?.refreshToken, SECRET_PRIVATE_KEY);
+      if (!decodedToken) {
         throw Error('refresh token expired')
       }
-      const tokens = getTokens(decodedToken);
-      return tokens;
+      const { uid, roleId } = decodedToken;
+      return getTokens({ uid, roleId });
     } catch (error) {
       res.status(HttpStatus.UNAUTHORIZED);
       return res.send(error);
@@ -63,7 +61,7 @@ export class AccountCtrl {
   }
 
   @Post(`/user`)
-  async user(@Body() body: any, @Headers() headers) {
+  async user(@Body() body: any, @Headers() headers, @Res({ passthrough: true }) res: Response) {
     const { uid, roleId, permissions, exp, iat } = body;
     const user = await this.userService.getById(uid);
     const { email, fullName, info } = user;

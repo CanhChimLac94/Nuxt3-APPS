@@ -20,27 +20,34 @@ const getToken = async () => {
 
 const refreshToken = async () => {
   const authStore = await useAuthStore();
-  // const authState = storeToRefs(authStore);
   return await authStore.refresh();
 }
 
+const goToLogin = async () => {
+  const authStore = await useAuthStore();
+  // console.log('authStore: ', authStore);
+  authStore.toLogin();
+}
+
 async function onRequestError({ request, options, error }) {
-  console.log("[fetch request error]", request, error);
+  // console.log("[fetch request error]", request, error);
 }
 
 async function onResponse({ request, options, response }) {
-  console.log("[fetch response]", request, response.status, response);
+  // console.log("[fetch response]", request, response.status, response);
 }
 
 async function onResponseError({ request, options, response }) {
-  // console.log(
-  //   "[fetch response error]",
-  //   request,
-  //   response.status,
-  //   response.body
-  // );
-  if(403 === response.status){
-    await refreshToken();
+  switch (response.status) {
+    case 403:
+      const resfreshResponse = await refreshToken();
+      break;
+    case 401:
+      // console.log('error 401: ');
+      // goToLogin();
+      break;
+    default:
+      break;
   }
 
 }
