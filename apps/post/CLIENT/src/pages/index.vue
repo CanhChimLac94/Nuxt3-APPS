@@ -1,5 +1,5 @@
 <template>
-  <!-- <v-sheet class="mx-auto pa-2 pt-6" :class="t > 1 ? 'mt-4' : ''" v-for="t in 3" :key="t">
+  <v-sheet class="mx-auto pa-2 pt-6" :class="t > 1 ? 'mt-4' : ''" v-for="t in 3" :key="t">
     <v-sheet color="px-2" height="24" rounded="pill" width="auto">
       <span>Topic-Name</span>
     </v-sheet>
@@ -9,7 +9,7 @@
         </v-sheet>
       </v-slide-group-item>
     </v-slide-group>
-  </v-sheet> -->
+  </v-sheet>
 </template>
 <script setup>
 
