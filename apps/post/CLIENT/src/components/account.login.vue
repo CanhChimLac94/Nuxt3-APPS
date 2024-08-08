@@ -1,11 +1,11 @@
 <template>
-  <div class="login-form-container" @keyup.enter="submitLogin">
+  <div class="login-form-container" @keyup.enter="submitLogin" :class="_class">
     <h3 class="login-title">Login</h3>
     <div class="account-contain contents">
-      <input type="text" v-model="acc" placeholder="User name/Email">
+      <input type="text" v-model="acc" placeholder="username / email">
     </div>
     <div class="account-contain contents">
-      <input type="password" v-model="pass" placeholder="****">
+      <input type="password" v-model="pass" placeholder="password">
     </div>
     <div class="account-contain contents">
       <button class="btn btn-submit" @click="submitLogin">Submit</button>
@@ -16,6 +16,11 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
+const props = defineProps({
+  size: { type: String, default: () => 'full' },
+  class: { type: String, default: () => '' },
+})
+
 const acc = ref('');
 const pass = ref('');
 
@@ -24,6 +29,8 @@ const storeState = storeToRefs(store);
 const { callbackUrl } = storeState;
 
 const authStore = useAuthStore();
+
+const _class = computed(() => `${props.size} ${props.class}`)
 
 const submitLogin = async () => {
   const result = authStore.signIn({
@@ -43,6 +50,22 @@ onMounted(async () => {
 
 <style scoped lang="scss">
 .login-form-container {
+  &.full {
+    width: 100%;
+  }
+
+  &.lg {
+    width: 80%;
+  }
+
+  &.md {
+    width: 50%;
+  }
+
+  &.sm {
+    width: 30%;
+  }
+
   .login-title {
     text-align: center;
   }
