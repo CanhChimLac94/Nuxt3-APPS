@@ -11,7 +11,7 @@ const jwt = require('jsonwebtoken');
 
 function getTokens(account: any) {
   const token = jwt.sign(account, SECRET_PRIVATE_KEY, {
-    expiresIn: "1m",
+    expiresIn: "30m",
   });
   const refreshToken = jwt.sign(account, SECRET_PRIVATE_KEY, {
     expiresIn: "160m", // "6s"

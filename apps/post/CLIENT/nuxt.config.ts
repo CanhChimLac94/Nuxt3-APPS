@@ -38,8 +38,8 @@ export const nuxtConfig = {
         config.plugins.push(vuetify({ autoImport: true }))
       })
     },
-    '@sidebase/nuxt-auth',
     '@pinia/nuxt',
+    // '@sidebase/nuxt-auth',
   ],
   pinia: {
     storesDirs: [
@@ -59,50 +59,6 @@ export const nuxtConfig = {
       template: {
         transformAssetUrls,
       },
-    },
-  },
-  auth: {
-    isEnabled: true,
-    disableServerSideAuth: false,
-    baseURL: '/auth/',
-    globalAppMiddleware: false,
-    sessionRefresh: {
-      // enablePeriodically: 50000,
-      enablePeriodically: false,
-      enableOnWindowFocus: true,
-    },
-    provider: {
-      type: 'refresh',
-      pages: {
-        login: '/account/login'
-      },
-      endpoints: {
-        signIn: { path: 'login', method: 'post' },
-        getSession: { path: 'user', method: 'post' },
-        refresh: { path: 'refresh', method: 'post' },
-        signUp: { path: 'register', method: 'post' },
-        signOut: { path: 'logout', method: 'post' },
-      },
-      token: {
-        signInResponseTokenPointer: '/token',
-        type: 'Bearer',
-        cookieName: 'auth.token',
-        headerName: 'Authorization',
-        sameSiteAttribute: 'lax',
-        maxAgeInSeconds: 50,
-        // cookieDomain: 'sidebase.io'
-      },
-      refreshToken: {
-        signInResponseRefreshTokenPointer: '/refreshToken',
-        refreshRequestTokenPointer: 'Bearer',
-        cookieName: 'auth.refreshToken',
-        maxAgeInSeconds: 50,
-        // cookieDomain: 'sidebase.io'
-      },
-      // sessionDataType: {
-      //   uid: 'string',
-      //   account: 'string',
-      // }
     },
   },
   css: [
