@@ -9,8 +9,7 @@ then
   app=$2
 fi
 
-APP_CLIENT_PATH="apps/$app/CLIENT"
-APP_SERVER_PATH="apps/$app/SERVER"
+APP_CLIENT_PATH="apps/$app"
 tempServerPath=".server"
 
 # echo "host: $host; app: $app" && exit
@@ -48,9 +47,7 @@ init_server() {
   then
     echo "begin init server..."
     mkdir -p -- "$tempServerPath"
-    rm -r "$APP_SERVER_PATH/node_modules"
     rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
-    cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
     cd "$tempServerPath" && npm "install" &
     cd "$(dirname "$0")"
     # cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
@@ -74,8 +71,7 @@ run_server() {
     targetNode="$SCRSCRIPT_DIR/$targetNode"
   fi
   echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
-  mklink "$rootNode" "$targetNode"
-  cd "$APP_SERVER_PATH" && npm "run" "dev" &
+  mklink "$rootNode" "$targetNode" &
 }
 
 run_dev() {
@@ -89,11 +85,10 @@ docker() {
 
 copy() {
   HOST_PATH="$host/html_post"
-  HOST_CLIENT_PATH="$host/html_post/CLIENT"
+  HOST_CLIENT_PATH="$host/html_post"
   HOST_SERVER_PATH="$host/html_post/SERVER"
   APP_PATH="apps/$app"
-  APP_CLIENT_PATH="apps/$app/CLIENT"
-  APP_SERVER_PATH="apps/$app/SERVER"
+  APP_CLIENT_PATH="apps/$app"
 
   # ----------------DEPLOY CLIENT-------------------------
   CLIENT_SOURCE=".nuxt"
@@ -105,14 +100,6 @@ copy() {
   cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
   cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
   cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
-
-  # ----------------DEPLOY SERVER-----------------------
-  rm -r "$HOST_SERVER_PATH/src"
-  mkdir -p -- "$HOST_SERVER_PATH"
-  cp -r   "$APP_SERVER_PATH/src" "$HOST_SERVER_PATH/src"
-  cp -v   "$APP_SERVER_PATH/.env" "$HOST_SERVER_PATH/.env"
-  cp -v   "$APP_SERVER_PATH/package.json" "$HOST_SERVER_PATH/package.json"
-
   # --------------------------------------------------
   cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
 
