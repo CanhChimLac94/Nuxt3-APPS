@@ -83,34 +83,12 @@ docker() {
 }
 
 copy() {
-  
-  # APP_PATH="apps/$app"
-  # APP_CLIENT_PATH="apps/$app"
-
   # ----------------DEPLOY CLIENT-------------------------
-  # CLIENT_SOURCE=".nuxt"
-  # rm -r "$HOST_CLIENT_PATH/src/static"
-  # mkdir -p -- "$HOST_CLIENT_PATH"
-  # mkdir -p -- "$HOST_CLIENT_PATH/src"
-
-  # cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  # cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
-  # cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
-  # cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
-  # ===================
-  CLIENT_SOURCE=".output\public"
+  CLIENT_SOURCE=".output/public"
   HOST_PATH="$host/video-download"
   
   rm -r "$HOST_PATH"
-  
-  echo "CLIENT_SOURCE: $CLIENT_SOURCE"
-  echo "HOST_CLIENT_PATH: $HOST_PATH"
-
   cp -r "$CLIENT_SOURCE" "$HOST_PATH"
-
-  # --------------------------------------------------
-  # cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
-
 }
 
 copy_app() {
