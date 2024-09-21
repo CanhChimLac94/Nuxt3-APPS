@@ -2,8 +2,8 @@
 import { ref } from 'vue'
 import $ from '~/service'
 
-import iconYoutube from '~/public/assets/images/youtube-144.svg'
-import iconTiktok from '~/public/assets/images/tiktok-144.svg'
+import iconYoutube from '~/assets/images/youtube-144.svg'
+import iconTiktok from '~/assets/images/tiktok-144.svg'
 
 const setChannel = (obj) => { return { ...obj } }
 
