@@ -5,10 +5,14 @@ const rootDir = `${__dirname}/src`;
 
 export const nuxtConfig = {
   ssr: false,
-  target: 'static',
   app: {
     // head: HEAD
+    baseURL: `${process.env.NODE_ENV !== 'production' ? '/' : '/sites/video-download'}`,
   },
+  public: {
+    apiBase: '/sites/video-download'
+  },
+  buildAssetsDir: "/js/",
   devtools: { enabled: true },
   srcDir: rootDir,
   alias: {

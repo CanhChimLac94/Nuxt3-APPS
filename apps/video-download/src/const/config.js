@@ -1,4 +1,4 @@
-export const APP_NAME = 'Post';
+export const APP_NAME = 'Video Download';
 
 
 export const HEAD = {

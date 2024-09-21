@@ -2,11 +2,14 @@
 import { ref } from 'vue'
 import $ from '~/service'
 
+import iconYoutube from '~/public/assets/images/youtube-144.svg'
+import iconTiktok from '~/public/assets/images/tiktok-144.svg'
+
 const setChannel = (obj) => { return { ...obj } }
 
 const CHANNEL = {
-  YOUTUBE: setChannel({ key: 'youtube', text: 'Youtube', icon: '/assets/images/youtube-144.svg' }),
-  TIKTOK: setChannel({ key: 'tiktok', text: 'Tiktok', icon: '/assets/images/tiktok-144.svg' }),
+  YOUTUBE: setChannel({ key: 'youtube', text: 'Youtube', icon: iconYoutube }),
+  TIKTOK: setChannel({ key: 'tiktok', text: 'Tiktok', icon: iconTiktok }),
 }
 
 const actualLinks = ref([]);

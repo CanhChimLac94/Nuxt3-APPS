@@ -75,7 +75,6 @@ run_server() {
 }
 
 run_dev() {
-  run_server &
   cd "$(dirname "$0")" && run dev
 }
 
@@ -84,24 +83,33 @@ docker() {
 }
 
 copy() {
-  HOST_PATH="$host/html_post"
-  HOST_CLIENT_PATH="$host/html_post"
-  HOST_SERVER_PATH="$host/html_post/SERVER"
-  APP_PATH="apps/$app"
-  APP_CLIENT_PATH="apps/$app"
+  
+  # APP_PATH="apps/$app"
+  # APP_CLIENT_PATH="apps/$app"
 
   # ----------------DEPLOY CLIENT-------------------------
-  CLIENT_SOURCE=".nuxt"
-  rm -r "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  rm -r "$HOST_CLIENT_PATH/src/static"
-  mkdir -p -- "$HOST_CLIENT_PATH"
-  mkdir -p -- "$HOST_CLIENT_PATH/src"
-  cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
-  cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
-  cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
-  cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
+  # CLIENT_SOURCE=".nuxt"
+  # rm -r "$HOST_CLIENT_PATH/src/static"
+  # mkdir -p -- "$HOST_CLIENT_PATH"
+  # mkdir -p -- "$HOST_CLIENT_PATH/src"
+
+  # cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
+  # cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
+  # cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
+  # cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
+  # ===================
+  CLIENT_SOURCE=".output\public"
+  HOST_PATH="$host/video-download"
+  
+  rm -r "$HOST_PATH"
+  
+  echo "CLIENT_SOURCE: $CLIENT_SOURCE"
+  echo "HOST_CLIENT_PATH: $HOST_PATH"
+
+  cp -r "$CLIENT_SOURCE" "$HOST_PATH"
+
   # --------------------------------------------------
-  cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
+  # cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
 
 }
 
@@ -128,7 +136,7 @@ case $1 in
     run generate
   ;;
   "publish")
-    run "build" && copy
+    run "generate" && copy
   ;;
   "publish_app")
     run "generate" && copy_app
