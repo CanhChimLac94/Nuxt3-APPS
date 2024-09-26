@@ -1,0 +1,462 @@
+[
+  {
+    "name": "âm đức",
+    "content": "kiến tiếu, tế tự, thiết trai tiếu, thi ân, hành huệ, công quả, tuất cô quỳnh, tuyết oan uổng"
+  },
+  {
+    "name": "bàng chánh phế",
+    "content": "đa khả dụng"
+  },
+  {
+    "name": "bảo nhật",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư"
+  },
+  {
+    "name": "bảo quang",
+    "content": "kì phúc, tu phương, tạo táng, giá thú, đính hôn"
+  },
+  {
+    "name": "bất tướng",
+    "content": "giá thú, đính hôn, chiêu chuế, nạp tế, kiến nghĩa lệ"
+  },
+  {
+    "name": "cát khánh",
+    "content": "khánh điển, thiết yến, hội hữu, nạp đơn, thượng quan, phó nhậm"
+  },
+  {
+    "name": "cát kì",
+    "content": "xuất quân, hành sư, hội nhân thân, công thành trại, hưng điếu phạt"
+  },
+  {
+    "name": "chế nhật",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư"
+  },
+  {
+    "name": "chi đức",
+    "content": "tạo ốc, trang tu, giá thú, lập khế, tế tự, bách sự nghi dụng"
+  },
+  {
+    "name": "chi đức hợp",
+    "content": "tạo táng, tu tác, hưng công trợ phúc"
+  },
+  {
+    "name": "dân nhật",
+    "content": "yến hội, kết hôn nhân, nạp thái, vấn danh, tiến nhân khẩu, bàn di, khai thị, lập khoán, giao dịch, nạp tài, tài chủng, mục dưỡng, nạp súc"
+  },
+  {
+    "name": "dịch mã",
+    "content": "hành hạnh, khiển sử, bàn di, xuất hành, cầu y, liệu bệnh, tạo táng, xuất quân, viễn hành, phục dược"
+  },
+  {
+    "name": "dương đức",
+    "content": "giá thú, đính hôn, khai thị, nhập trạch, tạo táng"
+  },
+  {
+    "name": "đại hồng sa",
+    "content": "bách sự nghi dụng"
+  },
+  {
+    "name": "đại minh",
+    "content": "bách sự nghi dụng, an táng"
+  },
+  {
+    "name": "đại thâu",
+    "content": "sách tá, tu trạch, tạo trạch, tu lộ, tu kiều, tu táo, tu phần"
+  },
+  {
+    "name": "địa hổ",
+    "content": "an táng, tu phương"
+  },
+  {
+    "name": "địa tài tinh",
+    "content": "nhập tài"
+  },
+  {
+    "name": "giải thần",
+    "content": "bách sự nghi dụng, thượng biểu chương, trần từ tụng, giải trừ, mộc dục, chỉnh dung thế đầu, chỉnh thủ túc giáp, cầu y, liệu bệnh"
+  },
+  {
+    "name": "hiển tinh",
+    "content": "tạo táng, tu doanh, tham yết, thượng quan, phó nhậm, khoa cử, nhập học, giá thú"
+  },
+  {
+    "name": "hoạnh tài",
+    "content": "tạo táng, tu tác, khai thị, di đồ, xuất hành"
+  },
+  {
+    "name": "hoạt diệu",
+    "content": "bách sự nghi dụng"
+  },
+  {
+    "name": "hội đồng",
+    "content": "tu lí phần mộ, cải mộ"
+  },
+  {
+    "name": "ích hậu",
+    "content": "tế tự, kì phúc, cầu tự, tạo trạch xá, trúc viên tường, đính hôn, giá thú, an sản thất, tu tác, tạo táng"
+  },
+  {
+    "name": "khúc tinh",
+    "content": "tạo táng, tu doanh, tham yết, thượng quan, phó nhậm, khoa cử, nhập học, giá thú"
+  },
+  {
+    "name": "kim đường",
+    "content": "khởi tạo, tác sự, tạo trạch, tu trạch, cầu tài, thượng quan, di cư, di đồ, nhập trạch, giá thú, an táng, xuất hành, liệu bệnh"
+  },
+  {
+    "name": "kim quỹ",
+    "content": "tu trạch, tạo trạch, đính hôn, giá thú, cầu tự, nhập trạch, khai thị"
+  },
+  {
+    "name": "kính an",
+    "content": "tế tự, tự thần, trai tiếu, kì phúc, hứa nguyện"
+  },
+  {
+    "name": "kính tâm",
+    "content": "tế tự, tự thần, trai tiếu, kì phúc, hứa nguyện"
+  },
+  {
+    "name": "la thiên đại tiến",
+    "content": "kì phúc, cầu tự, giá thú, đính hôn, tu tạo, nhập trạch, khai thị, giao dịch, cầu tài, tạo táng"
+  },
+  {
+    "name": "lâm nhật",
+    "content": "thượng sách, tiến biểu chương, thượng quan, phó nhậm, lâm chánh thân dân, trần từ tụng"
+  },
+  {
+    "name": "lộc khố",
+    "content": "nạp tài, tồn khoản"
+  },
+  {
+    "name": "lục hợp",
+    "content": "yến hội, kết hôn nhân, đính hôn, giá thú, tiến nhân khẩu, kinh lạc, uấn nhưỡng, khai thị, nhập trạch, lập khoán, giao dịch, nạp tài, nạp súc, an táng"
+  },
+  {
+    "name": "lục nghi",
+    "content": "lâm chánh thân dân, kiến nghĩa lệ"
+  },
+  {
+    "name": "mẫu thương",
+    "content": "tế tự, kì phúc, cầu tự, thi ân phong bái, cử chánh trực, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, bàn di, giải trừ, cầu y, liệu bệnh, tài chế, tu cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, nạp tài, khai thương khố, xuất hóa tài, tài chủng, mục dưỡng"
+  },
+  {
+    "name": "minh đường",
+    "content": "thượng quan, an sàng, an táo, tu trạch, tạo trạch, nhập trạch, bách sự nghi dụng"
+  },
+  {
+    "name": "minh phệ",
+    "content": "phá thổ, thành phục, trừ phục, an táng, bàng phụ táng"
+  },
+  {
+    "name": "minh phệ đối",
+    "content": "phá thổ, khải toản, tu phần, trảm thảo, an táng"
+  },
+  {
+    "name": "minh tinh",
+    "content": "cầu danh, bái sư, học nghệ, phó nhậm, kì phúc, trai tiếu, tạo táng"
+  },
+  {
+    "name": "mãn đức",
+    "content": "vạn thông tứ cát"
+  },
+  {
+    "name": "nghĩa nhật",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư"
+  },
+  {
+    "name": "ngọc đường",
+    "content": "tu trạch, tạo trạch, an sàng, khai thương, tác táo, nhập trạch"
+  },
+  {
+    "name": "ngọc hoàng",
+    "content": "đính hôn, giá thú, nhập trạch"
+  },
+  {
+    "name": "ngọc vũ",
+    "content": "khởi tạo, tác sự, tạo trạch, tu trạch, cầu tài, thượng quan, di cư, di đồ, nhập trạch, giá thú, an táng, xuất hành, liệu bệnh"
+  },
+  {
+    "name": "ngũ đế sinh",
+    "content": "tạo tác"
+  },
+  {
+    "name": "ngũ hợp",
+    "content": "yến hội, kết hôn nhân, giá thú, lập khoán, giao dịch"
+  },
+  {
+    "name": "ngũ phú",
+    "content": "kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tài chủng, mục dưỡng, nạp súc, di cư, nhập trạch"
+  },
+  {
+    "name": "nguyệt ân",
+    "content": "tế tự, kì phúc, trai tiếu, cầu tự, thi ân phong bái, cử chánh trực, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, bàn di, di đồ, giải trừ, cầu y, liệu bệnh, tài chế, tu cung thất, tu tạo, thiện thành quách, động thổ, thụ trụ, thượng lương, nạp tài, khai thương khố, xuất hóa tài, tài chủng, mục dưỡng, tạo táng"
+  },
+  {
+    "name": "nguyệt đức",
+    "content": "nghi tế tự, kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, đính hôn, giá thú, bàn di, nhập trạch, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, tu thương khố, tài chủng, mục dưỡng, nạp súc, an táng"
+  },
+  {
+    "name": "nguyệt đức hợp",
+    "content": "tế tự, kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiếu chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, đính hôn, nạp thái, vấn danh, giá thú, bàn di, nhập trạch, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, tu thương khố, tài chủng, mục dưỡng, nạp súc, an táng"
+  },
+  {
+    "name": "nguyệt không",
+    "content": "thiết trù mưu, định kế sách, trần lợi ngôn, hiến chương sớ, tạo sàng trướng, an sàng trướng, tu tạo, tu sản thất, động thổ, thủ thổ"
+  },
+  {
+    "name": "nguyệt tài",
+    "content": "di đồ, xuất hành, khai thị, khai thương, cầu tài, tạo táng"
+  },
+  {
+    "name": "phó tinh",
+    "content": "tạo táng, tu doanh, tham yết, thượng quan, phó nhậm, khoa cử, nhập học, giá thú"
+  },
+  {
+    "name": "phổ hộ",
+    "content": "kì phúc, trai tiếu, xuất hành, di đồ, giá thú"
+  },
+  {
+    "name": "phúc đức",
+    "content": "thượng sách, tiến biểu chương, khánh tứ, thưởng hạ, yến hội, tu cung thất, thiện thành quách"
+  },
+  {
+    "name": "phúc hậu",
+    "content": "kì phúc, thiết trai tiếu, nhập trạch, cầu tài, thượng quan, phó nhậm, giá thú"
+  },
+  {
+    "name": "phúc sinh",
+    "content": "tế tự, kì phúc, thiết trai tiếu, nhập trạch, cầu tài"
+  },
+  {
+    "name": "quan nhật",
+    "content": "thụ phong, thượng quan, phó nhậm, lâm chánh thân dân, tác táo"
+  },
+  {
+    "name": "sinh khí",
+    "content": "phong bái, thượng quan, khởi tạo, động thổ, giá thú, cầu tài, tu trúc thành lũy, khai đạo câu cừ, khởi thổ tu doanh, dưỡng dục quần súc, chủng thì"
+  },
+  {
+    "name": "tạ thổ cát nhật",
+    "content": "tạ thổ"
+  },
+  {
+    "name": "tam hợp",
+    "content": "kì phúc, khánh tứ, thưởng hạ, yến hội, kết hôn nhân, đính hôn, nạp thái, vấn danh, giá thú, nhập trạch, khai thị, tiến nhân khẩu, tài chế, tu cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, tu thương khố, kinh lạc, uấn nhưỡng, lập khoán, giao dịch, nạp tài, an đối ngại, nạp súc"
+  },
+  {
+    "name": "tham lang",
+    "content": "tạo táng, tu phương"
+  },
+  {
+    "name": "thần tại",
+    "content": "đảo từ, tế tự, trai tiếu, kì phúc, hứa nguyện, cầu tài"
+  },
+  {
+    "name": "thanh long",
+    "content": "bách sự nghi dụng, kì phúc, giá thú, đính hôn, tạo trạch, tạo táng"
+  },
+  {
+    "name": "thánh tâm",
+    "content": "khởi tạo, tế tự, tự thần, trai tiếu, kì phúc, công quả, giá thú, hội khách, cầu tài"
+  },
+  {
+    "name": "thất thánh",
+    "content": "tế tự, trai tiếu, kì phúc, hứa nguyện"
+  },
+  {
+    "name": "thiên ân",
+    "content": "kì phúc, trai tiếu, thượng quan, thụ phong, di đồ, kết hôn nhân, đính hôn, giá thú, tạo táng"
+  },
+  {
+    "name": "thiên đế",
+    "content": "đa khả dụng"
+  },
+  {
+    "name": "thiên đức",
+    "content": "tế tự, kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, bàn di, nhập trạch, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, tu thương khố, tài chủng, mục dưỡng, nạp súc, an táng"
+  },
+  {
+    "name": "thiên đức hợp",
+    "content": "tế tự, kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tương, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, bàn di, nhập trạch, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, tu thương khố, tài chủng, mục dưỡng, nạp súc, an táng"
+  },
+  {
+    "name": "thiên đức hoàng đạo",
+    "content": "kì phúc, tu phương, tạo táng, giá thú, đính hôn, bách sự nghi dụng"
+  },
+  {
+    "name": "thiên hậu",
+    "content": "cầu y, liệu bệnh, châm cứu, phục dược, kì phúc, lễ thần"
+  },
+  {
+    "name": "thiên hoàng",
+    "content": "đính hôn, giá thú, nhập trạch"
+  },
+  {
+    "name": "thiên hỷ",
+    "content": "thi ân phong bái, cử chánh trực, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú"
+  },
+  {
+    "name": "thiên mã",
+    "content": "kinh thương, bái công khanh, tuyên bố chánh sự, viễn hành, xuất chinh, xuất hành, hành hạnh, khiển sử, bàn di"
+  },
+  {
+    "name": "thiên nguyện",
+    "content": "tế tự, kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, tài chế, doanh kiến cung thất, thiện thành quách, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, tài chủng, mục dưỡng, nạp súc, an táng"
+  },
+  {
+    "name": "thiên nhạc",
+    "content": "tạo táng, hưng tu"
+  },
+  {
+    "name": "thiên phú",
+    "content": "thượng quan, tài chế, tu thương khố, tạo thương khố, cầu tài, khai thị, khai điếm, lập khoán, giao dịch, nạp lễ, nạp tài, xuất tài, xuất hóa tài, tài y, hợp trướng, tạo táng"
+  },
+  {
+    "name": "thiên phúc",
+    "content": "thượng quan, kì phúc, đính hôn, nạp thái, tống lễ, nhập trạch, xuất hành, khai thị"
+  },
+  {
+    "name": "thiên quan",
+    "content": "thượng quan, phó nhậm"
+  },
+  {
+    "name": "thiên quý",
+    "content": "thượng quan, phó nhậm"
+  },
+  {
+    "name": "thiên tài tinh",
+    "content": "cầu tài, tác thương khố, khai điếm, xuất hành, di tỉ, điền cơ, tạo táng"
+  },
+  {
+    "name": "thiên thành",
+    "content": "nghi thất, nghi gia cư, hội thân hữu"
+  },
+  {
+    "name": "thiên thương",
+    "content": "khởi tạo, tạo thương khố, tu thương khố, nạp tài, nạp súc, tiến nhân khẩu"
+  },
+  {
+    "name": "thiên thụy",
+    "content": "bách sự nghi dụng, thượng quan, kì phúc, bội ấn, đính hôn, nạp thái, tống lễ, nạp lễ, thụ hạ, nhập trạch, khai thị"
+  },
+  {
+    "name": "thiên xá",
+    "content": "thi ân, tế tự, kì phúc, cầu tự, trai tiếu, giá thú, đính hôn, di cư, nhập trạch, khởi công, hưng tu, tu tạo, tạo táng, động thổ"
+  },
+  {
+    "name": "thiên vu",
+    "content": "hợp dược, thỉnh y, tự quỷ thần, cầu phúc nguyện, tế tự, kì phúc"
+  },
+  {
+    "name": "thiên y",
+    "content": "hợp dược, phục dược, cầu y, liệu bệnh, trị bệnh, châm cứu"
+  },
+  {
+    "name": "thời âm",
+    "content": "bách sự nghi dụng, quan đới"
+  },
+  {
+    "name": "thời dương",
+    "content": "thượng nhâm, bái quan, kết hôn nhân, xuất hành, tu tạo, động thổ, phần mộ, khai tứ, tị bệnh, chủng thực, nê sức, tạo táng, hợp thọ mộc"
+  },
+  {
+    "name": "thời đức",
+    "content": "tế tự, kì phúc, cầu tự, thi ân phong bái, cử chánh trực, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, đính hôn, nạp thái, vấn danh, bàn di, giải trừ, cầu y, liệu bệnh, tài chế, tu cung thất, thiện thành quách, tu tạo, động thổ, thụ trụ, thượng lương, nạp tài, khai thương khố, xuất hóa tài, tài chủng, mục dưỡng, yến nhạc"
+  },
+  {
+    "name": "thôi quan",
+    "content": "thượng quan, phó nhậm"
+  },
+  {
+    "name": "thủ nhật",
+    "content": "thụ phong, thượng quan, phó nhậm, lâm chánh thân dân, an phủ biên cảnh"
+  },
+  {
+    "name": "trừ thần",
+    "content": "giải trừ, mộc dục, chỉnh dung thế đầu, chỉnh thủ túc giáp, cầu y, liệu bệnh, tảo xá vũ"
+  },
+  {
+    "name": "tư mệnh",
+    "content": "khởi tạo, tu tác, tu táo, tạo táo, tự táo, thụ phong"
+  },
+  {
+    "name": "tứ tướng",
+    "content": "tế tự, thượng quan, đính hôn, nạp thái, giá thú, khởi công, tạo trạch, tu trạch, thượng lương, viễn hành"
+  },
+  {
+    "name": "tử vi",
+    "content": "đính hôn, giá thú, nhập trạch"
+  },
+  {
+    "name": "tục thế",
+    "content": "tế tự, kì phúc, tự thần kì, cầu tự, đính hôn, giá thú, tu tác, tạo táng, mục thân tộc, lập tự"
+  },
+  {
+    "name": "tuế chi đức",
+    "content": "tạo táng, tu doanh"
+  },
+  {
+    "name": "tuế chi hợp",
+    "content": "thượng quan, phó nhậm, di cư, kì phúc, giá thú, đính hôn, tu phương, động thổ, tạo táng"
+  },
+  {
+    "name": "tuế đức",
+    "content": "thượng quan, phó nhậm, di cư, kì phúc, giá thú, đính hôn, tu phương, động thổ, tạo táng"
+  },
+  {
+    "name": "tuế đức hợp",
+    "content": "tu phương, tạo táng"
+  },
+  {
+    "name": "tuế lộc",
+    "content": "tạo táng, tu phương"
+  },
+  {
+    "name": "tuế nguyệt đức",
+    "content": "tạo táng, tu doanh"
+  },
+  {
+    "name": "tuế thiên đạo",
+    "content": "tạo táng, tu phương"
+  },
+  {
+    "name": "tuế thiên đức",
+    "content": "bách sự nghi dụng"
+  },
+  {
+    "name": "tuế thiên hợp",
+    "content": "nghi tạo táng, tu phương"
+  },
+  {
+    "name": "tuế vị đức",
+    "content": "tạo táng, tu phương"
+  },
+  {
+    "name": "tuế vị hợp",
+    "content": "."
+  },
+  {
+    "name": "tướng nhật",
+    "content": "thụ phong, thượng quan, phó nhậm, lâm chánh thân dân, giá thú"
+  },
+  {
+    "name": "u vi tinh",
+    "content": "bách sự nghi dụng"
+  },
+  {
+    "name": "vương nhật",
+    "content": "ban chiếu, đàm ân, tứ xá, thi ân phong bái, chiêu hiền, cử chánh trực, thi ân huệ, tuất cô quỳnh, tuyên chánh sự, hành huệ ái, tuyết oan uổng, hoãn hình ngục, khánh tứ, thưởng hạ, yến hội, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, thượng quan, phó nhậm, lâm chánh thân dân, tài chế"
+  },
+  {
+    "name": "vượng nhật",
+    "content": "thượng quan, phó nhậm, xuất hành, khai trương, khởi tạo, giá thú"
+  },
+  {
+    "name": "yếu an",
+    "content": "an thần, khởi tạo, tác sự, cầu tài, thượng quan, di cư, giá thú, an táng, xuất hành, liệu bệnh, đính hôn, tu phương, tạo táng"
+  },
+  {
+    "name": "yếu yên",
+    "content": "an thần, khởi tạo, tác sự, cầu tài, thượng quan, di cư, giá thú, an táng, xuất hành, liệu bệnh, đính hôn, tu phương, tạo táng"
+  }
+]

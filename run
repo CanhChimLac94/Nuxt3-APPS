@@ -85,7 +85,7 @@ docker() {
 copy() {
   # ----------------DEPLOY CLIENT-------------------------
   CLIENT_SOURCE=".output/public"
-  HOST_PATH="$host/video-download"
+  HOST_PATH="$host/$app"
   
   rm -r "$HOST_PATH"
   cp -r "$CLIENT_SOURCE" "$HOST_PATH"

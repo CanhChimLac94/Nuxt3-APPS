@@ -1,5 +1,3 @@
-export * from '~/const/config';
-
 export const METHODS = {
   POST: 'POST',
   GET: 'GET',
@@ -26,4 +24,23 @@ export const cloneVariable = (cloneObject, targetObject) => {
       } catch (error) { }
     }
   }
+}
+
+function Page(component) {
+  return defineAsyncComponent(() => component)
+};
+// const PAGE_MAIN = new Page(import("~/components/main.vue"));
+// export const Test_page = new Page(import('~/components/page'));
+
+export const PAGES = {
+  MAIN: new Page(import("~/components/main.vue")),
+  // DETAIL: new Page(import('~/components/detail.vue')),
+  // DETAIL2: new Page(import('~/components/detail2.vue')),
+};
+
+// import theme01 from `~/assets/images/anhlich_001.jpg`;
+
+export const THEMES = {
+  "01": await import(`~/assets/images/anhlich_001.jpg`).then(response => response.default)
+  // "01": import.meta.glob(`~/assets/images/anhlich_001.jpg`),
 }

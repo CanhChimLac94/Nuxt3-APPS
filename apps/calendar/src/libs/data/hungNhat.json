@@ -1,0 +1,894 @@
+[
+  {
+    "name": "âm nguyệt hà khôi",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "âm nguyệt thiên cương",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "âm thác",
+    "content": "khởi tạo, khai thương khố, di cư, xuất hành, nhập học, giá thú, an táng"
+  },
+  {
+    "name": "bạch hổ",
+    "content": "tu tạo, giá thú, di cư, châm cứu, an táng"
+  },
+  {
+    "name": "bạch hổ nhập trung",
+    "content": "đại sát, bách sự bất nghi"
+  },
+  {
+    "name": "bại nhật",
+    "content": "thượng quan, di cư, kết hôn nhân, giao dịch, nhập học, khởi công, khởi tạo, giá mã"
+  },
+  {
+    "name": "băng tiêu ngõa giải",
+    "content": "thượng lương, nhập trạch, tác táo, tạo thuyền, tạo kiều"
+  },
+  {
+    "name": "băng tiêu ngõa hãm",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "bát chuyên",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, kết hôn nhân, nạp thái, vấn danh, giá thú"
+  },
+  {
+    "name": "bát long",
+    "content": "giá thú, kết hôn nhân"
+  },
+  {
+    "name": "bát phong",
+    "content": "thừa ngư, hành thuyền, thừa thuyền, độ thủy, cái ốc"
+  },
+  {
+    "name": "bát tiết",
+    "content": "kết hôn nhân, giá thú"
+  },
+  {
+    "name": "bát tọa",
+    "content": "phá thổ, an táng, tu phần, khai sanh phần"
+  },
+  {
+    "name": "bất cử",
+    "content": "thượng quan, di cư, kết hôn nhân, giao dịch, nhập học"
+  },
+  {
+    "name": "câu trần",
+    "content": "khởi tạo, nhập trạch, tu ốc, giá thú"
+  },
+  {
+    "name": "châu cách",
+    "content": "từ tụng"
+  },
+  {
+    "name": "chiêu diêu",
+    "content": "hành thuyền, thừa thuyền"
+  },
+  {
+    "name": "chu tước",
+    "content": "giá thú, di đồ, phân cư, xuất hành, di cư, nhập trạch, an hương, từ tụng"
+  },
+  {
+    "name": "chuyên nhật",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư"
+  },
+  {
+    "name": "cô thần",
+    "content": "giá thú"
+  },
+  {
+    "name": "cửu hổ",
+    "content": "giá thú, kết hôn nhân"
+  },
+  {
+    "name": "cửu khảm",
+    "content": "cổ chú, tài chủng, chủng thực, chú tả, thiêu diêu"
+  },
+  {
+    "name": "cửu khổ bát cùng",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "cửu không",
+    "content": "tiến nhân khẩu, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, xuất hành, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "cửu thổ quỷ",
+    "content": "thượng quan, phó nhậm, xuất hành, khởi tạo, động thổ, giao dịch, an môn"
+  },
+  {
+    "name": "cửu tiêu",
+    "content": "cổ chú, tài chủng, chủng thực, chú tả, thiêu diêu"
+  },
+  {
+    "name": "cửu xú",
+    "content": "xuất sư, giá thú, xuất hành, di tỉ, an táng"
+  },
+  {
+    "name": "diệt môn",
+    "content": "an môn, tu môn, táng mai"
+  },
+  {
+    "name": "du họa",
+    "content": "kì phúc, tế tự, cúng tế, kiến tiếu, cầu y, liệu bệnh, phục dược, xuất hành, di tỉ"
+  },
+  {
+    "name": "dương công kị",
+    "content": "giá thú, đính hôn, tạo trạch, nhập trạch, di đồ, xuất hành, xuất hỏa, phân cư, động thổ, bách sự bất nghi"
+  },
+  {
+    "name": "dương thác",
+    "content": "thượng quan, phó nhậm, an sàng"
+  },
+  {
+    "name": "dương nguyệt hà khôi",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "dương nguyệt thiên cương",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "đại bại",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "đại hao",
+    "content": "khai thị, lập khoán, giao dịch, nạp tài, xuất hành, khai thương khố, yến hội, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "đại họa",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, viễn hồi, an sàng, giải trừ, chỉnh dung thế đầu, chỉnh thủ túc giáp, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, an đối ngại, bổ viên, tắc huyệt, tu sức viên tường, bình trì đạo đồ, phá ốc, hoại viên, phạt mộc, tài chủng, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "đại không vong",
+    "content": "cầu tài, xuất hành, kinh thương, xuất tài, thượng quan"
+  },
+  {
+    "name": "đại sát",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất binh, hành sư, xuất sư, hành binh"
+  },
+  {
+    "name": "đại thời",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, thi ân phong bái, chiêu hiền, cử chánh trực, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhâm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, tài chủng, mục dưỡng, nạp súc"
+  },
+  {
+    "name": "đại tiểu khốc nhật",
+    "content": "kiến trạch, nhập trạch"
+  },
+  {
+    "name": "đao châm",
+    "content": "khởi công, khởi tạo, giá mã"
+  },
+  {
+    "name": "đao khảm sát",
+    "content": "châm cứu"
+  },
+  {
+    "name": "địa cách",
+    "content": "chủng thực, an táng"
+  },
+  {
+    "name": "địa hỏa",
+    "content": "khởi tạo, chủng thực, tác diêu, tu diêu"
+  },
+  {
+    "name": "địa nang",
+    "content": "doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, khởi tạo, tu thương khố, tu trí sản thất, khai trì, khai cừ, xuyên tỉnh, an đối ngại, bổ viên, tu sức viên tường, bình trì đạo đồ, phá ốc, hoại viên, tài chủng, phá thổ"
+  },
+  {
+    "name": "địa phá",
+    "content": "bách sự bất nghi, kì phúc, cầu tự, thượng sách, tiến biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "địa quả",
+    "content": "giá thú"
+  },
+  {
+    "name": "địa tặc",
+    "content": "tạo táng, xuất hành, nhập trạch, khai thị, tu tạo, tế tự, xuất hỏa, tài chủng, khai trì"
+  },
+  {
+    "name": "địa thư",
+    "content": "giá thú"
+  },
+  {
+    "name": "điền ngân",
+    "content": "khai điền"
+  },
+  {
+    "name": "đồ đãi",
+    "content": "thượng quan, thụ nhậm, tiến nhân khẩu"
+  },
+  {
+    "name": "độc hỏa",
+    "content": "khởi tạo, châm cứu, cái ốc, tác táo, tố họa thần tượng"
+  },
+  {
+    "name": "đoản tinh",
+    "content": "tài y, tiến nhân khẩu, kinh lạc, khai thị, giao dịch, nạp tài, nạp súc"
+  },
+  {
+    "name": "giao long",
+    "content": "hành thuyền, tái hóa vật, tạo kiều lương, tác pha"
+  },
+  {
+    "name": "hà khôi",
+    "content": "khởi tạo, an môn"
+  },
+  {
+    "name": "hàm trì",
+    "content": "viễn hành, thừa chu hạ tái, hội khách, tu trì, tác yển, yến ẩm, giá thú, hòa hợp"
+  },
+  {
+    "name": "hiệp tỷ",
+    "content": "giá thú"
+  },
+  {
+    "name": "hình ngục",
+    "content": "thượng quan, kiến quý, tham yết, từ tụng, xuất hành"
+  },
+  {
+    "name": "hỏa cách",
+    "content": "châm cứu, diêu dã"
+  },
+  {
+    "name": "hỏa tinh",
+    "content": "thụ tạo, tu cái ốc vũ, tảo xá, tài y, tạo tác mộc giới, long táo, giá thú, di cư, thượng quan, xuất hành, lập khế mãi mại"
+  },
+  {
+    "name": "hoành thiên chu tước",
+    "content": "giá thú, thượng lương, an táng, di cư, khai trì"
+  },
+  {
+    "name": "hoang vu",
+    "content": "tu thương khố, khai thương khố, xuất hóa tài"
+  },
+  {
+    "name": "hoàng sa",
+    "content": "xuất hành"
+  },
+  {
+    "name": "hồng sa",
+    "content": "doanh tạo ốc xá, giá thú, xuất hành"
+  },
+  {
+    "name": "huyền vũ",
+    "content": "khai quật, thủ thổ, lập trụ, thượng lương, giá thú, xuất hành, lâm quan"
+  },
+  {
+    "name": "hư bại",
+    "content": "khai thương khố, phân cư, nhập trạch"
+  },
+  {
+    "name": "huyết chi",
+    "content": "châm cứu, xuyên nhĩ khổng, xuyên ngưu tị, yết lục súc"
+  },
+  {
+    "name": "huyết kị",
+    "content": "châm cứu, xuyên nhĩ khổng, xuyên ngưu tị, nạp súc, mục dưỡng, tạo súc lan, xuyên tỉnh"
+  },
+  {
+    "name": "kê hoãn",
+    "content": "tu tác, động thổ"
+  },
+  {
+    "name": "khí vãng vong",
+    "content": "thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, chiêu hiền, tuyên chánh sự, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, hành binh, thượng quan, phó nhậm, lâm chánh thân dân, giá thú, tiến nhân khẩu, bàn di, cầu y, liệu bệnh, bộ tróc, điền liệp, thủ ngư, xuất hành, cầu tài"
+  },
+  {
+    "name": "khô ngư",
+    "content": "tài chủng"
+  },
+  {
+    "name": "kiếp sát",
+    "content": "bách sự bất nghi, kì phúc, cầu tự, thượng sách, tiến biểu chương, thụ phong, thượng biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, chỉnh dung, thế đầu, chỉnh thủ túc giáp, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, an đối ngại, bổ viên, tắc huyệt, tu sức viên tường, phá ốc hoại viên, tài chủng, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "kim đao",
+    "content": "phạt mộc, khởi tạo, giá mã"
+  },
+  {
+    "name": "kim ngân",
+    "content": "chú kiếm, kim ngân khí vật"
+  },
+  {
+    "name": "la thiên đại thoái",
+    "content": "tu phương, tạo táng"
+  },
+  {
+    "name": "lâm cách",
+    "content": "xuất hành, bộ liệp"
+  },
+  {
+    "name": "lao nhật",
+    "content": "thượng quan, xuất hành, di cư, từ tụng"
+  },
+  {
+    "name": "lỗ ban sát",
+    "content": "khởi công, khởi tạo, giá mã"
+  },
+  {
+    "name": "lôi công",
+    "content": "động thổ, di cư"
+  },
+  {
+    "name": "long cấm",
+    "content": "hành thuyền, trang tải, tạo kiều lương, tác pha"
+  },
+  {
+    "name": "long hổ",
+    "content": "khởi tạo, giá thú, an táng, xuất hành, nhập sơn, phạt mộc, tu trai, tế tự, nhập trạch, lập khế mãi mại"
+  },
+  {
+    "name": "long hội",
+    "content": "tu trì, tác yển"
+  },
+  {
+    "name": "lục bất thành",
+    "content": "bách sự bất nghi, xuất quân, doanh mưu, cầu hôn"
+  },
+  {
+    "name": "lục xà",
+    "content": "giá thú, kết hôn nhân"
+  },
+  {
+    "name": "ly biệt",
+    "content": "giá thú, xuất hành"
+  },
+  {
+    "name": "ly khoa",
+    "content": "xuất hành, di cư, giá thú, an sàng, nhập học"
+  },
+  {
+    "name": "mộ khố sát",
+    "content": "xuyên tạc, tu doanh"
+  },
+  {
+    "name": "mộ nhật",
+    "content": "giá thú, kết hôn nhân"
+  },
+  {
+    "name": "mộc mã sát",
+    "content": "khởi công, giá mã, phạt mộc, tố lương"
+  },
+  {
+    "name": "nhân cách",
+    "content": "tiến nhân khẩu, giá thú"
+  },
+  {
+    "name": "nhật lưu tài",
+    "content": "lưu tài, xuất tài"
+  },
+  {
+    "name": "nguyên vũ",
+    "content": "táng mai"
+  },
+  {
+    "name": "nguyệt hại",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, khánh tứ, thưởng hạ, yến hội, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, cầu y, liệu bệnh, tu thương khố, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, trí sản thất, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "nguyệt hình",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, chỉnh dung thế đầu, chỉnh thủ túc giáp, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, an đối ngại, bổ viên, tắc huyệt, tu sức viên tường, phá ốc, hoại viên, tài chủng, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "nguyệt hỏa",
+    "content": "khởi tạo, châm cứu, cái ốc, tác táo, tố họa thần tượng"
+  },
+  {
+    "name": "nguyệt hư",
+    "content": "tu thương khố, khai thương khố, xuất hóa tài, vận động, chinh hành, thành thân lễ"
+  },
+  {
+    "name": "nguyệt kị",
+    "content": "bách sự bất nghi, nhập học, thượng quan, phó nhậm, khai thị, lập khoán, giao dịch, di đồ, kết hôn nhân, giá thú, tu tạo, an sàng, động thổ, thụ trụ, thượng lương, phá thổ, khải toản, an táng"
+  },
+  {
+    "name": "nguyệt kiến",
+    "content": "tu tạo thổ công, kết thân lễ"
+  },
+  {
+    "name": "nguyệt kiến chuyển sát",
+    "content": "khởi thủ tu tác, động thổ"
+  },
+  {
+    "name": "nguyệt phá",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "nguyệt sát",
+    "content": "khai thương khố, xuất tài vật, kết hôn nhân, xuất hành, đình tân khách, hưng xuyên quật, doanh chủng thực, nạp quần súc"
+  },
+  {
+    "name": "nguyệt yếm",
+    "content": "giá thú, xuất hành, tạo tửu thố"
+  },
+  {
+    "name": "ngũ bất ngộ",
+    "content": "xuất hành, cầu tài, thu bộ, bái yết"
+  },
+  {
+    "name": "ngũ bất quy",
+    "content": "ứng thí, phó cử, cầu tài, xuất hành"
+  },
+  {
+    "name": "ngũ hư",
+    "content": "tu thương khố, khai thương khố, doanh chủng thời, xuất hóa tài, thi trái phụ, xuất hành, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "ngũ ly",
+    "content": "khánh tứ, thưởng hạ, yến hội, hội thân hữu, xuất hành, giá thú, kết hôn nhân, nạp thái, vấn danh, tác giao quan, lập khế khoán, lập khoán, giao dịch"
+  },
+  {
+    "name": "ngũ mộ",
+    "content": "quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, doanh kiến cung thất, tu cung thất, thiện thành quách, hưng tạo, động thổ, thụ trụ, thượng lương, khai thị, lập khoán, giao dịch, tu trí sản thất, tài chủng, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "ngũ quỷ",
+    "content": "xuất hành"
+  },
+  {
+    "name": "ngục nhật",
+    "content": "thượng quan, xuất hành, di cư, từ tụng"
+  },
+  {
+    "name": "ôn nhập",
+    "content": "di đồ, nhập trạch, xuất hỏa, mục dưỡng, nạp súc, tạo súc lan"
+  },
+  {
+    "name": "ôn xuất",
+    "content": "di đồ, nhập trạch, xuất hỏa, mục dưỡng, nạp súc, tạo súc lan"
+  },
+  {
+    "name": "phá bại tinh",
+    "content": "tạo tác"
+  },
+  {
+    "name": "phản chi",
+    "content": "thượng sách, tiến biểu chương, trần từ tụng"
+  },
+  {
+    "name": "phản kích",
+    "content": "thượng quan, xuất hành, từ tụng, vấn bệnh, hành thuyền"
+  },
+  {
+    "name": "phân hài",
+    "content": "xuất hành, nhập trạch, di cư, vấn bệnh, tế tự"
+  },
+  {
+    "name": "phạt nhật",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư"
+  },
+  {
+    "name": "phi liêm",
+    "content": "thu dưỡng lục súc"
+  },
+  {
+    "name": "phi ma sát",
+    "content": "giá thú, di cư, nhập trạch"
+  },
+  {
+    "name": "phủ đầu sát",
+    "content": "phạt mộc, khởi tạo, khởi công, giá mã"
+  },
+  {
+    "name": "phủ sát",
+    "content": "phạt mộc, giá mã, tố lương, hợp thọ mộc"
+  },
+  {
+    "name": "phục đoạn",
+    "content": "kết hôn nhân, giá thú"
+  },
+  {
+    "name": "phục nhật",
+    "content": "kị hung sự"
+  },
+  {
+    "name": "phục thi",
+    "content": "an sàng, liệu bệnh, viễn hành, nhập sơn, xuất quân"
+  },
+  {
+    "name": "phục tội",
+    "content": "thượng quan, luận tụng"
+  },
+  {
+    "name": "phục tang",
+    "content": "kết hôn nhân, táng mai"
+  },
+  {
+    "name": "quả tú",
+    "content": "giá thú"
+  },
+  {
+    "name": "quan phù",
+    "content": "bái quan, thị sự, tiến biểu chương, trần từ tụng"
+  },
+  {
+    "name": "quy kị",
+    "content": "di đồ, nhập trạch, xuất hỏa, giá thú, thú phụ, bàn di, di cư, viễn hành, viễn hồi, nhập trạch, quy gia, quy ninh"
+  },
+  {
+    "name": "quỷ cách",
+    "content": "tế tự, kì phúc"
+  },
+  {
+    "name": "quỷ khốc",
+    "content": "thành phục, trừ phụ"
+  },
+  {
+    "name": "sát chủ",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "sát sư nhật",
+    "content": "địa sư trạch sư đáo hiện tràng"
+  },
+  {
+    "name": "sơn cách",
+    "content": "xuất hành, bộ liệp, nhập sơn, phạt mộc"
+  },
+  {
+    "name": "sơn ngân",
+    "content": "nhập sơn, phạt mộc"
+  },
+  {
+    "name": "tai sát",
+    "content": "giá thú, hội họp thân quyến, lập gia đình, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, cầu y, liệu bệnh"
+  },
+  {
+    "name": "tài ly",
+    "content": "khai thị, giao dịch, nạp tài, cầu tài, lập khoán, xuất tài, khai điếm tứ, xuất hành"
+  },
+  {
+    "name": "tam bất phản",
+    "content": "thượng quan, phó nhậm, xuất hành, trần binh, ứng thí, phó cử, cầu tài"
+  },
+  {
+    "name": "tam nương",
+    "content": "tác sự cầu mưu, kết hôn nhân, giá thú, khởi tạo, tu tạo, viễn du, xuất hành, thượng quan, phó nhậm"
+  },
+  {
+    "name": "tam tang",
+    "content": "an táng, tu phần, phá thổ, khải toản, nhập liễm, di cữu, thành trừ phục, khai sanh phần, hợp thọ mộc"
+  },
+  {
+    "name": "thám bệnh",
+    "content": "thăm người bệnh"
+  },
+  {
+    "name": "thân ngâm",
+    "content": "giá thú"
+  },
+  {
+    "name": "thần cách",
+    "content": "kì phúc, tế tự"
+  },
+  {
+    "name": "thần hiệu",
+    "content": "kì phúc, trai tiếu, cầu y, liệu bệnh"
+  },
+  {
+    "name": "thập ác đại bại",
+    "content": "vô lộc, bách sự bất nghi"
+  },
+  {
+    "name": "thất điểu",
+    "content": "giá thú, kết hôn nhân"
+  },
+  {
+    "name": "thiên ất tuyệt khí",
+    "content": "thượng quan, phó nhậm, cầu tự, tiến nhân khẩu, tài chủng, thực thụ"
+  },
+  {
+    "name": "thiên binh",
+    "content": "thượng lương, hợp tích, cái ốc, nhập liễm"
+  },
+  {
+    "name": "thiên bồng",
+    "content": "giá thú, khởi tạo, an táng, di cư, từ tụng"
+  },
+  {
+    "name": "thiên cách",
+    "content": "xuất hành, cầu tài, cầu quan"
+  },
+  {
+    "name": "thiên cẩu",
+    "content": "tế tự, giá thú, sanh sản"
+  },
+  {
+    "name": "thiên chuyển địa chuyển",
+    "content": "khởi thủ tu tác, động thổ"
+  },
+  {
+    "name": "thiên cùng",
+    "content": "khai nghiệp"
+  },
+  {
+    "name": "thiên cương",
+    "content": "giá thú, tế tự"
+  },
+  {
+    "name": "thiên địa chánh chuyển",
+    "content": "khởi tạo, tu doanh, động thổ, cơ địa, khai trì, xuyên tỉnh"
+  },
+  {
+    "name": "thiên địa chuyển sát",
+    "content": "động thổ, tu tác xí sở, khai tạc trì đường, an trí sản thất"
+  },
+  {
+    "name": "thiên địa hoang vu",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "thiên địa hung bại",
+    "content": "thượng quan, xuất hành, khai thị, giao dịch, nhập trạch"
+  },
+  {
+    "name": "thiên địa tranh hùng",
+    "content": "giá thú, xuất hành, kinh thương, tạo thuyền, hành thuyền, xuất quân, an doanh"
+  },
+  {
+    "name": "thiên hỏa",
+    "content": "tu tạo, khởi tạo, tu phương, cái ốc, hợp tích, chủng thực, thượng lương, an môn, tác táo, an táo, nhập trạch, xuất hỏa, tài y, xá vũ"
+  },
+  {
+    "name": "thiên hình",
+    "content": "từ tụng, giá thú, di cư, an táng, thượng quan, xuất hành, lập khế mãi mại, bách sự bất nghi"
+  },
+  {
+    "name": "thiên hùng",
+    "content": "giá thú"
+  },
+  {
+    "name": "thiên hưu phế",
+    "content": "thượng quan, nhập học, ứng thí, phó cử, điêu khắc, tác nhiễm, khai trì đường"
+  },
+  {
+    "name": "thiên lại",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, thi ân phong bái, chiêu hiền, cử chánh trực, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhâm, lâm chánh thân dân, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, thụ trụ, thượng lương, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, tài chủng, mục dưỡng, nạp súc"
+  },
+  {
+    "name": "thiên lao",
+    "content": "khởi tạo, nhập trạch, di cư, xuất hành, giá thú, an táng, từ tụng"
+  },
+  {
+    "name": "thiên ngục",
+    "content": "hiến phong chương, hưng từ tụng, phó nhậm, chinh thảo"
+  },
+  {
+    "name": "thiên ôn",
+    "content": "tu tạo, nhập trạch, quy hỏa, lục súc, mục dưỡng, trị bệnh"
+  },
+  {
+    "name": "thiên phiên địa phúc",
+    "content": "hành thuyền, tạo thuyền, tu thuyền, tạo kiều, tu kiều"
+  },
+  {
+    "name": "thiên quả",
+    "content": "giá thú"
+  },
+  {
+    "name": "thiên tặc",
+    "content": "khởi tạo, động thổ, thụ tạo, thượng quan, nhập trạch, an táng, giao dịch, khai thương khố, khai thị, hưng tu, di cư, hành thuyền, giá thú, hành hạnh, khiển sử, tu thương khố, xuất tài, xuất hóa tài, táng mai"
+  },
+  {
+    "name": "thiên thượng đkv",
+    "content": "xuất hành, kinh thương, xuất tài"
+  },
+  {
+    "name": "thổ công",
+    "content": "động thổ, tu trạch, tu phần, phá thổ, tu tạo thương khố, tu trúc đê phòng, tu sức viên tường tu trí sản thất, khai cừ tỉnh, tài chủng"
+  },
+  {
+    "name": "thổ cấm",
+    "content": "an táng"
+  },
+  {
+    "name": "thổ kị",
+    "content": "an táng"
+  },
+  {
+    "name": "thổ ngân",
+    "content": "động thổ"
+  },
+  {
+    "name": "thổ ôn",
+    "content": "động thổ, xuyên tỉnh"
+  },
+  {
+    "name": "thổ phù",
+    "content": "doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo, động thổ, tu thương khố, tu trí sản thất, khai cừ, xuyên tỉnh, an đối ngại, bổ viên, tu sức viên tường, bình trì đạo đồ, phá ốc, hoại viên, tài chủng, phá thổ"
+  },
+  {
+    "name": "thổ phủ",
+    "content": "doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, tu tạo, động thổ, phá thổ, tu thương khố, tu trí sản thất, khai cừ, xuyên tỉnh, phá ốc hoại viên, phạt mộc, tài chủng"
+  },
+  {
+    "name": "thụ tử",
+    "content": "bách sự bất nghi, thượng quan, khởi tạo, giá thú, xuất nhập"
+  },
+  {
+    "name": "thủy cách",
+    "content": "khai đường, bộ ngư, xuyên tỉnh, hành thuyền, chủng cốc, tài mộc"
+  },
+  {
+    "name": "thủy ngân",
+    "content": "tạo tửu, hợp tương"
+  },
+  {
+    "name": "thượng sóc",
+    "content": "thượng quan, xuất hành, giá thú, nhập trạch, hội khách, tác nhạc, ngư liệp, hội thân hữu, sản thất, kì phúc, thiết tiếu"
+  },
+  {
+    "name": "tiểu hao",
+    "content": "kinh doanh, chủng thì, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, xuất hành, khai thương khố, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "tiểu không vong",
+    "content": "xuất hành, kinh thương, cầu tài, xuất tài, nghi tác thọ mộc"
+  },
+  {
+    "name": "tiểu thời",
+    "content": "kết hôn nhân, khai thương khố, xuất hóa tài"
+  },
+  {
+    "name": "tội chí",
+    "content": "khởi tạo, di cư, kết hôn nhân, an táng, từ tụng, thượng quan, tiến biểu chương"
+  },
+  {
+    "name": "tội hình",
+    "content": "thượng quan, kiến quý, tham yết, từ tụng, xuất hành"
+  },
+  {
+    "name": "tổn sư nhật",
+    "content": "địa sư trạch sư đáo hiện tràng"
+  },
+  {
+    "name": "trạch không",
+    "content": "di trạch, nhập trạch, quy hỏa"
+  },
+  {
+    "name": "trí tử",
+    "content": "thượng quan, lâm chánh, thụ sự, cầu y, liệu bệnh"
+  },
+  {
+    "name": "trùng nhật",
+    "content": "phá thổ, tang sự, mai táng, an táng, khải toản, hung sự"
+  },
+  {
+    "name": "trùng phục",
+    "content": "phá thổ, an táng, khải toản, hung sự"
+  },
+  {
+    "name": "trùng tang",
+    "content": "tang sự, mai táng, an táng, thành phục, trừ phục, tu phần, phá thổ, khải toản, nhập liễm, di cữu"
+  },
+  {
+    "name": "trường tinh",
+    "content": "tài y, tiến nhân khẩu, kinh lạc, khai thị, giao dịch, nạp tài, nạp súc"
+  },
+  {
+    "name": "tứ bất tường",
+    "content": "thượng quan, phó nhậm, lâm chánh thân dân, nhập trạch, giá thú, xuất hành"
+  },
+  {
+    "name": "tứ cùng",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, kết hôn nhân, nạp thái, vấn danh, giá thú, an táng, tiến nhân khẩu, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, nhập trạch, phân cư, an môn"
+  },
+  {
+    "name": "tứ đại kị",
+    "content": "giá thú, thượng lương, an táng, di cư, khai trì"
+  },
+  {
+    "name": "tứ hao",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, hội thân nhân, khai trương, xuất tài, tạo thương khố, tu thương khố, khai thương khố, khai thị, lập khoán, giao dịch, nạp tài, xuất hóa tài, xuất hành, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "tứ hư",
+    "content": "tu trì, tác yển"
+  },
+  {
+    "name": "tứ hư bại",
+    "content": "khai thương khố, phân cư, nhập trạch"
+  },
+  {
+    "name": "tứ kị",
+    "content": "an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, kết hôn nhân, nạp thái, vấn danh, giá thú, an táng"
+  },
+  {
+    "name": "tứ kích",
+    "content": "viễn hành, khai trì, khai tỉnh"
+  },
+  {
+    "name": "tứ ly",
+    "content": "cầu tự, thượng quan, viễn hành, xuất hành, nhập học, hội thân hữu, hòa hợp sự, giá thú, đính hôn, đính minh, an sàng, lục lễ, nhập trạch, khai thị, thụ tạo, tác táo, cầu y, liệu bệnh, mục dưỡng, nạp súc"
+  },
+  {
+    "name": "tứ phế",
+    "content": "kì phúc, cầu tự, thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, thi ân phong bái, chiêu hiền, cử chánh trực, tuyên bố chánh sự, khánh tứ, thưởng hạ, yến hội, quan đới, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, tạo xá, nghênh thân, xuất hành, kết hôn nhân, nạp thái, vấn danh, giá thú, tiến nhân khẩu, bàn di, an sàng, giải trừ, cầu y, liệu bệnh, tài chế, doanh kiến cung thất, tu cung thất, thiện thành quách, trúc đê phòng, hưng tạo động thổ, thụ trụ, thượng lương, tu thương khố, cổ chú, kinh lạc, uấn nhưỡng, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, tu trí sản thất, khai cừ, xuyên tỉnh, an đối ngại, bổ viên tắc huyệt, tu sức viên tường, tài chủng, mục dưỡng, nạp súc, phá thổ, an táng, khải toản"
+  },
+  {
+    "name": "tứ phương hao",
+    "content": "khai thị, giao dịch, nạp tài, xuất hành, tạo thương khố"
+  },
+  {
+    "name": "tứ quý bát tọa",
+    "content": "khởi thủ tu tác"
+  },
+  {
+    "name": "tứ thời đại mộ",
+    "content": "giá thú, cầu y, liệu bệnh, xuất hành"
+  },
+  {
+    "name": "tứ tuyệt",
+    "content": "cầu tự, thượng quan, viễn hành, xuất hành, nhập học, hội thân hữu, hòa hợp sự, giá thú, đính hôn, đính minh, an sàng, lục lễ, nhập trạch, khai thị, thụ tạo, tác táo, cầu y, liệu bệnh, mục dưỡng, nạp súc"
+  },
+  {
+    "name": "tử biệt",
+    "content": "thượng quan, phó nhậm, kết hôn nhân, giá thú, an sàng, nhập trạch, xuất hành, di tỉ"
+  },
+  {
+    "name": "tử khí",
+    "content": "khởi tạo, động thổ, di cư, tạo tửu khúc tương thố, an phủ biên cảnh, tuyển tương, huấn binh, xuất sư, giải trừ, cầu y, liệu bệnh, tu trí sản thất, tài chủng"
+  },
+  {
+    "name": "tử thần",
+    "content": "thỉnh y, phục dược, xuất sư, chinh thảo, chủng thực thụ mộc, tiến nhân, nạp súc"
+  },
+  {
+    "name": "tục thế",
+    "content": "châm cứu, xuyên nhĩ khổng, nạp súc, mục dưỡng, tạo súc lan"
+  },
+  {
+    "name": "tuế phá",
+    "content": "bách sự bất nghi"
+  },
+  {
+    "name": "tuế không",
+    "content": "tiến nhân khẩu, tu thương khố, khai thị, lập khoán, giao dịch, nạp tài, khai thương khố, xuất hóa tài, xuất hành, an sàng, tố họa thần tượng, tu lục súc lan"
+  },
+  {
+    "name": "tuyệt yên hỏa",
+    "content": "phân cư, nhập trạch, tác táo, tạo diêu, liệu bệnh, kết hôn nhân, tu tác ốc, an táng, di trạch"
+  },
+  {
+    "name": "ương bại",
+    "content": "xuất quân, phó nhậm, tu thương khố, khai thị, giao dịch, nạp tài"
+  },
+  {
+    "name": "vãng vong",
+    "content": "bái quan, thượng quan, phó nhậm, viễn hành, quy gia, xuất quân, chinh thảo, giá thú, cầu y, liệu bệnh, thượng sách, tiến biểu chương, thượng biểu chương, ban chiếu, chiêu hiền, tuyên chánh sự, hành hạnh, khiển sử, an phủ biên cảnh, tuyển tướng, huấn binh, xuất sư, thượng quan, phó nhậm, lâm chánh thân dân, giá thú, tiến nhân khẩu, bàn di, di cư, cầu y, liệu bệnh, bộ tróc, điền liệp, thủ ngư, khởi tạo, đăng cao"
+  },
+  {
+    "name": "vô kiều",
+    "content": "."
+  },
+  {
+    "name": "vô lộc",
+    "content": "bách sự bất cát"
+  },
+  {
+    "name": "vong doanh",
+    "content": "thượng quan, giá thú, nạp tài súc, xuất hành, khai thương khố"
+  },
+  {
+    "name": "xích khẩu",
+    "content": "hội khách"
+  },
+  {
+    "name": "xích tùng tử",
+    "content": "giá thú, nhập trạch"
+  },
+  {
+    "name": "xúc thủy long",
+    "content": "thủ ngư, hành thuyền, thừa thuyền, độ thủy"
+  },
+  {
+    "name": "yếm đối",
+    "content": "giá thú, thừa thuyền, độ thủy"
+  }
+]

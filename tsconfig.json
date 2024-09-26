@@ -4,7 +4,7 @@
   "compilerOptions": {
     "paths": {
       "@/*": [
-        "/apps/post/CLIENT/*"
+        "/apps/calendar/src/*"
       ]
     }
   }
