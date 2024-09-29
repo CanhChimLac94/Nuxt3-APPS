@@ -6,13 +6,15 @@ const rootDir = `${__dirname}/src`;
 export const nuxtConfig = {
   ssr: false,
   app: {
-    // head: HEAD
+    head: {
+      title: 'Calendar'
+    },
     baseURL: `${
-      process.env.NODE_ENV !== "production" ? "/" : "/sites/video-download"
+      process.env.NODE_ENV !== "production" ? "/" : "/sites/calendar"
     }`,
   },
   public: {
-    apiBase: "/sites/video-download",
+    apiBase: "/sites/calendar",
   },
   buildAssetsDir: "/js/",
   devtools: { enabled: true },

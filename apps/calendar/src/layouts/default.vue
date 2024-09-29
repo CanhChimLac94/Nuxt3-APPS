@@ -18,6 +18,7 @@ onMounted(() => {
   // console.log("currentTheme.value: ", currentTheme.value)
 });
 </script>
+
 <template>
   <v-app>
     <v-navigation-drawer permanent :rail="rail" @click="rail = false">
