@@ -2,7 +2,7 @@
 import { ref, computed } from "vue";
 import { VCalendar } from "vuetify/labs/VCalendar";
 import { PAGES, THEMES, getDatesOfMonth } from "~/const";
-import lib from "~/libs/calendar_main_libs";
+// import lib from "~/libs/lunarCalendar";
 // import { mainStore } from '~/stores/main.store';
 
 const store = mainStore();
@@ -27,7 +27,7 @@ const layLichAm = (d, m, y) => {
   // return lib.AmLichFull(d, m, y);
 };
 const getLunarDayFromated = (day, month, year) => {
-  const date = lib.AmLich(day, month, year);
+  // const date = lib.AmLich(day, month, year);
   return `${date.day}/${date.month}`;
 };
 const getEvents = ({ evt, start, end }) => {
@@ -49,14 +49,14 @@ const backToMain = () => {
 };
 
 const d = new Date();
-let month = d.getMonth();
-
-const datesOfMonth = ref(getDatesOfMonth(month + 1));
+let month = ref(d.getMonth());
+const datesOfMonth = computed(() => getDatesOfMonth(month.value + 1));
 
 const getClassOfDay = (day) => {
   return {
     "last-month": day.isLastMonth,
     event: day.isEvent,
+    active: day.month === d.getMonth() + 1 && d.getDate() === day.date,
   };
 };
 </script>
@@ -67,18 +67,18 @@ const getClassOfDay = (day) => {
   >
     <v-row>
       <v-col class="px-4 d-flex">
-        <v-btn icon @click="console.log" color="#757575">
+        <v-btn icon @click="month--" color="#757575">
           <v-icon>mdi-chevron-left</v-icon>
         </v-btn>
         <v-spacer />
         <div class="d-flex text-center current-month">
           <span
             class="pt-2"
-            v-text="`Thg ${currentMonth}/${currentYear}`"
+            v-text="`${month + 1} - ${d.getFullYear()}`"
           ></span>
         </div>
         <v-spacer />
-        <v-btn icon @click="console.log" color="#757575">
+        <v-btn icon @click="month++" color="#757575">
           <v-icon>mdi-chevron-right</v-icon>
         </v-btn>
       </v-col>
@@ -99,12 +99,10 @@ const getClassOfDay = (day) => {
               </ul>
               <div class="weeks">
                 <div class="week" v-for="w in datesOfMonth">
-                  <span
-                    class="day"
-                    :class="getClassOfDay(day)"
-                    v-for="day in w"
-                    v-text="day.date"
-                  ></span>
+                  <div class="day" :class="getClassOfDay(day)" v-for="day in w">
+                    <p v-text="day.date"></p>
+                    <p v-text="day.date" class="text-right small"></p>
+                  </div>
                 </div>
               </div>
             </div>

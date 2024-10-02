@@ -9,7 +9,7 @@
 // Kị: chư sự bất nghi, tạo táng, giá thú đại hung
 // Kị khởi tạo,  thượng quan, viễn hành, xuất hành, giá thú, hòa hợp sự
 import constan from './data';
-import amLich from "./amLich";
+import amLich from "./lunarUnit";
 import canChi from "./canChi";
 
 const {

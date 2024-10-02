@@ -1,6 +1,6 @@
 // Nạp Âm Ngũ Hành (tương sinh, khắc, đồng ...)
 import constan from './data';
-import amLich from './amLich';
+import amLich from './lunarUnit';
 
 const {
   NAP_AM_5_HANH, GIAI_NHIA_NAP_AM_5_HANH

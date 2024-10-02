@@ -34,9 +34,9 @@ function Page(component) {
 // export const Test_page = new Page(import('~/components/page'));
 
 export const PAGES = {
-  MAIN: new Page(import("~/components/main.vue")),
+  DETAIL2: new Page(import("~/components/main.vue")),
+  MAIN: new Page(import("~/components/detail2.vue")),
   // DETAIL: new Page(import('~/components/detail.vue')),
-  // DETAIL2: new Page(import('~/components/detail2.vue')),
 };
 
 // import theme01 from `~/assets/images/anhlich_001.jpg`;

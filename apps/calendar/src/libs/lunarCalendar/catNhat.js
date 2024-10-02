@@ -10,7 +10,7 @@
 // Lập xuân tiết đáo kinh trập tiết giá nhất đoạn thời gian nội.
 //
 import constan from './data';
-import amLich from "./amLich";
+import amLich from "./lunarUnit";
 import canChi from './canChi';
 
 const {

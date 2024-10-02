@@ -59,10 +59,14 @@ $head-text-color: #141414;
       opacity: 0.3;
     }
     .day {
-      padding: 10px;
+      padding: 0.125rem;
+      flex: 1 1 0;
+      text-align: center;
+      border: 1px solid #efefef;
       &.active {
         background: #83e4f5;
-        border-radius: 50%;
+        border-radius: 1.5rem;
+        color: #efefef;
       }
       &:not(.last-month):hover {
         cursor: pointer;
