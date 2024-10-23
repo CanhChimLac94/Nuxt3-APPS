@@ -1,20 +1,18 @@
-import { createStore } from '~/stores';
-import { PAGES, THEMES } from '~/const';
+import { createStore } from "~/stores";
+import { PAGES, THEMES } from "~/const";
 
 const now = new Date();
 
 export const mainStore = createStore({
-  id: 'mainStore',
+  id: "mainStore",
   state: () => ({
     currentPage: PAGES.MAIN,
-    currentTheme: THEMES['01'],
+    currentTheme: THEMES["01"],
     currentMonth: now.getMonth() + 1,
     currentYear: now.getFullYear(),
     selectedDay: now.getDate(),
   }),
-  actions: {
-
-  },
+  actions: {},
   getters: {
     // menu: state => state.app['menu']
   },

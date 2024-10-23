@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed } from "vue";
 import { VCalendar } from "vuetify/labs/VCalendar";
-import { PAGES, THEMES, getDatesOfMonth } from "~/const";
+import { PAGES, getDatesOfMonth } from "~/const";
 // import lib from "~/libs/lunarCalendar";
 // import { mainStore } from '~/stores/main.store';
 

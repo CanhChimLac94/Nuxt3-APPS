@@ -42,16 +42,13 @@ export const PAGES = {
 // import theme01 from `~/assets/images/anhlich_001.jpg`;
 
 export const THEMES = {
-  "01": await import(`~/assets/images/anhlich_001.jpg`).then(
-    (response) => response.default
-  ),
-  // "01": import.meta.glob(`~/assets/images/anhlich_001.jpg`),
+  "01": "theme-01",
 };
 
 export function getDatesOfMonth(month, year) {
   const date = new Date();
-  year ||= date.getFullYear();
-  month ||= date.getMonth();
+  year ?? date.getFullYear();
+  month ?? date.getMonth();
   const startDayOfMonth = new Date(`${year}/${month}/01`);
   const endDayOfMonth = new Date(`${year}/${month + 1}/0`);
   const dates = [];
