@@ -1,6 +1,6 @@
 import $ from 'axios'
 
-const DOMAIN = 'https://trandung.ddnsfree.com/media'
+const DOMAIN = 'http://trandung.ddnsfree.com/media'
 
 function downloadFile(url, fileName) {
   // const header = { mode: "no-cors", referrerPolicy: "no-referrer" };
