@@ -21,7 +21,7 @@
 </template>
 <script setup>
 import { reactive, computed } from "vue";
-import { toSvg, toBlob } from "html-to-image";
+// import { toSvg, toBlob } from "html-to-image";
 
 function downloadPdf() {
   const html2pdf = window.html2pdf || null;
@@ -49,13 +49,13 @@ const print = async () => {
   PrintElem(img);
 };
 
-const getPrintContent = async () => {
-  const img = new Image();
-  img.src = await toSvg(document.getElementById("containerCV")).then(
-    (dataUrl) => dataUrl
-  );
-  return img;
-};
+// const getPrintContent = async () => {
+//   const img = new Image();
+//   img.src = await toSvg(document.getElementById("containerCV")).then(
+//     (dataUrl) => dataUrl
+//   );
+//   return img;
+// };
 
 function PrintElem(image) {
   const mywindow = window.open("", "PRINT", "height=600,width=800");
