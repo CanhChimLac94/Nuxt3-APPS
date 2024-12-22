@@ -31,12 +31,13 @@ export class UserService extends MongoService <any, User>{
   }
 
   async getUserByName(userName): Promise<User> {
-    return this.userModel.findOne({
-      $or: [
-        { userName: userName },
-        { email: userName }
-      ]
-    }, "", null).lean();
+    return null;
+    // return this.userModel.findOne({
+    //   $or: [
+    //     { userName: userName },
+    //     { email: userName }
+    //   ]
+    // }, "", null).lean();
   }
 
   async setDefault() {

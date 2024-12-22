@@ -1,0 +1,164 @@
+#!/usr/bin/env bash
+if [ -f .env ]; then
+  export $(grep -v '^#' .env | xargs | sed -e "s/\r//g")
+fi
+host=$HOST
+app=$DEPLOY_APP
+if [ ! -z "$2" ]
+then 
+  app=$2
+fi
+
+APP_CLIENT_PATH="apps/$app/CLIENT"
+APP_SERVER_PATH="apps/$app/SERVER"
+tempServerPath=".server"
+
+# echo "host: $host; app: $app" && exit
+cd "$(dirname "$0")"
+SCRIPT_DIR="$(pwd)"
+
+windows() { [[ -n "$WINDIR" ]]; }
+
+init() {
+  if [ ! -d "$2/node_modules" ]; then
+    echo "not exesit: $2"
+    cp -v "$1\\package.json" "$2\\package.json"
+    cd "$2" && npm "install" &&
+    cd "$(dirname "$0")"
+  fi
+}
+
+mklink() {
+  #  init "$1" "$2"
+   echo "mklink path: $1 ; $2"
+   if windows; then
+      cmdExcute="mklink /D /J \"$1\" \"$2\""
+      echo "cmdExcute: $cmdExcute"
+      cmd <<< $cmdExcute > /dev/null
+      # cmd <<< "" > /dev/null
+   else
+      echo "ls $2 $1"
+      ln -s "$2" "$1"
+   fi
+   echo 'End make link node_modules.'
+}
+
+init_server() {
+  if [ ! -d "$tempServerPath/node_modules"  ]
+  then
+    echo "begin init server..."
+    mkdir -p -- "$tempServerPath"
+    rm -r "$APP_SERVER_PATH/node_modules"
+    rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
+    cp -v "$APP_SERVER_PATH/package.json" "$tempServerPath/package.json"
+    cd "$tempServerPath" && npm "install" &
+    cd "$(dirname "$0")"
+    # cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
+  fi
+}
+
+run() {
+  "npm" "run" "$1" "--" "-p" "3001"
+  # "npm" "run" "$1" "--" "--config-file" "apps/$app/nuxt.config.js" "-p" "3001"
+}
+
+run_server() {
+  init_server
+  rootNode="apps/$app/SERVER/node_modules"
+  targetNode="$tempServerPath/node_modules"
+  if windows; then
+    rootNode=$(echo "%cd%/$rootNode" | sed -e "s/\//\\\\/g")
+    targetNode=$(echo "%cd%/$targetNode" | sed -e "s/\//\\\\/g")
+  else
+    rootNode="$SCRSCRIPT_DIR/$rootNode"
+    targetNode="$SCRSCRIPT_DIR/$targetNode"
+  fi
+  echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
+  mklink "$rootNode" "$targetNode"
+  cd "$APP_SERVER_PATH" && npm "run" "dev" &
+}
+
+run_dev() {
+  # run_server &
+  # cd "$(dirname "$0")" && run dev
+
+  docker-compose up -d
+}
+
+docker() {
+  "docker" "compose" "up" "-d"
+}
+
+copy() {
+  HOST_PATH="$host/html_post"
+  HOST_CLIENT_PATH="$host/html_post/CLIENT"
+  HOST_SERVER_PATH="$host/html_post/SERVER"
+  APP_PATH="apps/$app"
+  APP_CLIENT_PATH="apps/$app/CLIENT"
+  APP_SERVER_PATH="apps/$app/SERVER"
+
+  # ----------------DEPLOY CLIENT-------------------------
+  CLIENT_SOURCE=".nuxt"
+  rm -r "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
+  rm -r "$HOST_CLIENT_PATH/src/static"
+  mkdir -p -- "$HOST_CLIENT_PATH"
+  mkdir -p -- "$HOST_CLIENT_PATH/src"
+  cp -r  "$CLIENT_SOURCE" "$HOST_CLIENT_PATH/$CLIENT_SOURCE"
+  cp -r  "$APP_CLIENT_PATH/src/static" "$HOST_CLIENT_PATH/src/static"
+  cp -v  "$APP_CLIENT_PATH/nuxt.config.js" "$HOST_CLIENT_PATH/nuxt.config.js"
+  cp -v  "package.json" "$HOST_CLIENT_PATH/package.json"
+
+  # ----------------DEPLOY SERVER-----------------------
+  rm -r "$HOST_SERVER_PATH/src"
+  mkdir -p -- "$HOST_SERVER_PATH"
+  cp -r   "$APP_SERVER_PATH/src" "$HOST_SERVER_PATH/src"
+  cp -v   "$APP_SERVER_PATH/.env" "$HOST_SERVER_PATH/.env"
+  cp -v   "$APP_SERVER_PATH/package.json" "$HOST_SERVER_PATH/package.json"
+
+  # --------------------------------------------------
+  cp -v   "$APP_PATH/start.sh" "$HOST_PATH/start.sh"
+
+}
+
+copy_app() {
+  "./copy.bat" "html_mydev\\apps\\$app"
+}
+
+case $1 in
+  "down")
+    #  "docker" "compose" "down"
+    #  docker compose down
+    echo "abc abc"
+  ;;
+  "up")
+    docker up
+  ;;
+  "init")
+    init_server
+  ;;
+  "build")
+    run build
+  ;;
+  "generate")
+    run generate
+  ;;
+  "publish")
+    run "build" && copy
+  ;;
+  "publish_app")
+    run "generate" && copy_app
+  ;;
+  "copy")
+    copy
+  ;;
+  "copy_app")
+    copy_app
+  ;;
+  "dev")
+    docker-compose up -d
+  ;;
+  "devs"|*)
+    run_dev 
+  ;;
+esac
+exit;

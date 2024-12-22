@@ -42,10 +42,12 @@ export class MongoService<
       .limit(size)
       .skip((page - 1) * size)
       .lean();
-    const datas = rawDatas.map(item => {
+    // console.log("rawDatas: ", rawDatas);
+    const datas = rawDatas.map(rowItem => {
+      const item = rowItem || {};
       return {
         ...item,
-        id: item._id
+        // id: item._id
       };
     });
     const total = await this.model.countDocuments();
@@ -69,7 +71,7 @@ export class MongoService<
   async push(item: CreateDto) {
     if (true === await this.checkExist(item)) {
       return {
-        ...item,
+        ...(item || {}),
         msg: "data has exist",
         status: "fail",
         fail: true,

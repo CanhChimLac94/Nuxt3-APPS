@@ -34,7 +34,7 @@ mklink() {
    if windows; then
       cmdExcute="mklink /D /J \"$1\" \"$2\""
       echo "cmdExcute: $cmdExcute"
-      cmd <<< $cmdExcute > /dev/null
+      "cmd" "<<<" "$cmdExcute" ">" /dev/null
       # cmd <<< "" > /dev/null
    else
       echo "ls $2 $1"
@@ -79,12 +79,21 @@ run_server() {
 }
 
 run_dev() {
-  run_server &
-  cd "$(dirname "$0")" && run dev
+  # run_server &
+  # cd "$(dirname "$0")" && run dev
+  docker-compose up -d
+  # docker-compose up 
 }
 
 docker() {
-  "docker" "compose" "up" "-d"
+  # docker compose up -d
+  docker compose up --build
+  # "docker" "compose" "up" "-d"
+}
+
+logs() {
+  # docker logs -ft $1
+  "docker" "logs" "-ft" "$1"
 }
 
 copy() {
@@ -151,6 +160,12 @@ case $1 in
   ;;
   "copy_app")
     copy_app
+  ;;
+  "logs")
+    logs $2
+  ;;
+  "dev")
+    docker-compose up -d
   ;;
   "devs"|*)
     run_dev 

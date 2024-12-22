@@ -4,6 +4,8 @@ import { Module } from "@nestjs/common";
 
 import { connectString as mongodbConnector } from '@/config/database/mongodb.config';
 
+console.log("------------------mongodbConnector------------------: ", mongodbConnector);
+
 const databaseProviders = [
   {
     provide: 'MONGODB_CONNECTION',

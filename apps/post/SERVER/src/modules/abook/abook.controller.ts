@@ -8,7 +8,7 @@ export class MediaController {
 
   @Get()
   async index(){
-    return 'Wellcome to Book';
+    return 'Wellcome to Book ';
   }
 
   @Get("getLinkVideo")
