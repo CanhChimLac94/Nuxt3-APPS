@@ -20,7 +20,7 @@
   </div>
 </template>
 <script setup>
-import { reactive, computed } from "vue";
+// import { reactive, computed } from "vue";
 // import { toSvg, toBlob } from "html-to-image";
 
 function downloadPdf() {

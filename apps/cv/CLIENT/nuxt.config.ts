@@ -20,13 +20,16 @@ const nuxtConfig = {
     '@plugins': `~/plugins`,
 
   },
-  components: [
-    { path: 'components', prefix: false },
-    // { path: 'components/base', prefix: 'b' },
-    // { path: 'components/base/dropdown', prefix: 'bdd' },
-    // { path: 'components/dropdown', prefix: 'dd' },
-    // { path: 'components/contents', prefix: 'cont' },
-  ],
+  components: {
+    global: true,
+    dirs: [
+      { path: 'components', prefix: false },
+      //   // { path: 'components/base', prefix: 'b' },
+      //   // { path: 'components/base/dropdown', prefix: 'bdd' },
+      //   // { path: 'components/dropdown', prefix: 'dd' },
+      //   // { path: 'components/contents', prefix: 'cont' },
+    ]
+  },
   modules: [
     '@kevinmarrec/nuxt-pwa',
     // async (options, nuxt) => {
@@ -52,7 +55,7 @@ const nuxtConfig = {
         // { rel: 'stylesheet', href: 'https://fonts.gstatic.com', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto&display=swap', crossorigin: "anonymous" },
         { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css', crossorigin: "anonymous" },
-        { rel: 'stylesheet', href: 'https://trandung.ddnsfree.com/cdn/css/bootstrap.min.css', crossorigin: "anonymous" },
+        // { rel: 'stylesheet', href: 'https://trandung.ddnsfree.com/cdn/css/bootstrap.min.css', crossorigin: "anonymous" },
 
         // CSS 
         // { rel: 'stylesheet', href: "assets/css/style.css" },

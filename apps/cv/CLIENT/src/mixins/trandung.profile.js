@@ -1,3 +1,6 @@
+const date = new Date();
+const totalExperience = (date.getFullYear() - 2018);
+
 export const profile = {
   fullName: 'Trần Văn Dũng',
   engName: 'Tran Van Dung',
@@ -10,7 +13,7 @@ export const profile = {
   jobTitle: 'Information technology engineer',
 
   summary: [
-    `Have 6+ years of experience in Software Development`,
+    `Have ${totalExperience}+ years of experience in Software Development`,
     `Have experience in Web Development: PHP, .Net Framework, Nodejs, Vuejs, Laravel`,
     `Have experience to work with analyzing customer requirements, maintenance, monitoring,
 operation, upgrading system`,

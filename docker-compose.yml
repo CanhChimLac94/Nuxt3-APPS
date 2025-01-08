@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  app-cv: 
+    build: .
+    image: nuxt-apps
+    container_name: nuxt-apps
+    volumes:
+      - .:/usr/src/app
+      - ./package.json://usr/src/app/package.json
+    command: ["sh", "-c", "./run.sh dev player"]
+    ports:
+      - "3000:3000"
+      - "80:3000"
+    # depends_on:
+    #   - mysql
+    # links:
+    #   - mysql
+    # networks:
+    #   - app
+# networks:
+#   app:
+#Volumes
+# volumes:
+#   dbdata:
+#     driver: local

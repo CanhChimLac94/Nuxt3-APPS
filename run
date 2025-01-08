@@ -1,4 +1,5 @@
-#!/usr/bin/env bash
+#!/bin/bash
+
 hot="//192.168.1.22/DATA/WWW/htmls/html_cv"
 app=$2
 if [ -z "$2"]
@@ -7,8 +8,19 @@ then
 fi
 
 run() {
+
   echo "DEPLOY_APP=$app" > ".env"
+
+  # # Kiểm tra xem lệnh docker có tồn tại và thực thi được không
+  # command -v docker >/dev/null 2>&1
+  # if [ $? -eq 0 ]; then
+  #   echo "Docker đã được cài đặt."
+  #   docker compose up
+  # else
+  #   echo "Docker chưa được cài đặt."
+  # fi
   npm "run" "$1" "--" "-p" "3001" "--DEPLOY_APP" "$2"
+
 }
 
 copy() {
