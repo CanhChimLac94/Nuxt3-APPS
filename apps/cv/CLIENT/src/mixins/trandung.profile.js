@@ -14,7 +14,7 @@ export const profile = {
 
   summary: [
     `Have ${totalExperience}+ years of experience in Software Development`,
-    `Have experience in Web Development: PHP, .Net Framework, Nodejs, Vuejs, Laravel`,
+    `Have experience in Web Development: PHP, .Net Framework, Nodejs, Vuejs, React, Laravel`,
     `Have experience to work with analyzing customer requirements, maintenance, monitoring,
 operation, upgrading system`,
     `Have experience to communicate with customer to solve technical and business problem`

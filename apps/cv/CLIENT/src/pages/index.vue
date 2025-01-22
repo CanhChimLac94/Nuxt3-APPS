@@ -1,6 +1,5 @@
 <template>
-  <!-- <themeCV1 :infor="infor" /> -->
-  <showCV account="dung" />
+  <showCV />
 </template>
 
 <script setup lang="ts">
