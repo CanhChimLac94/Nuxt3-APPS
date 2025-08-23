@@ -1,6 +1,7 @@
 {
   "name": "nuxt-app",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -11,15 +12,21 @@
   },
   "devDependencies": {
     "@kevinmarrec/nuxt-pwa": "^0.17.0",
-    "@nuxt/devtools": "latest",
-    "@types/node": "^18.17.3",
+    "@nuxt/devtools": "^2.6.3",
+    "@types/node": "^20.19.0",
     "cross-env": "^7.0.3",
     "nuxt": "^3.6.5",
     "sass": "^1.65.1",
     "vite-plugin-vuetify": "^2.0.3",
     "vuetify": "^3.5.9"
   },
+  "overrides": {
+    "vue": "latest"
+  },
   "dependencies": {
-    "@mdi/font": "^7.4.47"
+    "@mdi/font": "^7.4.47",
+    "@pinia/nuxt": "^0.5.2",
+    "axios": "^1.7.7",
+    "pinia": "^2.2.0"
   }
 }
