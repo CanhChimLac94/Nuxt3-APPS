@@ -3,11 +3,11 @@ const totalExperience = (date.getFullYear() - 2018);
 
 export const profile = {
   fullName: 'Trần Văn Dũng',
-  engName: 'Tran Van Dung',
+  engName: 'Leonard Tran',
   birthday: '07/05/1994',
   sex: 'Nam',
   email: 'Trandung.dev@gmail.com',
-  phoneNumber: '(zalo)-0944830994',
+  phoneNumber: '(zalo)-0915185358',
   zalo: '0944830994',
   address: 'Mê Linh, Mê Linh, Hà Nội',
   jobTitle: 'Information technology engineer',
@@ -47,7 +47,27 @@ operation, upgrading system`,
   ],
   experience: [
     {
-      "time": "04/2022 - Present",
+      "time": "08/2024 - Present",
+      "company": 'FPT-Software',
+      "position": 'Software Engineer - Tech Leader',
+      "description": [
+        `Participated in the development and implementation of projects for clients from countries such as South Korea and Japan.`,
+        `Assumed the role of Technical Team Leader, ensuring the quality and progress of work, and regularly reporting project status to higher-level management.`,
+        `Always ready to guide and support team members and other project teams in a timely manner.`,
+        `Used libraries such as VueJS/React/Angular to design the project’s source code architecture for other members to continue development.`,
+        `Maintained system features and implemented proposed improvements, delivering feature updates as per client requirements.`,
+        `Handled new modules related to Backend (NestJS, Java Spring Boot) upon client request.`,
+        `Monitored project progress and product quality, promptly identifying risks and proposing appropriate solutions.`,
+        `Tracked, identified, and fixed system bugs in a timely manner.`,
+        `Researched and applied open-source frontend libraries to meet client requirements.`,
+        `Participated in mentoring and skill development training for other team members.`,
+        `Attended AI, language, and tech stack courses organized by the company.`,
+        `Conducted research on solutions to meet client needs, such as building a whiteboard using Excalidraw.`,
+        `Supported interviews to evaluate and select suitable candidates for project teams.`,
+      ],
+    },
+    {
+      "time": "04/2022 - 08/2024",
       "company": 'CMC-Global',
       "position": 'Software Engineer',
       "description": [
@@ -157,8 +177,14 @@ operation, upgrading system`,
     "Traveling",
   ],
   certificates: [
+    `/assets/images/Bang-tot-nghiep-tran-dung.jpg`,
     `/assets/images/TranVanDungPMPcertificate.JPG`,
-    `/assets/images/Bang-tot-nghiep-tran-dung.jpg`
+    `/assets/images/UseGenerativeAIasYourThoughtPartner-Coursera-O7MD1IKFXGUZ.png`,
+    `/assets/images/Coursera-Project Management Capstone-PLGTJAX0S6DQ.png`,
+    `/assets/images/Coursera-Java-SpringMVC 7IMHMS38OKBT.png`,
+    `/assets/images/Coursera-API-Testing-Automation-XN0OY1BPDC4Q.png`,
+    `/assets/images/Coursera-Avanced-React_DHEBAPOD29NR.png`,
+    `/assets/images/Udemy-Spring boot 3.png`,
   ],
   personalProjects: {
     "Tin tức (Expressjs, Nuxtjs)": 'http://nhipsong.ddnsfree.com',

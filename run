@@ -1,6 +1,6 @@
 #!/bin/bash
 
-hot="//192.168.1.22/DATA/WWW/htmls/html_cv"
+hot="//192.168.1.22/tmp_dev/www/htmls/html_cv"
 app=$2
 if [ -z "$2"]
 then 
