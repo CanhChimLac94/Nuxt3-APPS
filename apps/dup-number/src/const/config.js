@@ -1,4 +1,4 @@
-export const APP_NAME = 'Video Download';
+export const APP_NAME = 'Duplicated Number';
 
 
 export const HEAD = {
