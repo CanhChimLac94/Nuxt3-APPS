@@ -1,6 +1,6 @@
 <template>
   <v-app>
-    <v-navigation-drawer permanent :rail="rail" @click="rail = false">
+    <v-navigation-drawer permanent :rail="rail" @click="rail = false" v-if="false">
       <v-list-item prepend-avatar="#" title="App Name" nav>
         <template v-slot:append>
           <v-btn icon="mdi-chevron-left" variant="text" @click.stop="rail = !rail"></v-btn>
