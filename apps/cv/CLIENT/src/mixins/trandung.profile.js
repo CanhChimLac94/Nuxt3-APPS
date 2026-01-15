@@ -197,7 +197,7 @@ operation, upgrading system`,
     `/assets/images/SKAX Tool_Certificate Of Recognition.png`,
   ],
   personalProjects: {
-    "Tin tức (Expressjs, Nuxtjs)": 'http://nhipsong.ddnsfree.com',
+    // "Tin tức (Expressjs, Nuxtjs)": 'http://nhipsong.ddnsfree.com',
     "Curriculum Vitae (Vue3-Nuxtjs)": 'http://trandung.ddnsfree.com:3002',
   },
   avatar: `/assets/images/tranVanDung-avarta.jpg`

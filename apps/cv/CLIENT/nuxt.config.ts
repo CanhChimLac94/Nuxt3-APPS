@@ -6,7 +6,11 @@ const rootDir = `${__dirname}/src`;
 const nuxtConfig = {
   devtools: { enabled: true },
   target: "server",
+  // target: "static",
   srcDir: rootDir,
+  dir: {
+    public: `${rootDir}/public` // This path is relative to the srcDir
+  },
   alias: {
     "~": ``,
     "@": `${rootDir}`,
