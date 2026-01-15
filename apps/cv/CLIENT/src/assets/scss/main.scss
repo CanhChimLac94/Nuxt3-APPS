@@ -28,19 +28,37 @@ html {
   .p-1 {
     padding: 0.5rem;
   }
+
   .p-2 {
     padding: 0.75rem;
   }
+
   .p-3 {
     padding: 1rem;
   }
-  .justify-content-end {
-    justify-content: end; 
+
+  .d-flex {
+    display: flex !important;
   }
-  .btn{
+
+  .justify-content-center {
+    justify-content: center;
+  }
+
+  .justify-content-end {
+    justify-content: end;
+  }
+
+  .btn {
     border: none;
     box-shadow: none;
     border-radius: .5rem;
     padding: .5rem 1rem;
   }
+
+  .w-100 {
+    width: 100% !important;
+  }
+
+
 }
