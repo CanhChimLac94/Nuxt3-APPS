@@ -4,12 +4,12 @@ const totalExperience = (date.getFullYear() - 2018);
 export const profile = {
   fullName: 'Trần Văn Dũng',
   engName: 'Leonard Tran',
-  birthday: '07/05/1994',
-  sex: 'Nam',
-  email: 'Trandung.dev@gmail.com',
-  phoneNumber: '(Lotus)-0915185358',
+  birthday: '1994-05-07',
+  sex: 'Male',
+  email: '(Teams)-Trandung.dev@gmail.com',
+  phoneNumber: '(Lotus)-<a href="tel:+84915185358">0915185358</a>',
   zalo: '0944830994',
-  address: 'Mê Linh, Mê Linh, Hà Nội',
+  address: '<a href="https://maps.google.com/?q=Xã Mê Linh, TP.Hà Nội, VN" target="_blank"> Xã Mê Linh, TP.Hà Nội, VN</a>',
   jobTitle: 'Information technology engineer',
 
   summary: [
