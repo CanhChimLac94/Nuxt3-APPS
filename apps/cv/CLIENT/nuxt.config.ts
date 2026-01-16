@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 
-const appName = process.env.DEPLOY_APP;
+const appName = 'Profile'; // process.env.DEPLOY_APP;
 const rootDir = `${__dirname}/src`;
 
 const nuxtConfig = {
