@@ -1,7 +1,7 @@
 :root {
-  --change-color: #D06936;
-  --main-color: #D06936;
-  --start-color: #f4b190;
+  --change-color: #333;
+  --main-color: #333;
+  --start-color: #333;
 }
 
 body {
@@ -95,6 +95,7 @@ body {
     z-index: 10;
     left: -42px;
     top: 45%;
+    display: none;
   }
 
   .line-bottom {
@@ -218,6 +219,11 @@ body {
     text-align: center;
     line-height: 22px;
     top: 0;
+    // display: none;
+  }
+
+  .fas {
+    display: none;
   }
 }
 
@@ -250,6 +256,7 @@ body {
     z-index: 9;
     border-left: .1rem solid var(--main-color);
     // width: 100%;
+    display: none;
   }
 
   h3 {
@@ -339,4 +346,92 @@ body {
     margin: auto;
     float: unset;
   }
+}
+
+// ============================================================
+// PDF Export: Tránh bị cắt nội dung giữa trang
+// ============================================================
+
+// Giữ nguyên khối header thông tin cá nhân
+.cvp-top {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Mỗi nhóm box-parent (section lớn) tránh bị cắt ở phần header
+.cvp-box-parent {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Khối nội dung bên trong section
+.box-content {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Từng mục kỹ năng (cv-skills) không bị cắt
+.cv-skills {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Từng hàng skill/partition
+.partitions {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Từng chứng chỉ không bị cắt ảnh
+.certificate-contain {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+// Nhóm Language + Office
+.languases-and-office {
+  page-break-inside: avoid;
+  break-inside: avoid;
+
+  .box-content {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+// Nhóm Skills + Hobby
+.skills-and-hobby {
+  page-break-inside: avoid;
+  break-inside: avoid;
+
+  .box-content {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+// Đảm bảo h3/h4 tiêu đề section không bị tách khỏi nội dung theo sau
+.cvp-mid h3,
+.cvp-mid h4,
+.cv-profile-title_cv {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+// Class helper dùng trong JS để avoid break
+.pdf-avoid-break {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+// Class helper để force page-break trước element
+.pdf-page-break-before {
+  page-break-before: always !important;
+  break-before: page !important;
+}
+
+// Class helper để force page-break sau element
+.pdf-page-break-after {
+  page-break-after: always !important;
+  break-after: page !important;
 }

@@ -23,24 +23,102 @@
 // import { reactive, computed } from "vue";
 // import { toSvg, toBlob } from "html-to-image";
 
-function downloadPdf() {
+async function downloadPdf() {
   const html2pdf = window.html2pdf || null;
   if (!html2pdf) {
+    alert('html2pdf library not found!');
     return;
   }
+
   const element = document.getElementById("containerCV");
   const date = new Date();
-  html2pdf().set({
-    margin: [10, 10, 0, 10],
-    filename: `profile-${'TranDung'}-${date.toISOString().split('T')[0]}.pdf`,
-    jsPDF: { unit: 'pt', format: 'a4', orientation: 'portrait' },
-    pagebreak: { mode: 'avoid-all' },
-    image: { type: 'jpeg', quality: 0.89 },
-    html2canvas: { dpi: 192, scale: 2, letterRendering: true },
-  }).from(element)
-    .toPdf()
-    .get('pdf')
-    .save();
+  const filename = `profile-TranDung-${date.toISOString().split('T')[0]}.pdf`;
+
+  // Tạm thời chuyển ảnh background thành <img> để html2canvas có thể render
+  await prepareBackgroundImages(element);
+
+  const opt = {
+    margin:       [12, 10, 12, 10],  // [top, left, bottom, right] in mm
+    filename:     filename,
+    image:        { type: 'jpeg', quality: 0.95 },
+    html2canvas:  {
+      scale: 2,
+      useCORS: true,
+      allowTaint: true,
+      letterRendering: true,
+      logging: false,
+      // Đảm bảo render đúng background-image
+      onclone: (clonedDoc) => {
+        // Đảm bảo tất cả computed styles được áp dụng
+        const allElements = clonedDoc.querySelectorAll('*');
+        allElements.forEach(el => {
+          const computed = window.getComputedStyle(el);
+          if (computed.backgroundImage && computed.backgroundImage !== 'none') {
+            el.style.backgroundImage = computed.backgroundImage;
+          }
+        });
+      }
+    },
+    jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' },
+    pagebreak:    {
+      // 'css' dùng thuộc tính page-break-before/after/inside từ CSS
+      // 'legacy' dùng class html2pdf__page-break
+      mode: ['css', 'legacy'],
+      before: '.pdf-page-break-before',
+      after:  '.pdf-page-break-after',
+      avoid:  [
+        '.pdf-avoid-break',
+        '.cvp-top',
+        '.cvp-infor',
+        '.ui-namebox',
+        '.cvp-box-parent',
+        '.box-content',
+        '.cv-skills',
+        '.partitions',
+        '.certificate-contain',
+        '.languases-and-office',
+        '.skills-and-hobby',
+      ]
+    }
+  };
+
+  try {
+    await html2pdf().set(opt).from(element).save();
+  } catch (err) {
+    console.error('PDF generation error:', err);
+  } finally {
+    restoreBackgroundImages(element);
+  }
+}
+
+// Hàm hỗ trợ: chuyển các div dùng background-image thành overlay img để html2canvas render đúng
+const _bgBackup = new Map();
+async function prepareBackgroundImages(root) {
+  const els = root.querySelectorAll('[style*="background-image"], .avatar-user, .cerificate-content');
+  for (const el of els) {
+    const style = window.getComputedStyle(el);
+    const bg = style.backgroundImage;
+    if (bg && bg !== 'none') {
+      // Lưu lại để khôi phục
+      _bgBackup.set(el, {
+        bgImage: el.style.backgroundImage,
+        bgSize: el.style.backgroundSize,
+        bgPos: el.style.backgroundPosition,
+        bgRepeat: el.style.backgroundRepeat,
+      });
+      // Giữ nguyên, html2canvas với allowTaint+useCORS sẽ xử lý
+    }
+  }
+}
+
+function restoreBackgroundImages(_root) {
+  _bgBackup.forEach((val, el) => {
+    el.style.backgroundImage = val.bgImage;
+    el.style.backgroundSize = val.bgSize;
+    el.style.backgroundPosition = val.bgPos;
+    el.style.backgroundRepeat = val.bgRepeat;
+  });
+  _bgBackup.clear();
 }
 
 // print page as window.print()

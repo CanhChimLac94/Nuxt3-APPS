@@ -63,6 +63,13 @@ docker() {
   "docker" "compose" "up" "-d"
 }
 
+push() {
+  git add .
+  time=$(date +"%Y-%m-%d %H:%M:%S")
+  git commit -m "$1 $time"
+  git push
+}
+
 case $1 in
   "down")
     #  "docker" "compose" "down"
@@ -115,7 +122,7 @@ case $1 in
     docker $app
     exit
   ;;
-  "$app"|*)
+  "$app")
     # cd ./apps/news/SERVER && npm "run" "dev" &
     run dev $app
     # run generate $1
@@ -124,7 +131,7 @@ case $1 in
     
     exit
   ;;
-  # *)
-  #   "./run" $app
-  # ;;
+  *)
+    "$@"
+  ;;
 esac

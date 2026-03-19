@@ -14,7 +14,7 @@
           </div>
         </template>
         <template v-else>
-          <div class="box-content" v-for="(c, i) in content" :key="i">
+          <div class="box-content pdf-avoid-break" v-for="(c, i) in content" :key="i">
             <div class="line-bottom" v-if="i > 0"></div>
 
             <template v-for="(p, k) in c">
