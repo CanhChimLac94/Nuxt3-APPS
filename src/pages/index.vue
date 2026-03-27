@@ -162,7 +162,7 @@
 </template>
 
 <script setup lang="ts">
-import { mbtiTypes } from '@/data/mbti-types'
+import { mbtiTypes } from '~/data/mbti-types'
 
 useHead({
   title: 'MBTI Test – Discover Your Personality Type | Free Assessment',

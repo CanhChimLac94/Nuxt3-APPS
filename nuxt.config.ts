@@ -1,86 +1,80 @@
-// https://nuxt.com/docs/api/configuration/nuxt-config
-import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
+export default defineNuxtConfig({
+  devtools: { enabled: false },
+  srcDir: 'src/',
 
-const rootDir = `${__dirname}/src`;
+  modules: [
+	'@pinia/nuxt',
+	'@vueuse/nuxt',
+	'@nuxtjs/i18n',
+  ],
 
-export const nuxtConfig = {
-    ssr: false,
-    app: {
-        // head: HEAD
-        baseURL: `${process.env.NODE_ENV !== 'production' ? '/' : '/sites/video-download'}`,
-    },
-    public: {
-        apiBase: '/sites/video-download'
-    },
-    buildAssetsDir: "/js/",
-    devtools: { enabled: true },
-    srcDir: rootDir,
-    alias: {
-        "~": rootDir,
-        "@": rootDir,
-        "assets": `${rootDir}/assets`,
-        'images': `${rootDir}/assets/images`,
-        '@plugins': `${rootDir}/plugins`,
-    },
-    components: [
-        'components',
-        // { path: 'components/base', prefix: 'b' },
-        // { path: 'components/commons', prefix: 'b' },
-        // { path: 'components/base/dropdown', prefix: 'bdd' },
-        // { path: 'components/dropdown', prefix: 'dd' },
-        // { path: 'components/contents', prefix: 'cont' },
-    ],
-    build: {
-        transpile: ['vuetify'],
-    },
-    modules: [
-        '@kevinmarrec/nuxt-pwa',
-        '@nuxtjs/i18n',
-        '@nuxtjs/tailwindcss',
-        '@pinia/nuxt',
-    ],
-    i18n: {
-        locales: [
-            { code: 'vi', file: 'vi.json', name: 'Tiếng Việt' },
-            { code: 'en', file: 'en.json', name: 'English' }
-        ],
-        lazy: true,
-        langDir: `${rootDir}/locales/`,
-        defaultLocale: 'vi',
-        strategy: 'no_prefix'
-    },
-    pinia: {
-        storesDirs: [
-            `${rootDir}/stores/**`,
-        ],
-    },
-    nitro: {
-        alias: {
-            '@': rootDir,
-            '~': rootDir,
-        },
-        devProxy: {
-            // '/auth/': {
-            //   target: 'http://localhost:8001/account/',
-            //   changeOrigin: true
-            // }
-        }
-    },
-    vite: {
-        plugins: [
-            vuetify({ autoImport: true }),
-        ],
-        vue: {
-            template: {
-                transformAssetUrls,
-            },
-        },
-    },
-    css: [
-        'material-icons/iconfont/material-icons.css',
-        `assets/scss/app.scss`
-    ],
+  css: [
+	'bootstrap/dist/css/bootstrap.min.css',
+	'~/assets/css/tailwind.css',
+	'~/assets/css/main.css',
+  ],
 
-}
+  postcss: {
+	plugins: {
+  	  tailwindcss: {},
+  	  autoprefixer: {},
+	},
+  },
 
-export default nuxtConfig;
+  i18n: {
+	defaultLocale: 'en',
+	restructureDir: false,
+	langDir: 'locales',
+	locales: [
+  	  { code: 'en', language: 'en-US', file: 'en.base.json', name: 'English' },
+  	  { code: 'vi', language: 'vi-VN', file: 'vi.base.json', name: 'Tiếng Việt' },
+	],
+	strategy: 'no_prefix',
+	detectBrowserLanguage: {
+  	  useCookie: true,
+  	  cookieKey: 'i18n_redirected',
+  	  redirectOn: 'root',
+	},
+  },
+
+  app: {
+	head: {
+  	title: 'MBTI Test – Discover Your Personality Type',
+  	htmlAttrs: { lang: 'en' },
+  	meta: [
+    	{ charset: 'utf-8' },
+    	{ name: 'viewport', content: 'width=device-width, initial-scale=1' },
+    	{
+      	name: 'description',
+      	content: 'Take the free MBTI personality test and discover your type. Get detailed analysis, strengths, weaknesses, and career advice.',
+    	},
+    	{ property: 'og:title', content: 'MBTI Test – Discover Your Personality Type' },
+    	{ property: 'og:description', content: 'Free MBTI personality test with detailed results and advice.' },
+    	{ property: 'og:type', content: 'website' },
+  	],
+  	link: [
+    	{
+      	rel: 'stylesheet',
+      	href: 'https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined',
+    	},
+    	{
+      	rel: 'preconnect',
+      	href: 'https://fonts.googleapis.com',
+    	},
+  	],
+	},
+  },
+
+  nitro: {
+	routeRules: {
+  	'/api/**': { headers: { 'Cache-Control': 'no-store' } },
+	},
+  },
+
+  runtimeConfig: {
+	rateLimitMax: 10,
+	rateLimitWindowMs: 60000,
+  },
+
+  compatibilityDate: '2024-04-03',
+})

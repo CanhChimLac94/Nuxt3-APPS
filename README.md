@@ -1,63 +1,37 @@
-# Nuxt 3 Minimal Starter
+# MBTI Test Web App
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A production-ready MBTI personality testing web application built with **Nuxt 3**, **Bootstrap 5**, and **TailwindCSS**.
 
-## Setup
+---
 
-Make sure to install the dependencies:
+## Features
 
-```bash
-# npm
-npm install
+- **48-question MBTI assessment** across 4 personality dimensions (E/I, S/N, T/F, J/P)
+- **Paginated test experience** with progress bar, autosave to localStorage
+- **Detailed result pages** for all 16 MBTI types
+- **Collapsible sections**: Detailed Analysis and Advice (dos/don'ts) are collapsed by default
+- **Dark mode** with system preference detection
+- **Share result** via Web Share API or clipboard copy
+- **Rate limiting** on submit endpoint (10 req/min per IP)
+- **Server-side input validation** with Zod
+- **i18n-ready** (EN/VI locale files prepared)
+- **Fully responsive** for desktop/tablet/mobile
 
-# pnpm
-pnpm install
+---
 
-# yarn
-yarn install
-```
+## Tech Stack
 
-## Development Server
+| Layer    	| Technology                                  	|
+|--------------|-------------------------------------------------|
+| Framework	| Nuxt 3 (SSR)                                	|
+| UI       	| Bootstrap 5 + TailwindCSS                   	|
+| Icons    	| Google Material Icons                       	|
+| State    	| Pinia                                       	|
+| Validation   | Zod                                         	|
+| Data Fetch   | `useFetch` / `$fetch` (Nuxt built-in)       	|
+| Testing  	| Vitest                                      	|
+| Server   	| Nitro (built into Nuxt 3)                   	|
 
-Start the development server on `http://localhost:3000`:
+---
 
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm run dev
-
-# yarn
-yarn dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm run build
-
-# yarn
-yarn build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm run preview
-
-# yarn
-yarn preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Project Structure

@@ -1,4 +1,4 @@
-import type { MbtiResult, TestSession } from '@/types'
+import type { MbtiResult, TestSession } from '~/types'
 
 // In-memory store for demo purposes.
 // For production: replace with PostgreSQL via drizzle-orm or prisma.

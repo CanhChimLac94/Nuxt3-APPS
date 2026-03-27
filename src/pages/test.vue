@@ -148,8 +148,8 @@
 </template>
 
 <script setup lang="ts">
-import type { Question } from '@/types'
-import { useTestStore } from '@/stores/test'
+import type { Question } from '~/types'
+import { useTestStore } from '~/stores/test'
 
 useHead({ title: 'Take the MBTI Test | MBTI Test App' })
 

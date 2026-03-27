@@ -242,10 +242,10 @@
 </template>
 
 <script setup lang="ts">
-import { mbtiTypes } from '@/data/mbti-types'
-import { mbtiTypesVi } from '@/data/mbti-types-vi'
-import type { MbtiResult } from '@/types'
-import { useTestStore } from '@/stores/test'
+import { mbtiTypes } from '~/data/mbti-types'
+import { mbtiTypesVi } from '~/data/mbti-types-vi'
+import type { MbtiResult } from '~/types'
+import { useTestStore } from '~/stores/test'
 
 const route = useRoute()
 const store = useTestStore()

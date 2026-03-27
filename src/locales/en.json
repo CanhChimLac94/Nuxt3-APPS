@@ -130,3 +130,86 @@
     "ESFP": "The Entertainer"
   }
 }
+
+{
+  "nav": {
+    "home": "Home",
+    "test": "Take Test"
+  },
+  "landing": {
+    "hero_badge": "Free Personality Assessment",
+    "hero_title": "Discover Your MBTI Type",
+    "hero_subtitle": "Take our free, comprehensive MBTI personality test and unlock deep insights about how you think, communicate, and connect with the world.",
+    "cta_start": "Start Free Test",
+    "cta_how": "How It Works",
+    "stats_questions": "Questions",
+    "stats_types": "Personality Types",
+    "stats_minutes": "Minutes",
+    "disclaimer": "This MBTI assessment is provided for educational and self-reflection purposes only. Results are for reference and should not be used as a clinical diagnosis, hiring decision, or medical advice."
+  },
+  "test": {
+    "title": "MBTI Personality Test",
+    "subtitle": "Rate how much each statement describes you. There are no right or wrong answers.",
+    "scale_strongly_disagree": "Strongly Disagree",
+    "scale_disagree": "Disagree",
+    "scale_neutral": "Neutral",
+    "scale_agree": "Agree",
+    "scale_strongly_agree": "Strongly Agree",
+    "btn_previous": "Previous",
+    "btn_next": "Next",
+    "btn_submit": "See My Result",
+    "btn_submitting": "Submitting…",
+    "warning_unanswered": "Please answer all questions on this page before continuing.",
+    "remaining": "{count} question(s) remaining"
+  },
+  "result": {
+    "loading": "Loading your results…",
+    "not_found": "Result Not Found",
+    "not_found_desc": "This result may have expired or the link is invalid.",
+    "retake": "Retake Test",
+    "share": "Share Result",
+    "copy_link": "Copy Link",
+    "copied": "Copied!",
+    "section_overview": "Overview",
+    "section_detail": "Detailed Analysis",
+    "section_advice": "Advice for You",
+    "strengths": "Strengths",
+    "weaknesses": "Weaknesses",
+    "what_to_do": "What To Do",
+    "what_not_to_do": "What NOT To Do",
+    "careers": "Career Paths",
+    "relationships": "Relationships",
+    "compatible_types": "Compatible Types",
+    "famous_examples": "Famous {type}s"
+  },
+  "dimensions": {
+    "EI": {
+      "label": "Energy",
+      "first_letter": "E",
+      "first_name": "Extraversion",
+      "second_letter": "I",
+      "second_name": "Introversion"
+    },
+    "SN": {
+      "label": "Information",
+      "first_letter": "S",
+      "first_name": "Sensing",
+      "second_letter": "N",
+      "second_name": "iNtuition"
+    },
+    "TF": {
+      "label": "Decisions",
+      "first_letter": "T",
+      "first_name": "Thinking",
+      "second_letter": "F",
+      "second_name": "Feeling"
+    },
+    "JP": {
+      "label": "Structure",
+      "first_letter": "J",
+      "first_name": "Judging",
+      "second_letter": "P",
+      "second_name": "Perceiving"
+    }
+  }
+}

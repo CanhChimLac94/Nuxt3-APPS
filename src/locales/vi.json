@@ -130,3 +130,86 @@
     "ESFP": "Người trình diễn"
   }
 }
+
+{
+  "nav": {
+    "home": "Trang chủ",
+    "test": "Làm bài kiểm tra"
+  },
+  "landing": {
+    "hero_badge": "Bài kiểm tra tính cách miễn phí",
+    "hero_title": "Khám phá loại MBTI của bạn",
+    "hero_subtitle": "Thực hiện bài kiểm tra tính cách MBTI toàn diện và miễn phí để khám phá những hiểu biết sâu sắc về cách bạn suy nghĩ, giao tiếp và kết nối với thế giới.",
+    "cta_start": "Bắt đầu kiểm tra",
+    "cta_how": "Cách hoạt động",
+    "stats_questions": "Câu hỏi",
+    "stats_types": "Loại tính cách",
+    "stats_minutes": "Phút",
+    "disclaimer": "Bài kiểm tra MBTI này chỉ được cung cấp cho mục đích giáo dục và tự nhận thức. Kết quả chỉ mang tính tham khảo và không nên được sử dụng như chẩn đoán lâm sàng hoặc quyết định tuyển dụng."
+  },
+  "test": {
+    "title": "Bài kiểm tra tính cách MBTI",
+    "subtitle": "Đánh giá mức độ mỗi câu mô tả bạn. Không có câu trả lời đúng hay sai.",
+    "scale_strongly_disagree": "Hoàn toàn không đồng ý",
+    "scale_disagree": "Không đồng ý",
+    "scale_neutral": "Trung lập",
+    "scale_agree": "Đồng ý",
+    "scale_strongly_agree": "Hoàn toàn đồng ý",
+    "btn_previous": "Trước",
+    "btn_next": "Tiếp theo",
+    "btn_submit": "Xem kết quả",
+    "btn_submitting": "Đang gửi…",
+    "warning_unanswered": "Vui lòng trả lời tất cả câu hỏi trên trang này trước khi tiếp tục.",
+    "remaining": "Còn {count} câu hỏi"
+  },
+  "result": {
+    "loading": "Đang tải kết quả của bạn…",
+    "not_found": "Không tìm thấy kết quả",
+    "not_found_desc": "Kết quả này có thể đã hết hạn hoặc liên kết không hợp lệ.",
+    "retake": "Làm lại bài kiểm tra",
+    "share": "Chia sẻ kết quả",
+    "copy_link": "Sao chép liên kết",
+    "copied": "Đã sao chép!",
+    "section_overview": "Tổng quan",
+    "section_detail": "Phân tích chi tiết",
+    "section_advice": "Lời khuyên dành cho bạn",
+    "strengths": "Điểm mạnh",
+    "weaknesses": "Điểm yếu",
+    "what_to_do": "Nên làm gì",
+    "what_not_to_do": "Không nên làm gì",
+    "careers": "Con đường sự nghiệp",
+    "relationships": "Các mối quan hệ",
+    "compatible_types": "Loại tính cách tương thích",
+    "famous_examples": "Người nổi tiếng là {type}"
+  },
+  "dimensions": {
+    "EI": {
+      "label": "Năng lượng",
+      "first_letter": "E",
+      "first_name": "Hướng ngoại",
+      "second_letter": "I",
+      "second_name": "Hướng nội"
+    },
+    "SN": {
+      "label": "Tiếp nhận thông tin",
+      "first_letter": "S",
+      "first_name": "Cảm giác",
+      "second_letter": "N",
+      "second_name": "Trực giác"
+    },
+    "TF": {
+      "label": "Quyết định",
+      "first_letter": "T",
+      "first_name": "Lý trí",
+      "second_letter": "F",
+      "second_name": "Cảm xúc"
+    },
+    "JP": {
+      "label": "Lối sống",
+      "first_letter": "J",
+      "first_name": "Nguyên tắc",
+      "second_letter": "P",
+      "second_name": "Linh hoạt"
+    }
+  }
+}

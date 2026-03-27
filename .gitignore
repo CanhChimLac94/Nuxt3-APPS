@@ -1,21 +1,34 @@
-# Nuxt dev/build outputs
-.output
+# Nuxt
 .nuxt
+.output
+.data
 .nitro
 .cache
-dist
 
-# Node dependencies
+# Dependencies
 node_modules
 
 # Logs
-logs
 *.log
 
-# Misc
-.DS_Store
-.fleet
+# IDE
 .idea
+.vscode
+*.sw?
 
-# Local env files
-.server
+# Env
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage
+playwright-report
+test-results
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist

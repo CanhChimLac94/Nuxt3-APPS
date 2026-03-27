@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ── Base ───────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Text Gradient ──────────────────────────────────────────────────── */
+.text-gradient {
+  background: linear-gradient(135deg, #2f4ff5, #7c3aed, #db2777);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────── */
+.btn-primary {
+  background: linear-gradient(135deg, #2f4ff5, #1a34e8);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1a34e8, #1526c4);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(47, 79, 245, 0.35);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #374151;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dark .btn-secondary {
+  color: #d1d5db;
+  border-color: #374151;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: #2f4ff5;
+  color: #2f4ff5;
+}
+
+.dark .btn-secondary:hover:not(:disabled) {
+  border-color: #5477ff;
+  color: #5477ff;
+}
+
+/* ── Cards ──────────────────────────────────────────────────────────── */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px 0 rgba(0,0,0,0.08), 0 1px 2px -1px rgba(0,0,0,0.08);
+}
+
+.dark .card {
+  background-color: #1f2937;
+  border-color: #374151;
+  box-shadow: 0 1px 3px 0 rgba(0,0,0,0.3);
+}
+
+/* ── Hero ───────────────────────────────────────────────────────────── */
+.hero-section {
+  background: linear-gradient(
+	160deg,
+	#f0f4ff 0%,
+	#faf5ff 50%,
+	#fff0f6 100%
+  );
+}
+
+.dark .hero-section {
+  background: linear-gradient(
+	160deg,
+	#0f172a 0%,
+	#1a0a2e 50%,
+	#1f0618 100%
+  );
+}
+
+/* ── Type Cards ─────────────────────────────────────────────────────── */
+.type-card {
+  border: 1px solid;
+}
+
+/* ── Spinner ────────────────────────────────────────────────────────── */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #2f4ff5;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+.spinner-sm {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Result Hero ────────────────────────────────────────────────────── */
+.result-hero {
+  border: 1px solid;
+}
+
+/* ── Transitions ────────────────────────────────────────────────────── */
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.25s ease;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+/* ── Nuxt link active state ─────────────────────────────────────────── */
+.router-link-active {
+  font-weight: 600;
+}
+
+/* ── Focus styles ───────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #2f4ff5;
+  outline-offset: 2px;
+}
+
+/* ── Bootstrap overrides ────────────────────────────────────────────── */
+.container {
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+/* ── Dark mode scrollbar ────────────────────────────────────────────── */
+.dark {
+  color-scheme: dark;
+}
+
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}

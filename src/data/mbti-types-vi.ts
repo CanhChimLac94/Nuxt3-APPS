@@ -1,4 +1,4 @@
-import type { MbtiTypeData } from '@/types'
+import type { MbtiTypeData } from '~/types'
 
 export const mbtiTypesVi: Record<string, Partial<MbtiTypeData>> = {
   INTJ: {

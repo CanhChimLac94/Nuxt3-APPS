@@ -2,97 +2,42 @@
 if [ -f .env ]; then
   export $(grep -v '^#' .env | xargs | sed -e "s/\r//g")
 fi
-host=$HOST
-app=$DEPLOY_APP
+host=$SERVER_HOST
+app_name=$APP_NAME
 if [ ! -z "$2" ]
 then 
-  app=$2
+  app_name=$2
 fi
 
-APP_CLIENT_PATH="apps/$app"
-tempServerPath=".server"
 
-# echo "host: $host; app: $app" && exit
-cd "$(dirname "$0")"
-SCRIPT_DIR="$(pwd)"
-
-windows() { [[ -n "$WINDIR" ]]; }
-
-init() {
-  if [ ! -d "$2/node_modules" ]; then
-    echo "not exesit: $2"
-    cp -v "$1\\package.json" "$2\\package.json"
-    cd "$2" && npm "install" &&
-    cd "$(dirname "$0")"
-  fi
-}
-
-mklink() {
-  #  init "$1" "$2"
-   echo "mklink path: $1 ; $2"
-   if windows; then
-      cmdExcute="mklink /D /J \"$1\" \"$2\""
-      echo "cmdExcute: $cmdExcute"
-      cmd <<< $cmdExcute > /dev/null
-      # cmd <<< "" > /dev/null
-   else
-      echo "ls $2 $1"
-      ln -s "$2" "$1"
-   fi
-   echo 'End make link node_modules.'
-}
-
-init_server() {
-  if [ ! -d "$tempServerPath/node_modules"  ]
-  then
-    echo "begin init server..."
-    mkdir -p -- "$tempServerPath"
-    rm -r "$tempServerPath/yarn.lock" "$tempServerPath/package-lock.json"
-    cd "$tempServerPath" && npm "install" &
-    cd "$(dirname "$0")"
-    # cmd <<< "mklink /D \"%cd%\\apps\\$app\\SERVER\\node_modules\" \"%cd%\\$tempServerPath\\node_modules\"" > /dev/null
-  fi
-}
+echo "host=$host"
+echo "app_name=$app_name"
+echo "********"
 
 run() {
-  "npm" "run" "$1" "--" "-p" "3001"
-  # "npm" "run" "$1" "--" "--config-file" "apps/$app/nuxt.config.js" "-p" "3001"
-}
 
-run_server() {
-  init_server
-  rootNode="apps/$app/SERVER/node_modules"
-  targetNode="$tempServerPath/node_modules"
-  if windows; then
-    rootNode=$(echo "%cd%/$rootNode" | sed -e "s/\//\\\\/g")
-    targetNode=$(echo "%cd%/$targetNode" | sed -e "s/\//\\\\/g")
-  else
-    rootNode="$SCRSCRIPT_DIR/$rootNode"
-    targetNode="$SCRSCRIPT_DIR/$targetNode"
-  fi
-  echo "Make link to folder node_modules: root=$rootNode; target=$targetNode"
-  mklink "$rootNode" "$targetNode" &
-}
+  echo "APP_NAME=$app_name" > ".env"
+  npm "run" "$1" # "--" "-p" "3001" "--DEPLOY_APP" "$2"
 
-run_dev() {
-  cd "$(dirname "$0")" && run dev
-}
-
-docker() {
-  "docker" "compose" "up" "-d"
 }
 
 copy() {
+  HOST_SERVER_PATH="$host/html_$app_name"
+
   # ----------------DEPLOY CLIENT-------------------------
-  CLIENT_SOURCE=".output/public"
-  HOST_PATH="$host/$app"
-  
-  rm -r "$HOST_PATH"
-  cp -r "$CLIENT_SOURCE" "$HOST_PATH"
+  # copy folder .output to $HOST_SERVER_PATH
+  CLIENT_SOURCE=".output"
+  rm -r "$HOST_SERVER_PATH/$CLIENT_SOURCE"
+  mkdir -p -- "$HOST_SERVER_PATH"
+  cp -r  "./$CLIENT_SOURCE" "$HOST_SERVER_PATH/$CLIENT_SOURCE"
+  cp -v  "./nuxt.config.ts" "$HOST_SERVER_PATH/nuxt.config.ts"
+  cp -v  "./package.json" "$HOST_SERVER_PATH/package.json"
+
 }
 
-copy_app() {
-  "./copy.bat" "html_mydev\\apps\\$app"
+
+docker() {
+  "docker" "compose" "up" "-d"
 }
 
 push() {
@@ -110,35 +55,65 @@ push() {
 case $1 in
   "down")
     #  "docker" "compose" "down"
-    #  docker compose down
     echo "abc abc"
+    #  docker compose down
   ;;
-  "up")
-    docker up
-  ;;
-  "init")
-    init_server
+  "dev")
+    run dev "$app"
+    exit
   ;;
   "build")
-    run build
+    run build $app
+    exit
+  ;;
+  "start")
+    run start $app
+    exit
   ;;
   "generate")
-    run generate
+    run generate $app
+    exit
   ;;
-  "publish")
-    run "generate" && copy
+  "export")
+    run "export" $app
+    exit
   ;;
-  "publish_app")
-    run "generate" && copy_app
+  "serve")
+     run serve $app
+     exit
   ;;
   "copy")
-    copy
+    copy $app
+    exit
   ;;
   "copy_app")
-    copy_app
+    copy_app $app
+    exit
   ;;
-  "devs"|*)
-    run_dev 
+  "publish")
+    run "build" $app
+    copy "$app"
+    exit
+  ;;
+  "publish_app")
+    run "generate" "$app"
+    copy_app "$app"
+    exit
+  ;;
+  "up")
+    docker $app
+    exit
+  ;;
+  "$app")
+    # cd ./apps/news/SERVER && npm "run" "dev" &
+    run dev $app
+    # run generate $1
+    # run build $1 && 
+    # run start $1
+    
+    exit
+  ;;
+  *)
+    "$@"
   ;;
 esac
-exit;

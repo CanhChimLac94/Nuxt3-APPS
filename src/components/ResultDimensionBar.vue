@@ -22,8 +22,8 @@
 </template>
 
 <script setup lang="ts">
-import type { DimensionScore } from '@/types'
-import { getStrengthLabel } from '@/utils/scoring'
+import type { DimensionScore } from '~/types'
+import { getStrengthLabel } from '~/utils/scoring'
 
 const props = defineProps<{ score: DimensionScore }>()
 

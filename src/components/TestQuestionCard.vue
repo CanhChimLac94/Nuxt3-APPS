@@ -57,7 +57,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Question } from '@/types'
+import type { Question } from '~/types'
 
 const props = defineProps<{
   question: Question
