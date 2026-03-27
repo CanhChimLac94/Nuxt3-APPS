@@ -95,6 +95,18 @@ copy_app() {
   "./copy.bat" "html_mydev\\apps\\$app"
 }
 
+push() {
+  git add .
+  time= $(date +"%Y-%m-%d %H:%M:%S")
+  msg="$1"
+  if [ -z "$msg" ]; then
+    msg="update code "
+  fi
+  msg="$msg $time"
+  git commit -m "$msg"
+  git push
+}
+
 case $1 in
   "down")
     #  "docker" "compose" "down"
