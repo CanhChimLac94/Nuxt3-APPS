@@ -1,0 +1,18 @@
+services:
+  mbti-app:
+    image: node:20-alpine
+    container_name: mbti-app
+    restart: unless-stopped
+    working_dir: /app
+    ports:
+      - "80:80"
+    environment:
+      - NODE_ENV=production
+      - NITRO_PORT=80
+      - NITRO_HOST=0.0.0.0
+    # env_file:
+    #   - .env          # bỏ comment nếu muốn truyền biến từ .env vào container
+    volumes:
+      - .:/app                        # mount toàn bộ project
+      - /app/node_modules             # giữ node_modules trong container riêng
+    command: sh -c "npm ci && npm run build && node .output/server/index.mjs"
