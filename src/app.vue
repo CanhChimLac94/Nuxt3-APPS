@@ -1,21 +1,17 @@
-<template>
-  <NuxtLayout>
-	<NuxtPage />
-  </NuxtLayout>
-</template>
-
 <script setup lang="ts">
-useHead({
-  link: [
-	{
-  	rel: 'preconnect',
-  	href: 'https://fonts.gstatic.com',
-  	crossorigin: '',
-	},
-	{
-  	rel: 'stylesheet',
-  	href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap',
-	},
-  ],
+import { onMounted } from 'vue'
+import { useMindmapStore } from '@/store/mindmapStore'
+
+const store = useMindmapStore()
+
+onMounted(() => {
+  // Sync data-theme attribute with initial store.theme on startup
+  document.body.setAttribute('data-theme', store.theme)
 })
 </script>
+
+<template>
+  <NuxtLayout>
+    <NuxtPage />
+  </NuxtLayout>
+</template>
