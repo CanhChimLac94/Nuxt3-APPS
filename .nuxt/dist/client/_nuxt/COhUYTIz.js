@@ -1,1 +1,0 @@
-import{_ as o}from"./DlAUqK2U.js";import{x as r,y as s,L as t}from"./CFXVqLfR.js";const c={},n={class:"w-full h-screen overflow-hidden"};function a(e,l){return r(),s("div",n,[t(e.$slots,"default")])}const d=o(c,[["render",a]]);export{d as default};

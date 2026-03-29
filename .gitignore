@@ -16,6 +16,11 @@
 # nuxt.js
 /.nuxt/
 /.output/
+.vscode/
+.playwright-mcp/
+.playwright-report/
+.playwright-mcp.json
+.nuxt/
 
 # production
 /build
