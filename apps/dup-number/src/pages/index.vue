@@ -70,17 +70,17 @@ const numbers = ref([
   {
     name: "13",
     text: `<b>13:13</b><br/> Con số lặp lại 13:13 là dấu hiệu cho thấy những ước mơ của bạn đã được lắng nghe và chúng sắp sửa trở thành hiện thực. Tất cả những cố gắng của bạn từ trước đến nay sẽ được đền đáp và bạn sẽ cảm thấy hài lòng với chính mình. Ngoài ra, bạn cũng nên dành thời gian để kết nối với đứa trẻ bên trong của mình và nhìn nhận sâu hơn về thế giới nội tâm. `,
-    text2: `<b>13:13</b><br/> Nếu con số này xuất hiện, đây là dấu hiệu của một điềm dữ. Ý chí mạnh mẽ có thể giúp bạn vượt qua mọi hiểm nguy, tuy nhiên, bạn cũng cần nâng cao cảnh giác.`,
+    text2: `<b>13:31</b><br/> Nếu con số này xuất hiện, đây là dấu hiệu của một điềm dữ. Ý chí mạnh mẽ có thể giúp bạn vượt qua mọi hiểm nguy, tuy nhiên, bạn cũng cần nâng cao cảnh giác.`,
   },
   {
     name: "14",
     text: `<b>14:14</b><br/> Con số trên đại diện cho sự kiên định, bền bỉ và tự tin. Nếu bạn đang cảm thấy mệt mỏi hoặc chán nản vì thất bại, và rồi bạn nhìn thấy con số 14:14 xuất hiện, đây là dấu hiệu vũ trụ đang kêu gọi bạn hãy tiếp tục cố gắng, bởi vì sự kiên định chính là chìa khóa dẫn đến thành công. `,
-    text2: `<b>14:14</b><br/> Khi bạn bắt gặp con số này, nghĩa là bạn sắp sửa có được một món quà, hay một vật phẩm vô cùng giá trị, có thể về mặt vật chất hoặc tinh thần, và nó sẽ giúp bạn cảm thấy hài lòng và hạnh phúc hơn trong cuộc sống.`,
+    text2: `<b>14:41</b><br/> Khi bạn bắt gặp con số này, nghĩa là bạn sắp sửa có được một món quà, hay một vật phẩm vô cùng giá trị, có thể về mặt vật chất hoặc tinh thần, và nó sẽ giúp bạn cảm thấy hài lòng và hạnh phúc hơn trong cuộc sống.`,
   },
   {
     name: "15",
     text: `<b>15:15</b><br/> Khi con số này ngẫu nhiên đập vào mắt bạn nhiều lần, đây là dấu hiệu bạn nên ngừng viện lý do cho sự lười biếng của mình và hãy sống hết mình với những đam mê của bản thân. `,
-    text2: `<b>15:15</b><br/> Con số này xuất hiện kèm theo một thông điệp từ vũ trụ: bạn đang tạo thiện cảm và khiến trái tim ai đó rung động. Người này rất muốn cùng bạn xây dựng một mối quan hệ dài lâu. `,
+    text2: `<b>15:51</b><br/> Con số này xuất hiện kèm theo một thông điệp từ vũ trụ: bạn đang tạo thiện cảm và khiến trái tim ai đó rung động. Người này rất muốn cùng bạn xây dựng một mối quan hệ dài lâu. `,
   },
   {
     name: "16",
@@ -105,12 +105,12 @@ const numbers = ref([
   {
     name: "20",
     text: `<b>20:20</b><br/> Khi con số này xuất hiện cũng là lúc vũ trụ muốn nhắn gửi rằng: càng ít tỏ ra hào nhoáng, bạn sẽ càng dễ thu hút sự chú ý hơn. Ngoài ra, bạn đang được ai đó để ý và họ sẽ bày tỏ tình cảm chân thành với bạn.`,
-    text2: `<b>20:20</b><br/> Bạn là một người tuyệt vời và giàu năng lượng, và ở một nơi nào đó trên thế giới, hoặc cũng có thể ở một nơi rất gần, có ai đó đang nhớ bạn da diết. Đó là những thông điệp gửi đến bạn khi con số 20:02 xuất hiện.`,
+    text2: `<b>20:02</b><br/> Bạn là một người tuyệt vời và giàu năng lượng, và ở một nơi nào đó trên thế giới, hoặc cũng có thể ở một nơi rất gần, có ai đó đang nhớ bạn da diết. Đó là những thông điệp gửi đến bạn khi con số 20:02 xuất hiện.`,
   },
   {
     name: "21",
     text: `<b>21:21</b><br/> Khi con số này xuất hiện tức là một điều gì đó lớn lao sắp sửa đến, có thể là một sự thay đổi mang đến thành công cho cuộc đời bạn. Hãy đón nhận phần thưởng này vì bạn đã nỗ lực hết mình trong những tháng ngày vừa qua. `,
-    text2: `<b>21:21</b><br/> Khi con số này xuất hiện trên đồng hồ, hãy nghĩ đến vũ trụ, các thiên thần hộ mệnh và cả những đấng tối cao mà bạn luôn tin tưởng, bởi vì tất cả đều dõi theo để bảo vệ và dẫn đường cho bạn. Lúc này, kết nối của bạn và họ đang mạnh mẽ hơn bao giờ hết. `,
+    text2: `<b>21:12</b><br/> Khi con số này xuất hiện trên đồng hồ, hãy nghĩ đến vũ trụ, các thiên thần hộ mệnh và cả những đấng tối cao mà bạn luôn tin tưởng, bởi vì tất cả đều dõi theo để bảo vệ và dẫn đường cho bạn. Lúc này, kết nối của bạn và họ đang mạnh mẽ hơn bao giờ hết. `,
   },
   {
     name: "22",
@@ -120,7 +120,7 @@ const numbers = ref([
   {
     name: "23",
     text: `<b>23:23</b><br/> Con số này là dấu hiệu cho thấy một nửa của bạn đang cần nhiều sự chú ý từ bạn hơn, họ muốn được ở gần và trò chuyện nhiều hơn cùng bạn. Ngoài ra, vũ trụ đang nhắc nhở bạn hãy cứ tin tưởng vào chính mình.`,
-    text2: `<b>23:23</b><br/> Khi bạn nhìn thấy con số này ở thời điểm bạn đang dành tình cảm cho một ai đó, hãy cẩn thận vì họ không hề xem trọng cảm xúc của bạn. Đây là lúc vũ trụ khuyên bạn hãy yêu bản thân mình hơn và bạn xứng đáng nhận được sự trân trọng, chứ không phải thái độ xem thường từ người khác.`,
+    text2: `<b>23:32</b><br/> Khi bạn nhìn thấy con số này ở thời điểm bạn đang dành tình cảm cho một ai đó, hãy cẩn thận vì họ không hề xem trọng cảm xúc của bạn. Đây là lúc vũ trụ khuyên bạn hãy yêu bản thân mình hơn và bạn xứng đáng nhận được sự trân trọng, chứ không phải thái độ xem thường từ người khác.`,
   },
 ]);
 const number = ref(null);
@@ -135,19 +135,10 @@ onMounted(() => {
 </script>
 
 <template>
-  <v-row class="pt-4">
-    <v-col cols="12" lg="6" offset-lg="3">
-      <v-autocomplete
-        v-model="number"
-        :items="numbers"
-        dense
-        chips
-        small-chips
-        clearable
-        :item-value="($event) => $event"
-        label="Number"
-        item-title="name"
-      >
+  <v-row class="pt-4 gap-1">
+    <v-col cols="4" lg="4" offset-lg="4">
+      <v-autocomplete v-model="number" :items="numbers" dense chips small-chips clearable
+        :item-value="($event) => $event" label="Number" item-title="name">
         <template #chip="{ props, item }">
           <v-chip v-bind="props" :text="item.raw.name"></v-chip>
         </template>
@@ -156,10 +147,16 @@ onMounted(() => {
         </template>
       </v-autocomplete>
     </v-col>
-    <v-col cols="12" lg="6" offset-lg="3">
+    <v-col cols="12" lg="12">
+      <v-card v-if="number">
+        <v-card-text v-html="number.text"> </v-card-text>
+        <v-card-text v-if="number.text2" v-html="number.text2"></v-card-text>
+      </v-card>
+    </v-col>
+    <v-col cols="4" lg="3" v-for="item in numbers">
       <v-card>
-        <v-card-text v-if="number" v-html="number.text"> </v-card-text>
-        <v-card-text v-if="number && number.text2" v-html="number.text2">
+        <v-card-text v-html="item.text"> </v-card-text>
+        <v-card-text v-if="item.text2" v-html="item.text2">
         </v-card-text>
       </v-card>
     </v-col>

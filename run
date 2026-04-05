@@ -95,6 +95,17 @@ copy_app() {
   "./copy.bat" "html_mydev\\apps\\$app"
 }
 
+push() {
+  time= $(date +"%Y-%m-%d %H:%M:%S")
+  msg="$2"
+  if [ -z "$msg" ]; then
+    msg="update $app $time"
+  fi
+  git add .
+  git commit -m "$msg"
+  git push
+}
+
 case $1 in
   "down")
     #  "docker" "compose" "down"
@@ -125,8 +136,11 @@ case $1 in
   "copy_app")
     copy_app
   ;;
-  "devs"|*)
+  "devs")
     run_dev 
+  ;;
+  *)
+    "$@"
   ;;
 esac
 exit;
