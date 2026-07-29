@@ -7,10 +7,10 @@ export const nuxtConfig = {
   ssr: false,
   app: {
     // head: HEAD
-    baseURL: `${process.env.NODE_ENV !== 'production' ? '/' : '/sites/dup-number'}`,
+    baseURL: `${process.env.NODE_ENV !== 'production' ? '/' : '/apps/dup-number'}`,
   },
   public: {
-    apiBase: '/sites/dup-number'
+    apiBase: '/apps/dup-number'
   },
   buildAssetsDir: "/js/",
   devtools: { enabled: true },
