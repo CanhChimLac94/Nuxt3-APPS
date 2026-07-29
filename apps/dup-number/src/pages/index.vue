@@ -136,7 +136,7 @@ onMounted(() => {
 
 <template>
   <v-row class="pt-4 gap-1">
-    <v-col cols="4" lg="4" offset-lg="4">
+    <v-col cols="12" sm="6" md="4" offset-md="4" offset-sm="3">
       <v-autocomplete v-model="number" :items="numbers" dense chips small-chips clearable
         :item-value="($event) => $event" label="Number" item-title="name">
         <template #chip="{ props, item }">
@@ -153,7 +153,7 @@ onMounted(() => {
         <v-card-text v-if="number.text2" v-html="number.text2"></v-card-text>
       </v-card>
     </v-col>
-    <v-col cols="4" lg="3" v-for="item in numbers">
+    <v-col cols="6" md="4" lg="3" v-for="item in numbers">
       <v-card>
         <v-card-text v-html="item.text"> </v-card-text>
         <v-card-text v-if="item.text2" v-html="item.text2">
